@@ -1,0 +1,1195 @@
+{
+  "ext_description": {
+    "message": "Susun beberapa halaman X (dulu Twitter) berdampingan sebagai jendela terpisah dan kontrol sekaligus. Alat tidak resmi."
+  },
+  "ext_action_title": {
+    "message": "Buka Multi-Column for X"
+  },
+  "preset_home": {
+    "message": "Beranda"
+  },
+  "preset_notifications": {
+    "message": "Notifikasi"
+  },
+  "preset_mentions": {
+    "message": "Sebutan"
+  },
+  "preset_chat": {
+    "message": "Obrolan"
+  },
+  "preset_explore": {
+    "message": "Jelajahi"
+  },
+  "preset_bookmarks": {
+    "message": "Marka"
+  },
+  "preset_likes": {
+    "message": "Suka"
+  },
+  "preset_grok": {
+    "message": "Grok"
+  },
+  "refresh_every_1m": {
+    "message": "Setiap 1 mnt"
+  },
+  "refresh_every_3m": {
+    "message": "Setiap 3 mnt"
+  },
+  "refresh_every_5m": {
+    "message": "Setiap 5 mnt"
+  },
+  "refresh_every_10m": {
+    "message": "Setiap 10 mnt"
+  },
+  "refresh_every_15m": {
+    "message": "Setiap 15 mnt"
+  },
+  "refresh_badge_min": {
+    "message": "$P1$m",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refresh_select_min": {
+    "message": "$P1$ mnt",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_page_title": {
+    "message": "Panel Kontrol - Multi-Column for X"
+  },
+  "panel_title": {
+    "message": "Panel Kontrol"
+  },
+  "panel_status_idle": {
+    "message": "Siaga"
+  },
+  "panel_status_open_count": {
+    "message": "$P1$ kolom aktif",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_empty_note": {
+    "message": "Tidak ada tombol ditampilkan"
+  },
+  "panel_empty_open_settings": {
+    "message": "Buka Pengaturan"
+  },
+  "panel_act_scroll_top": {
+    "message": "Ke Atas"
+  },
+  "panel_act_scroll_top_desc": {
+    "message": "Gulir semua kolom X kembali ke paling atas"
+  },
+  "panel_act_reload": {
+    "message": "Muat Ulang"
+  },
+  "panel_act_reload_desc": {
+    "message": "Muat ulang semua kolom X yang terbuka"
+  },
+  "panel_act_auto_refresh": {
+    "message": "Muat Otomatis"
+  },
+  "panel_act_auto_refresh_desc": {
+    "message": "Muat ulang otomatis sesuai interval yang dipilih (1–15 menit)"
+  },
+  "panel_act_initial_placement": {
+    "message": "Atur Ulang"
+  },
+  "panel_act_initial_placement_desc": {
+    "message": "Kembalikan posisi jendela ke tata letak awal dan tampilkan di depan tanpa memuat ulang jendela yang terbuka"
+  },
+  "panel_act_settings": {
+    "message": "Pengaturan"
+  },
+  "panel_act_settings_desc": {
+    "message": "Buka editor tata letak"
+  },
+  "panel_act_close_all": {
+    "message": "Tutup Semua"
+  },
+  "panel_act_close_all_desc": {
+    "message": "Tutup semua jendela multi-kolom yang terbuka"
+  },
+  "panel_auto_toggle_aria": {
+    "message": "Mulai atau hentikan muat otomatis"
+  },
+  "panel_auto_interval_aria": {
+    "message": "Interval muat otomatis"
+  },
+  "panel_auto_state_paused": {
+    "message": "Dijeda"
+  },
+  "panel_auto_state_next": {
+    "message": "Aktif · Berikut $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_auto_state_refreshing": {
+    "message": "Aktif · Memuat…"
+  },
+  "panel_auto_short_warn": {
+    "message": "Interval singkat dapat memicu batas penggunaan X"
+  },
+  "panel_err_no_response": {
+    "message": "Tidak ada respons."
+  },
+  "panel_err_stop_auto_failed": {
+    "message": "Gagal menghentikan muat otomatis."
+  },
+  "panel_err_no_columns_to_refresh": {
+    "message": "Tidak ada kolom X untuk dimuat ulang."
+  },
+  "panel_err_start_auto_failed": {
+    "message": "Tidak dapat memulai muat otomatis."
+  },
+  "panel_msg_auto_started": {
+    "message": "Muat otomatis dimulai"
+  },
+  "panel_err_action_failed": {
+    "message": "Tindakan gagal."
+  },
+  "panel_done_scroll_top": {
+    "message": "Menggulir $P1$ kolom ke atas",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_done_reload": {
+    "message": "Memuat ulang $P1$ kolom",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_done_initial_placement": {
+    "message": "Posisi awal dipulihkan"
+  },
+  "panel_done_open_settings": {
+    "message": "Pengaturan dibuka"
+  },
+  "panel_done_close_all": {
+    "message": "Semua jendela ditutup"
+  },
+  "panel_err_save_interval_failed": {
+    "message": "Gagal menyimpan interval."
+  },
+  "panel_err_load_settings_failed": {
+    "message": "Gagal memuat pengaturan."
+  },
+  "editor_page_title": {
+    "message": "Multi-Column for X — Editor Tata Letak"
+  },
+  "editor_tabs_aria": {
+    "message": "Ganti tata letak (maksimal 3)"
+  },
+  "editor_default_layout_name": {
+    "message": "Tata Letak $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_col_count": {
+    "message": "$P1$ kol",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_rename_input_aria": {
+    "message": "Nama untuk Tata Letak $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_rename_btn_aria": {
+    "message": "Ubah nama $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_rename_btn_title": {
+    "message": "Ubah nama"
+  },
+  "editor_menu_btn": {
+    "message": "Menu"
+  },
+  "editor_menu_aria": {
+    "message": "Menu"
+  },
+  "editor_menu_active_layout": {
+    "message": "Tata letak dipilih"
+  },
+  "editor_menu_copy_launch_url": {
+    "message": "Salin URL Peluncuran Markah"
+  },
+  "editor_menu_copy_hint": {
+    "message": "Klik kanan bilah markah → pilih \"Tambahkan halaman\" dan tempel ke kolom URL."
+  },
+  "editor_menu_reset_layout": {
+    "message": "Atur ulang tata letak ini ke awal"
+  },
+  "editor_menu_backup_heading": {
+    "message": "Cadangan 3 tata letak"
+  },
+  "editor_menu_export_json": {
+    "message": "Ekspor JSON"
+  },
+  "editor_menu_import_json": {
+    "message": "Impor JSON"
+  },
+  "editor_theme_toggle_aria": {
+    "message": "Ganti tema terang atau gelap"
+  },
+  "editor_theme_toggle_title": {
+    "message": "Ganti tema"
+  },
+  "editor_btn_launch": {
+    "message": "Buka Multi-Kolom"
+  },
+  "editor_btn_launching": {
+    "message": "Membuka..."
+  },
+  "editor_btn_closing": {
+    "message": "Menutup..."
+  },
+  "editor_bezel_aria": {
+    "message": "Pengaturan layar dan perataan"
+  },
+  "editor_monitor_select_aria": {
+    "message": "Pilih monitor tujuan"
+  },
+  "editor_monitor_current": {
+    "message": "Monitor saat ini"
+  },
+  "editor_monitor_disconnected": {
+    "message": "Monitor terputus (disarankan ganti ke Monitor saat ini)"
+  },
+  "editor_preview_display_main": {
+    "message": "Utama ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_preview_display_wqhd": {
+    "message": "WQHD ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_preview_display_ultrawide": {
+    "message": "Ultrawide ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_preview_display_laptop": {
+    "message": "Laptop ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_width_mode_aria": {
+    "message": "Mode lebar kolom"
+  },
+  "editor_width_equal": {
+    "message": "Pas Layar"
+  },
+  "editor_width_fixed": {
+    "message": "Tetap"
+  },
+  "editor_width_fixed_select_aria": {
+    "message": "Pilih ukuran lebar tetap"
+  },
+  "editor_width_individual": {
+    "message": "Kustom"
+  },
+  "editor_align_aria": {
+    "message": "Perataan"
+  },
+  "editor_align_left": {
+    "message": "Kiri"
+  },
+  "editor_align_center": {
+    "message": "Tengah"
+  },
+  "editor_align_right": {
+    "message": "Kanan"
+  },
+  "editor_gap_label": {
+    "message": "Jarak"
+  },
+  "editor_capacity_overflow": {
+    "message": " / $P1$ px (lebih $P2$ px)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "editor_track_aria": {
+    "message": "Susunan kolom di monitor"
+  },
+  "editor_drag_move_here": {
+    "message": "Pindah ke sini"
+  },
+  "editor_card_drag_tooltip": {
+    "message": "Seret untuk mengubah urutan"
+  },
+  "editor_card_delete_aria": {
+    "message": "Hapus $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_card_delete_title": {
+    "message": "Hapus"
+  },
+  "editor_card_edit_panel_aria": {
+    "message": "Edit tombol yang tampil di panel kontrol"
+  },
+  "editor_card_panel_empty": {
+    "message": "Tidak ada tombol (klik untuk memilih)"
+  },
+  "editor_card_edit_col_aria": {
+    "message": "Edit $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_card_untitled_col": {
+    "message": "Kolom tanpa judul"
+  },
+  "editor_card_default_col": {
+    "message": "Kolom X"
+  },
+  "editor_card_fallback_col": {
+    "message": "Kolom"
+  },
+  "editor_card_startup_tab_label": {
+    "message": "Tab awal"
+  },
+  "editor_home_tab_none": {
+    "message": "Bawaan"
+  },
+  "editor_home_tab_nth": {
+    "message": "Tab $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_card_resize_tooltip": {
+    "message": "Seret untuk mengatur lebar"
+  },
+  "editor_add_slot_label": {
+    "message": "Tambah Kolom"
+  },
+  "editor_add_slot_limit_label": {
+    "message": "Maks $P1$ kolom",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_add_slot_limit_tooltip": {
+    "message": "Maksimal dapat menambahkan hingga $P1$ kolom",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_popover_title_col": {
+    "message": "Edit Kolom"
+  },
+  "editor_popover_title_panel": {
+    "message": "Tombol Panel Kontrol"
+  },
+  "editor_btn_close": {
+    "message": "Tutup"
+  },
+  "editor_panel_row_drag_tooltip": {
+    "message": "Seret ke atas atau bawah untuk mengurutkan"
+  },
+  "editor_field_display_name": {
+    "message": "Nama tampilan"
+  },
+  "editor_field_url": {
+    "message": "URL"
+  },
+  "editor_field_startup_tab": {
+    "message": "Tab saat dibuka"
+  },
+  "editor_field_startup_tab_aria": {
+    "message": "Nomor tab saat dibuka (0–7)"
+  },
+  "editor_home_tab_help_none": {
+    "message": "0: Bawaan (mis. 1: Untuk Anda / 2: Mengikuti / 3+: Daftar disematkan)"
+  },
+  "editor_home_tab_help_nth": {
+    "message": "Buka tab ke-$P1$ (mis. 1: Untuk Anda / 2: Mengikuti / 3+: Daftar disematkan)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_field_col_width": {
+    "message": "Lebar kolom ini"
+  },
+  "editor_field_col_width_unit": {
+    "message": "px (200–800)"
+  },
+  "editor_add_modal_title": {
+    "message": "Tambah Kolom"
+  },
+  "editor_add_basic_section": {
+    "message": "Halaman Dasar"
+  },
+  "editor_add_custom_section": {
+    "message": "Cari, Pengguna, Daftar, atau URL"
+  },
+  "editor_add_custom_tabs_aria": {
+    "message": "Jenis sumber kolom"
+  },
+  "editor_custom_tab_search": {
+    "message": "Cari"
+  },
+  "editor_custom_tab_user": {
+    "message": "Pengguna"
+  },
+  "editor_custom_tab_list": {
+    "message": "Daftar"
+  },
+  "editor_custom_tab_url": {
+    "message": "URL"
+  },
+  "editor_btn_add": {
+    "message": "Tambah"
+  },
+  "editor_col_title_search": {
+    "message": "Cari: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_col_title_list_id": {
+    "message": "Daftar #$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_col_title_list_slug": {
+    "message": "Daftar: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_running_badge": {
+    "message": "Multi-Kolom Aktif"
+  },
+  "editor_running_title": {
+    "message": "Menampilkan \"$P1$\"",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_running_desc": {
+    "message": "Tutup semua jendela terlebih dahulu untuk mengedit tata letak."
+  },
+  "editor_running_btn_refocus": {
+    "message": "Tampilkan"
+  },
+  "editor_toast_undo": {
+    "message": "Urungkan"
+  },
+  "form_placeholder_search": {
+    "message": "Kata kunci pencarian (mis. AI agen)"
+  },
+  "form_placeholder_user": {
+    "message": "ID pengguna (mis. @XDevelopers)"
+  },
+  "form_placeholder_list": {
+    "message": "ID daftar atau URL (mis. 123456789)"
+  },
+  "form_placeholder_url": {
+    "message": "URL halaman X apa pun (mis. https://x.com/explore/tabs/trending)"
+  },
+  "form_err_invalid_x_url_inline": {
+    "message": "Masukkan URL x.com yang valid"
+  },
+  "form_err_invalid_x_url_toast": {
+    "message": "Harap tentukan URL X (x.com) yang valid"
+  },
+  "form_err_empty_input": {
+    "message": "Harap masukkan nilai."
+  },
+  "form_err_invalid_search": {
+    "message": "Masukkan kata kunci pencarian atau URL pencarian X yang valid."
+  },
+  "form_err_not_search_url": {
+    "message": "Ini bukan URL pencarian X. Pindah ke tab \"URL\" untuk menambahkannya."
+  },
+  "form_err_user_has_slash": {
+    "message": "Masukkan ID pengguna saja (mis. @XDevelopers). Gunakan tab \"URL\" untuk halaman tertentu."
+  },
+  "form_err_user_reserved": {
+    "message": "Nama halaman sistem X tidak dapat digunakan sebagai ID pengguna. Gunakan \"Halaman Dasar\" atau tab \"URL\"."
+  },
+  "form_err_user_format": {
+    "message": "Masukkan ID pengguna yang valid (1–15 huruf, angka, atau garis bawah _)."
+  },
+  "form_err_invalid_list": {
+    "message": "Masukkan ID daftar 5–25 digit atau URL daftar X yang valid (x.com/i/lists/...)."
+  },
+  "form_err_invalid_custom_url": {
+    "message": "Masukkan URL x.com yang valid (situs eksternal dan pengalihan tidak diizinkan)."
+  },
+  "form_err_malformed_url": {
+    "message": "Masukkan format URL yang valid."
+  },
+  "toast_no_bg_response": {
+    "message": "Tidak ada respons dari layanan latar belakang."
+  },
+  "toast_save_failed": {
+    "message": "Gagal menyimpan pengaturan: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_locked_cannot_switch": {
+    "message": "Tidak dapat mengganti tata letak saat Multi-Kolom sedang aktif"
+  },
+  "toast_url_reverted": {
+    "message": "URL dikembalikan ke sebelumnya karena URL yang dimasukkan tidak valid"
+  },
+  "toast_col_deleted": {
+    "message": "Menghapus \"$P1$\"",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_launch_url_copied": {
+    "message": "URL peluncuran untuk \"$P1$\" disalin",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_copy_url_failed": {
+    "message": "Gagal menyalin URL: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_json_exported": {
+    "message": "Berhasil mengekspor JSON pengaturan untuk 3 tata letak"
+  },
+  "toast_import_blocked_running": {
+    "message": "Tidak dapat mengimpor JSON saat Multi-Kolom aktif. Tutup semua jendela terlebih dahulu."
+  },
+  "toast_import_file_too_large": {
+    "message": "Ukuran file terlalu besar (pilih file JSON maksimal 1 MB)"
+  },
+  "toast_import_read_error": {
+    "message": "Gagal membaca file JSON"
+  },
+  "toast_import_invalid_json": {
+    "message": "Bukan file JSON tata letak yang valid"
+  },
+  "toast_import_warn_note": {
+    "message": " ($P1$ pengaturan disesuaikan otomatis)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_imported_workspace": {
+    "message": "Berhasil mengimpor JSON 3 tata letak$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_imported_single": {
+    "message": "Berhasil mengimpor JSON ke \"$P1$\"$P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "toast_import_parse_error": {
+    "message": "Gagal mengurai file JSON"
+  },
+  "toast_layout_reset": {
+    "message": "Mengatur ulang \"$P1$\" ke kondisi awal",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_launch_need_col": {
+    "message": "Tambahkan minimal 1 kolom X sebelum membuka"
+  },
+  "toast_launch_overflow": {
+    "message": "Melebihi lebar layar sebesar $P1$ px. Pilih \"Pas Layar\" atau kurangi lebar/jumlah kolom.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_launched_preview": {
+    "message": "Membuka \"$P1$\" (Panel Kontrol + $P2$ kolom, total $P3$ px)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "toast_launch_failed": {
+    "message": "Gagal membuka Multi-Kolom"
+  },
+  "toast_launched_with_warn": {
+    "message": "Membuka \"$P1$\" ($P2$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "toast_launched_ok": {
+    "message": "Membuka \"$P1$\" ($P2$ kolom)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "toast_closed_all": {
+    "message": "Semua jendela Multi-Kolom ditutup"
+  },
+  "toast_close_partial_error": {
+    "message": "Sebagian jendela tidak dapat ditutup"
+  },
+  "toast_refocused_preview": {
+    "message": "Menampilkan semua jendela di depan pada posisi awal (pratinjau)"
+  },
+  "toast_refocus_failed": {
+    "message": "Tidak dapat menampilkan ulang jendela yang terbuka"
+  },
+  "toast_refocused_with_warn": {
+    "message": "Menampilkan jendela yang terbuka di depan ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_refocused_ok": {
+    "message": "Menampilkan jendela yang terbuka di depan"
+  },
+  "toast_already_running": {
+    "message": "\"$P1$\" sedang aktif. Klik \"Tutup Semua\" sebelum mengganti tata letak.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_geo_err_overflow": {
+    "message": "Melebihi lebar area kerja layar. Sesuaikan lebar, jumlah, atau jarak kolom."
+  },
+  "bg_geo_err_no_columns": {
+    "message": "Atur minimal 1 kolom X untuk ditampilkan."
+  },
+  "bg_set_warn_panel_item_added": {
+    "message": "Memulihkan item panel kontrol yang hilang \"$P1$\".",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_legacy_panel_merged": {
+    "message": "Menggabungkan tombol panel versi lama ke \"Atur Ulang\"."
+  },
+  "bg_set_warn_refresh_clamped": {
+    "message": "Interval muat otomatis ($P1$ dtk) disesuaikan ke 1 mnt (60 dtk) untuk menghindari batas X.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_err_invalid_format": {
+    "message": "Format data pengaturan tidak valid."
+  },
+  "bg_set_warn_legacy_columns_converted": {
+    "message": "Mengonversi format tata letak versi lama ke format saat ini."
+  },
+  "bg_set_err_missing_items": {
+    "message": "Daftar kolom (items) tidak ditemukan."
+  },
+  "bg_set_warn_bad_item_skipped": {
+    "message": "Melewati entri kolom yang tidak valid."
+  },
+  "bg_set_warn_dup_panel_skipped": {
+    "message": "Menghapus entri panel kontrol yang duplikat."
+  },
+  "bg_set_warn_hidden_col_dropped": {
+    "message": "Menghapus kolom lama yang disembunyikan \"$P1$\".",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_max_cols_exceeded": {
+    "message": "Melewati kolom yang melebihi batas maksimal ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_bad_url_skipped": {
+    "message": "Melewati kolom \"$P1$\" karena URL tidak valid.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_err_invalid_ws_format": {
+    "message": "Format data ruang kerja tidak valid."
+  },
+  "bg_set_err_no_valid_layouts": {
+    "message": "Tidak ditemukan pengaturan tata letak yang valid."
+  },
+  "bg_set_warn_max_layouts_exceeded": {
+    "message": "Memangkas tata letak yang melebihi batas maksimal ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_slot_corrupted": {
+    "message": "Tata Letak $P1$ rusak sehingga dipulihkan ke pengaturan awal.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_slot_missing": {
+    "message": "Melengkapi Tata Letak $P1$ yang kurang dengan pengaturan awal.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_sw_err_reload_in_progress": {
+    "message": "Pembaruan sedang berlangsung."
+  },
+  "bg_sw_err_invalid_refresh": {
+    "message": "Interval tidak valid (pilih antara 1 hingga 15 menit)."
+  },
+  "bg_sw_err_unknown_action": {
+    "message": "Tindakan tidak dikenal."
+  },
+  "bg_auto_err_alarms_unavailable": {
+    "message": "Fitur jadwal muat otomatis (alarms) tidak tersedia."
+  },
+  "bg_auto_err_stopped": {
+    "message": "Muat otomatis telah dihentikan."
+  },
+  "bg_auto_err_no_panel_or_col": {
+    "message": "Tidak ada panel kontrol atau kolom X yang aktif untuk muat otomatis."
+  },
+  "bg_auto_fb_reloaded": {
+    "message": "Memuat ulang otomatis $P1$ kolom",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_auto_fb_unknown_detail": {
+    "message": "detail tidak diketahui"
+  },
+  "bg_auto_fb_stopped_failures": {
+    "message": "Muat otomatis dihentikan setelah gagal $P1$ kali berturut-turut ($P2$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "bg_auto_fb_retry": {
+    "message": "Muat otomatis gagal (percobaan $P1$/$P2$ · akan dicoba lagi berikutnya)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "bg_wm_warn_corrupt_settings_reset": {
+    "message": "Pengaturan tersimpan tidak valid; dimulai dengan pengaturan awal."
+  },
+  "bg_wm_err_save_settings_invalid": {
+    "message": "Tidak dapat menyimpan karena data pengaturan tidak valid."
+  },
+  "bg_wm_warn_corrupt_ws_reset": {
+    "message": "Ruang kerja tersimpan tidak valid; dimulai dengan tata letak awal."
+  },
+  "bg_wm_err_save_ws_invalid": {
+    "message": "Tidak dapat menyimpan karena data ruang kerja tidak valid."
+  },
+  "bg_wm_pos_left": {
+    "message": " · Kiri"
+  },
+  "bg_wm_pos_right": {
+    "message": " · Kanan"
+  },
+  "bg_wm_pos_top": {
+    "message": " · Atas"
+  },
+  "bg_wm_pos_bottom": {
+    "message": " · Bawah"
+  },
+  "bg_wm_pos_x": {
+    "message": " · X:$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_pos_primary": {
+    "message": " · Utama"
+  },
+  "bg_wm_err_display_info": {
+    "message": "Tidak dapat memperoleh informasi layar."
+  },
+  "bg_wm_display_label": {
+    "message": "Monitor $P1$ ($P2$×$P3$$P4$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "bg_wm_display_label_coords": {
+    "message": "Monitor $P1$ ($P2$×$P3$$P4$ [$P5$,$P6$])",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      },
+      "p5": {
+        "content": "$5"
+      },
+      "p6": {
+        "content": "$6"
+      }
+    }
+  },
+  "bg_wm_notice_fallback_display": {
+    "message": "Monitor pilihan tidak terhubung; ditampilkan di monitor saat ini"
+  },
+  "bg_wm_err_measure_window": {
+    "message": "Tidak dapat memverifikasi ukuran aktual jendela."
+  },
+  "bg_wm_notice_os_min_width_overflow": {
+    "message": "Melebihi area kerja sebesar $P1$px karena batas lebar minimum jendela OS; disusun agar tumpang tindih minimal.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_adjust_item": {
+    "message": "$P1$: $P2$→$P3$px",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "bg_wm_adjust_joiner": {
+    "message": ", "
+  },
+  "bg_wm_warn_os_width_adjust": {
+    "message": "Penyesuaian lebar OS: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_err_invalid_layout": {
+    "message": "Pengaturan tata letak tidak valid."
+  },
+  "bg_wm_err_launch_aborted": {
+    "message": "Peluncuran dibatalkan."
+  },
+  "bg_wm_err_create_window": {
+    "message": "Tidak dapat membuat jendela."
+  },
+  "bg_wm_warn_close_old_partial": {
+    "message": "Sebagian jendela lama tidak dapat ditutup."
+  },
+  "bg_wm_err_no_open_windows": {
+    "message": "Tidak ada jendela yang sedang terbuka."
+  },
+  "bg_wm_err_apply_layout_first": {
+    "message": "Harap terapkan tata letak dari layar pengaturan terlebih dahulu."
+  },
+  "bg_wm_err_realign_aborted": {
+    "message": "Penataan ulang dibatalkan."
+  },
+  "bg_wm_err_rollback_note": {
+    "message": "$P1$ (dikembalikan ke posisi sebelumnya sebisa mungkin)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_err_close_partial": {
+    "message": "Sebagian jendela tidak dapat ditutup."
+  },
+  "bg_wm_warn_windows_moved": {
+    "message": "Posisi jendela telah berubah (gunakan \"Atur Ulang\" untuk memulihkan)."
+  },
+  "bg_wm_tab_selected_ok": {
+    "message": "Tab terkonfirmasi"
+  },
+  "bg_xa_tab_reason_not_found": {
+    "message": "Tab tidak ditemukan"
+  },
+  "bg_xa_tab_reason_unconfirmed": {
+    "message": "Pilihan belum terkonfirmasi"
+  },
+  "bg_xa_tab_reason_not_home": {
+    "message": "Layar Beranda tidak ditampilkan"
+  },
+  "bg_xa_tab_reason_timeout": {
+    "message": "Waktu tunggu pemuatan habis"
+  },
+  "bg_xa_tab_reason_error": {
+    "message": "Terjadi kesalahan eksekusi"
+  },
+  "bg_xa_tab_reason_missing": {
+    "message": "Jendela target ditutup"
+  },
+  "bg_xa_tab_reason_cancelled": {
+    "message": "Dibatalkan"
+  },
+  "bg_xa_tab_reason_pending": {
+    "message": "Belum dikonfirmasi"
+  },
+  "bg_xa_tab_warning_fmt": {
+    "message": "$P1$: Tab $P2$ ($P3$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "bg_xa_err_no_target_windows": {
+    "message": "Tidak ada jendela X yang terbuka."
+  },
+  "bg_xa_warn_scroll_failed": {
+    "message": "$P1$: Gagal menggulir",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_scroll_timeout": {
+    "message": "$P1$: Waktu gulir habis",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_err_no_scrollable_cols": {
+    "message": "Tidak ada kolom X yang dapat dioperasikan."
+  },
+  "bg_xa_warn_reload_start_failed": {
+    "message": "$P1$: Gagal memulai pemuatan ulang",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_auth_skipped": {
+    "message": "$P1$: Melewati muat otomatis pada layar masuk/verifikasi",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_closed_during_reload": {
+    "message": "$P1$: Ditutup saat memuat ulang",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_load_unconfirmed": {
+    "message": "$P1$: Pemuatan belum terkonfirmasi",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_not_x_page": {
+    "message": "$P1$: Halaman X tidak dapat diverifikasi",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_auth_required": {
+    "message": "$P1$: Diperlukan masuk atau verifikasi akun",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_post_check_failed": {
+    "message": "$P1$: Pemeriksaan setelah muat ulang gagal",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_reload_cancelled": {
+    "message": "Pembaruan dibatalkan (kecuali pemuatan yang sudah dimulai)."
+  },
+  "bg_xa_err_no_reloadable_cols": {
+    "message": "Tidak ada kolom X yang dapat dimuat ulang."
+  }
+}

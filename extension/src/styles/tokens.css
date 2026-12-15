@@ -1,0 +1,193 @@
+/**
+ * Multi-Column for X 共通デザイントークン（白・ライトグレー濃淡 × X ブラック無彩色システム）
+ * レイアウトエディター（editor.css）と独立操作パネル（panel.css）の両方で共有するカラー・タイポグラフィ・余白変数です。
+ * ※ 青系カラーは一切使用せず、無彩色＋状態色（稼働緑・警告アンバー／イエロー・危険赤）のみで構成します。
+ */
+
+/* ライトテーマ（デフォルト：白と X 公式ライトグレーの濃淡階層） */
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* フォント（Windows / macOS / Linux 欧文・日本語・韓国語・繁体字フォールバック完備） */
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Meiryo", "Malgun Gothic", "Apple SD Gothic Neo", "Microsoft JhengHei UI", "PingFang TC", sans-serif;
+
+  /* サーフェス・背景階層 */
+  --bg: #f7f9f9;
+  --surface: #ffffff;
+  --card-bg: #f7f9f9;
+  --surface-sub: #eff3f4;
+  --surface-hover: #e7e7e8;
+  --surface-active: #d7dbdc;
+  --nav-hover: rgba(15, 20, 25, 0.08);
+
+  /* テキスト・境界線（WCAG AA コントラスト準拠） */
+  --ink: #0f1419;
+  --muted: #536471;
+  --line: #eff3f4;
+  --line-strong: #cfd9de;
+
+  /* X 公式プライマリ CTA（黒ピルボタン） */
+  --cta-bg: #0f1419;
+  --cta-hover: #272c30;
+  --cta-text: #ffffff;
+
+  /* 無彩色アクセント（アクティブ要素・トグル ON・フォーカス枠もすべて X ブラック） */
+  --accent: #0f1419;
+  --accent-ring: rgba(15, 20, 25, 0.18);
+
+  /* 状態カラー：成功（稼働緑）・警告・危険（削除／全閉鎖赤） */
+  --success: #00ba7c;
+  --success-soft: rgba(0, 186, 124, 0.12);
+  --warning: #d97706;
+  --warning-soft: rgba(217, 119, 6, 0.14);
+  --danger: #f4212e;
+  --danger-hover: #dc1e29;
+  --danger-text: #ffffff;
+  --on-danger: #ffffff;
+  --danger-soft: rgba(244, 33, 46, 0.1);
+
+  /* スイッチ・モニター・オーバーレイ */
+  --track: #cfd9de;
+  --switch-knob: #ffffff;
+  --backdrop: rgba(15, 20, 25, 0.45);
+  --monitor-bg: #eff3f4;
+  --monitor-border: #cfd9de;
+
+  /* 影・角丸・余白・イージング（バウンスなしの素直な減速） */
+  --shadow-sm: 0 1px 2px rgba(15, 20, 25, 0.04);
+  --shadow-md: 0 8px 24px rgba(15, 20, 25, 0.12), 0 1px 3px rgba(15, 20, 25, 0.08);
+  --shadow-glow: none;
+  --ease-spring: cubic-bezier(0.2, 0, 0, 1);
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --dur-fast: 140ms;
+  --dur-med: 200ms;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 12px;
+  --radius-pill: 9999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+}
+
+/* ダークテーマ（X 公式 Lights Out・無彩色 / WCAG AA コントラスト準拠） */
+body.dark,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* サーフェス・背景階層 */
+  --bg: #000000;
+  --surface: #000000;
+  --card-bg: #16181c;
+  --surface-sub: #202327;
+  --surface-hover: #181818;
+  --surface-active: #2c2f33;
+  --nav-hover: rgba(231, 233, 234, 0.1);
+
+  /* テキスト・境界線 */
+  --ink: #e7e9ea;
+  --muted: #8b98a5;
+  --line: #2f3336;
+  --line-strong: #3e4144;
+
+  /* X 公式 Lights Out プライマリ CTA（白ピルボタン） */
+  --cta-bg: #eff3f4;
+  --cta-hover: #d7dbdc;
+  --cta-text: #0f1419;
+
+  /* 無彩色アクセント */
+  --accent: #eff3f4;
+  --accent-ring: rgba(239, 243, 244, 0.24);
+
+  /* 状態カラー：成功・警告・危険 */
+  --success: #00ba7c;
+  --success-soft: rgba(0, 186, 124, 0.16);
+  --warning: #ffd400;
+  --warning-soft: rgba(255, 212, 0, 0.16);
+  --danger: #f4212e;
+  --danger-hover: #dc1e29;
+  --danger-text: #ffffff;
+  --on-danger: #ffffff;
+  --danger-soft: rgba(244, 33, 46, 0.14);
+
+  /* スイッチ・モニター・オーバーレイ */
+  --track: #3e4144;
+  --switch-knob: #ffffff;
+  --backdrop: rgba(0, 0, 0, 0.68);
+  --monitor-bg: #0a0c0e;
+  --monitor-border: #2f3336;
+
+  /* X 公式 Lights Out の繊細な白発光ポップオーバー影 */
+  --shadow-sm: 0 0 1px rgba(255, 255, 255, 0.18);
+  --shadow-md: 0 0 15px rgba(255, 255, 255, 0.2), 0 0 3px 1px rgba(255, 255, 255, 0.15);
+  --shadow-glow: none;
+}
+
+/* ダークモード時の ON スイッチつまみは暗色（--cta-text）に反転して視認性を確保 */
+body.dark .switch input:checked + span::before,
+[data-theme="dark"] .switch input:checked + span::before {
+  background: var(--cta-text);
+}
+
+/* 共通リセット・基本要素（後から読み込む画面別 CSS で上書きしやすい低詳細度を維持） */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--bg);
+  accent-color: var(--accent);
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+svg.icon {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.mono {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

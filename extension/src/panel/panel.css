@@ -1,0 +1,393 @@
+/**
+ * 独立操作パネル専用スタイルシート（tokens.css を共有）
+ * X（https://x.com/）公式左サイドバーに溶け込む無彩色デザイン
+ * ※ Windows 枠＋スクロールバー差し引き後の狭幅（約145〜160px）でも見切れ・折り返しゼロを保証します。
+ */
+
+body {
+  font-size: 12px;
+  background: var(--bg);
+  color: var(--ink);
+  accent-color: var(--accent);
+}
+
+.panel {
+  max-width: 280px;
+  margin: 0 auto;
+  padding: 12px 6px 14px;
+}
+
+/* ==================== ヘッダー ==================== */
+.panel-header {
+  text-align: center;
+  padding: 2px 4px 10px;
+  border-bottom: 1px solid var(--line-strong);
+  margin-bottom: 10px;
+}
+
+.panel-title-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+}
+
+.status-dot {
+  display: none;
+  width: 6px;
+  height: 6px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--success);
+}
+
+.status-dot.running {
+  display: inline-block;
+}
+
+.panel-header h1 {
+  margin: 0;
+  min-width: 0;
+  font-size: 13.5px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.panel-header p {
+  margin: 3px 0 0;
+  font-size: 11px;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ==================== 操作リスト ==================== */
+.panel-container {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* X 左サイドバーのナビ項目風ピル型コマンドボタン */
+.command {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  min-height: 38px;
+  padding: 8px 8px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color var(--dur-fast) var(--ease-standard),
+    border-color var(--dur-fast) var(--ease-standard),
+    color var(--dur-fast) var(--ease-standard);
+}
+
+.command svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  color: var(--ink);
+  transition: color var(--dur-fast) var(--ease-standard);
+}
+
+.command span {
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.command:not(:disabled):hover {
+  background: var(--nav-hover);
+}
+
+.command:not(:disabled):active {
+  background: var(--surface-active);
+}
+
+.command:disabled {
+  opacity: 0.45;
+  cursor: wait;
+}
+
+/* 危険操作（「すべて閉じる」）：上部に区切り線を設けて誤クリックを防止 */
+.command.danger {
+  position: relative;
+  margin-top: 9px;
+  color: var(--danger);
+}
+
+.command.danger::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: 6px;
+  right: 6px;
+  border-top: 1px solid var(--line-strong);
+  pointer-events: none;
+}
+
+/* 「すべて閉じる」が表示中の先頭要素のときは二重区切り線・余白を出さない */
+.command.danger.is-first-visible,
+.command.danger:first-child {
+  margin-top: 0;
+}
+
+.command.danger.is-first-visible::before,
+.command.danger:first-child::before {
+  display: none;
+}
+
+.command.danger svg {
+  color: var(--danger);
+}
+
+.command.danger:not(:disabled):hover {
+  background: var(--danger-soft);
+}
+
+.command.danger:not(:disabled):hover svg {
+  color: var(--danger);
+}
+
+.command.danger:not(:disabled):active {
+  background: var(--danger-soft);
+}
+
+/* ==================== 自動更新カード ==================== */
+.auto-box {
+  margin: 3px 0;
+  padding: 9px 8px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  contain: layout style;
+  transition: background-color var(--dur-fast) var(--ease-standard),
+    border-color var(--dur-fast) var(--ease-standard);
+}
+
+/* ダーク時は黒背景（--bg）から浮き立つカード色（--card-bg）を使用 */
+body.dark .auto-box,
+[data-theme="dark"] .auto-box {
+  background: var(--card-bg);
+}
+
+.auto-box.active {
+  border-color: var(--line-strong);
+}
+
+.auto-head {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+}
+
+.auto-head svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+  color: var(--ink);
+  transition: color var(--dur-fast) var(--ease-spring);
+}
+
+.auto-head strong {
+  flex: 1;
+  min-width: 0;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ==================== トグルスイッチ（幅 34px 省スペース設計） ==================== */
+.switch {
+  position: relative;
+  width: 34px;
+  height: 18px;
+  flex: none;
+  cursor: pointer;
+}
+
+.switch input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  margin: 0;
+  cursor: pointer;
+}
+
+.switch span {
+  display: block;
+  width: 34px;
+  height: 18px;
+  border-radius: var(--radius-pill);
+  background: var(--track);
+  transition: background-color 0.15s;
+}
+
+.switch span::before {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--switch-knob);
+  transition: transform var(--dur-fast) var(--ease-standard);
+}
+
+.switch input:checked + span {
+  background: var(--accent);
+}
+
+.switch input:checked + span::before {
+  transform: translateX(16px);
+}
+
+.switch input:focus-visible + span {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.switch input:disabled + span {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ==================== 間隔セレクト・状態テキスト ==================== */
+.auto-box select {
+  width: 100%;
+  min-height: 32px;
+  padding: 4px 8px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12px;
+  cursor: pointer;
+  transition: border-color var(--dur-fast) var(--ease-spring);
+}
+
+body.dark .auto-box select,
+[data-theme="dark"] .auto-box select {
+  background: var(--card-bg);
+}
+
+.auto-box select:not(:disabled):hover {
+  border-color: var(--ink);
+}
+
+.auto-box select:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.auto-state {
+  font-size: 11px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.auto-box.active .auto-state {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.short-warn {
+  font-size: 11px;
+  color: var(--warning);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* ==================== 空状態（全操作 OFF 時の復帰導線） ==================== */
+.panel-empty {
+  margin: 10px 2px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.panel-empty .panel-note {
+  margin: 0;
+}
+
+.empty-settings-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 32px;
+  padding: 6px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+  transition: background-color var(--dur-fast) var(--ease-standard),
+    border-color var(--dur-fast) var(--ease-standard);
+}
+
+body.dark .empty-settings-btn,
+[data-theme="dark"] .empty-settings-btn {
+  background: var(--card-bg);
+}
+
+.empty-settings-btn:not(:disabled):hover {
+  background: var(--nav-hover);
+}
+
+.empty-settings-btn:not(:disabled):active {
+  background: var(--surface-active);
+}
+
+.empty-settings-btn:disabled {
+  opacity: 0.45;
+  cursor: wait;
+}
+
+/* ==================== フッター注記・フィードバック ==================== */
+.panel-note,
+.panel-feedback {
+  margin: 10px 4px 0;
+  font-size: 11px;
+  line-height: 1.45;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.panel-feedback:empty {
+  margin-top: 0;
+}
+
+.panel-feedback.is-error {
+  color: var(--danger);
+  font-weight: 600;
+}

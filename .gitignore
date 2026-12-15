@@ -1,0 +1,27 @@
+# Chrome extension packages & private keys
+*.zip
+*.crx
+*.pem
+*.key
+
+# Environment & local secrets
+.env
+.env.*
+
+# Build outputs & logs
+dist/
+*.log
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node.js (if used locally)
+node_modules/

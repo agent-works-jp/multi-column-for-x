@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multi-Column for X — レイアウトエディター</title>
+  <link rel="stylesheet" href="../styles/tokens.css">
+  <link rel="stylesheet" href="editor.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Zone 1：上部1行コマンドバー（高さ 54px） -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <span class="brand-logo" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="5" height="16" rx="1"></rect>
+            <rect x="10" y="4" width="5" height="16" rx="1"></rect>
+            <rect x="17" y="4" width="4" height="16" rx="1"></rect>
+          </svg>
+        </span>
+        <span class="brand-title">Multi-Column for X</span>
+      </div>
+
+      <!-- 中央：3スロット常設ピルカプセル（最大3レイアウト切替＆リネーム＆起動中ロック） -->
+      <div class="topbar-center">
+        <div class="layout-tabs-capsule" id="layoutTabsHost" role="tablist" aria-label="レイアウト切り替え（最大3つ）" data-i18n-aria-label="editor_tabs_aria"></div>
+      </div>
+
+      <!-- 右側：メニュー ／ テーマ切替 ／ メインCTA -->
+      <div class="topbar-right">
+        <div class="admin-menu-wrap">
+          <button type="button" class="admin-menu-btn" id="adminMenuBtn" aria-expanded="false" aria-controls="adminMenuPopover">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+            <span data-i18n="editor_menu_btn">メニュー</span>
+            <span class="popover-chevron" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </span>
+          </button>
+
+          <div class="admin-menu-popover" id="adminMenuPopover" role="dialog" aria-label="メニュー" data-i18n-aria-label="editor_menu_aria">
+            <!-- スコープ①：選択中レイアウトに対する操作 -->
+            <div class="menu-section">
+              <div class="menu-section-head">
+                <span class="field-label" data-i18n="editor_menu_active_layout">選択中レイアウト</span>
+                <span class="menu-target-pill" id="launchUrlTargetLabel">レイアウト 1</span>
+              </div>
+              <button type="button" class="sub-action-btn full-width-btn" id="copyLaunchUrlBtn">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                  <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                </svg>
+                <span data-i18n="editor_menu_copy_launch_url">ブックマーク起動用URLをコピー</span>
+              </button>
+              <p class="menu-hint-text" data-i18n="editor_menu_copy_hint">ブックマークバーを右クリック →「ページを追加」のURL欄に貼り付けてください</p>
+              <button type="button" class="reset-action-btn" id="resetDefaultBtn" data-i18n="editor_menu_reset_layout">このレイアウトを初期状態に戻す</button>
+            </div>
+
+            <div class="menu-divider"></div>
+
+            <!-- スコープ②：全3レイアウト共通のバックアップ -->
+            <div class="menu-section">
+              <span class="field-label" data-i18n="editor_menu_backup_heading">全3レイアウトのバックアップ</span>
+              <div class="menu-btn-row">
+                <button type="button" class="sub-action-btn" id="exportJsonBtn" data-i18n="editor_menu_export_json">JSON書き出し</button>
+                <button type="button" class="sub-action-btn" id="importJsonBtn" data-i18n="editor_menu_import_json">JSON読み込み</button>
+              </div>
+              <input type="file" id="importJsonFileInput" accept=".json,application/json" hidden>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="icon-circle-btn" id="themeToggleBtn" aria-label="ライト・ダークテーマ切替" title="テーマ切替" data-i18n-aria-label="editor_theme_toggle_aria" data-i18n-title="editor_theme_toggle_title">
+          <span id="themeIconSlot" aria-hidden="true"></span>
+        </button>
+
+        <button type="button" class="primary-cta-btn" id="launchBtn" aria-pressed="false">
+          <span data-i18n="editor_btn_launch">マルチカラムを起動</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Zone 2：ベゼル一体型モニターユニット -->
+    <main class="stage">
+      <div class="monitor-stage-box" id="monitorStageBox">
+        <div class="workspace-surface">
+          <!-- モニター上部ベゼルバー（高さ 46px） -->
+          <div class="bezel-bar" id="bezelBar" role="region" aria-label="モニター空間と配置設定" data-i18n-aria-label="editor_bezel_aria">
+            <div class="bezel-left">
+              <div class="monitor-picker">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+                <select id="monitorSelect" class="monitor-select" aria-label="対象モニター選択" data-i18n-aria-label="editor_monitor_select_aria"></select>
+              </div>
+
+              <span class="bezel-divider" aria-hidden="true"></span>
+
+              <div class="width-segment" role="radiogroup" aria-label="カラム幅モード" data-i18n-aria-label="editor_width_mode_aria">
+                <button type="button" class="segment-btn" role="radio" data-width-mode="equal" aria-checked="false" data-i18n="editor_width_equal">画面均等</button>
+                <div class="segment-fixed-group is-active" id="fixedWidthGroup">
+                  <button type="button" class="segment-fixed-label" role="radio" data-width-mode="fixed" aria-checked="true" data-i18n="editor_width_fixed">固定幅</button>
+                  <select id="fixedWidthSelect" class="fixed-width-select" aria-label="固定幅のサイズを選択" data-i18n-aria-label="editor_width_fixed_select_aria">
+                    <option value="200">200px</option>
+                    <option value="220">220px</option>
+                    <option value="240">240px</option>
+                    <option value="260">260px</option>
+                    <option value="280">280px</option>
+                    <option value="300">300px</option>
+                    <option value="320">320px</option>
+                    <option value="340">340px</option>
+                    <option value="360" selected>360px</option>
+                    <option value="380">380px</option>
+                    <option value="400">400px</option>
+                    <option value="420">420px</option>
+                    <option value="440">440px</option>
+                    <option value="460">460px</option>
+                    <option value="480">480px</option>
+                    <option value="500">500px</option>
+                    <option value="520">520px</option>
+                    <option value="540">540px</option>
+                    <option value="560">560px</option>
+                    <option value="580">580px</option>
+                    <option value="600">600px</option>
+                  </select>
+                </div>
+                <button type="button" class="segment-btn" role="radio" data-width-mode="individual" aria-checked="false" data-i18n="editor_width_individual">個別に調整</button>
+              </div>
+
+              <div class="align-segment" role="group" aria-label="寄せ位置" data-i18n-aria-label="editor_align_aria">
+                <button type="button" class="align-seg-btn" data-align="left" aria-pressed="true" data-i18n="editor_align_left">左寄せ</button>
+                <button type="button" class="align-seg-btn" data-align="center" aria-pressed="false" data-i18n="editor_align_center">中央</button>
+                <button type="button" class="align-seg-btn" data-align="right" aria-pressed="false" data-i18n="editor_align_right">右寄せ</button>
+              </div>
+            </div>
+
+            <div class="bezel-right">
+              <div class="inline-gap-control">
+                <label class="inline-gap-label" for="windowGapInput" data-i18n="editor_gap_label">カラム間隔</label>
+                <input type="range" id="windowGapInput" class="range-slider inline-gap-slider" min="-16" max="40" step="1" value="0">
+                <span class="inline-gap-val" id="windowGapVal">0 px</span>
+              </div>
+
+              <span class="bezel-divider" aria-hidden="true"></span>
+
+              <p class="capacity-text" id="capacityText"><strong id="capacityUsedStrong"></strong><span id="capacityRestSpan"></span></p>
+            </div>
+          </div>
+
+          <!-- 高さ4pxの全幅実寸比率キャパシティレール -->
+          <div class="capacity-rail" id="capacityRail" aria-hidden="true">
+            <div class="capacity-fill" id="capacityFill"></div>
+          </div>
+
+          <!-- モニターキャンバス -->
+          <div class="monitor-frame" id="monitorFrame">
+            <div class="monitor-track" id="monitorTrack" aria-label="モニター内カラム配置" data-i18n-aria-label="editor_track_aria"></div>
+          </div>
+        </div>
+
+        <!-- D&D挿入ガイド -->
+        <div class="insertion-guide" id="insertionGuide" hidden aria-hidden="true"><span data-i18n="editor_drag_move_here">ここに移動</span></div>
+      </div>
+    </main>
+  </div>
+
+  <!-- カード上のインライン編集ポップオーバー（Xカラム編集・操作パネル編集で共用） -->
+  <div class="inline-popover" id="inlinePopover" role="dialog" aria-modal="false" aria-labelledby="popoverTitle">
+    <div class="popover-header">
+      <span class="popover-title" id="popoverTitle" data-i18n="editor_popover_title_col">カラムを編集</span>
+      <button type="button" class="popover-close-btn" id="popoverCloseBtn" aria-label="閉じる" data-i18n-aria-label="editor_btn_close">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div id="popoverContent"></div>
+    <div class="popover-footer">
+      <button type="button" class="popover-footer-close-btn" id="popoverFooterCloseBtn" data-i18n="editor_btn_close">閉じる</button>
+    </div>
+  </div>
+
+  <!-- カラム追加モーダル -->
+  <div class="modal-backdrop" id="addModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="addModalTitle">
+    <div class="add-modal">
+      <div class="modal-header">
+        <h2 class="modal-title" id="addModalTitle" data-i18n="editor_add_modal_title">カラムを追加</h2>
+        <button type="button" class="popover-close-btn" id="addModalCloseBtn" aria-label="閉じる" data-i18n-aria-label="editor_btn_close">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <!-- 基本ページ 8種（4列 × 2行グリッド） -->
+      <section class="modal-section">
+        <div class="section-head">
+          <span class="section-title" data-i18n="editor_add_basic_section">基本ページ</span>
+        </div>
+        <div class="preset-grid" id="basicPresetGrid"></div>
+      </section>
+
+      <!-- 検索・ユーザー・リスト・URL -->
+      <section class="modal-section">
+        <div class="section-head">
+          <span class="section-title" data-i18n="editor_add_custom_section">検索・ユーザー・リスト・URL</span>
+        </div>
+        <div class="custom-type-tabs" role="tablist" aria-label="指定方法" data-i18n-aria-label="editor_add_custom_tabs_aria">
+          <button type="button" class="custom-type-tab" role="tab" data-custom-tab="search" aria-selected="true" data-i18n="editor_custom_tab_search">検索</button>
+          <button type="button" class="custom-type-tab" role="tab" data-custom-tab="user" aria-selected="false" data-i18n="editor_custom_tab_user">ユーザー</button>
+          <button type="button" class="custom-type-tab" role="tab" data-custom-tab="list" aria-selected="false" data-i18n="editor_custom_tab_list">リスト</button>
+          <button type="button" class="custom-type-tab" role="tab" data-custom-tab="url" aria-selected="false" data-i18n="editor_custom_tab_url">URL</button>
+        </div>
+        <form class="custom-add-form" id="customAddForm" novalidate>
+          <input type="text" id="customAddInput" class="text-input" placeholder="検索キーワード（例: AI エージェント）" data-i18n-placeholder="form_placeholder_search" spellcheck="false">
+          <button type="submit" class="custom-submit-btn" data-i18n="editor_btn_add">追加</button>
+        </form>
+        <p class="form-error-msg" id="customFormError" aria-live="polite"></p>
+      </section>
+
+      <div class="popover-footer">
+        <button type="button" class="popover-footer-close-btn" id="addModalFooterCloseBtn" data-i18n="editor_btn_close">閉じる</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- マルチカラム起動中ロックダイアログ（案1：中央ダイアログ完全ロック） -->
+  <div class="running-modal-backdrop" id="runningModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="runningModalTitle">
+    <div class="running-modal">
+      <div class="running-modal-status-row">
+        <span class="running-status-chip">
+          <span class="running-live-dot" aria-hidden="true"></span>
+          <span data-i18n="editor_running_badge">マルチカラム起動中</span>
+        </span>
+      </div>
+      <h2 class="running-modal-title" id="runningModalTitle">「レイアウト 1」を表示しています</h2>
+      <p class="running-modal-desc" data-i18n="editor_running_desc">レイアウトを編集するには、一度すべて閉じてください。</p>
+      <div class="running-modal-actions">
+        <button type="button" class="running-modal-btn running-modal-btn-secondary" id="runningRefocusBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+            <line x1="9" y1="3" x2="9" y2="21"></line>
+            <line x1="15" y1="3" x2="15" y2="21"></line>
+          </svg>
+          <span data-i18n="editor_running_btn_refocus">再表示</span>
+        </button>
+        <button type="button" class="running-modal-btn running-modal-btn-danger" id="runningCloseAllBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+          <span data-i18n="panel_act_close_all">すべて閉じる</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- トースト通知（「元に戻す」付き） -->
+  <div class="toast-bar" id="toastBar" role="status" aria-live="polite">
+    <span id="toastMessage"></span>
+    <button type="button" class="toast-undo-btn" id="toastUndoBtn" data-i18n="editor_toast_undo" hidden>元に戻す</button>
+  </div>
+
+  <script type="module" src="editor.js"></script>
+</body>
+</html>

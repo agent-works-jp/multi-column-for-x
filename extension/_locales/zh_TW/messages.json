@@ -1,0 +1,1195 @@
+{
+  "ext_description": {
+    "message": "將多個 X（原 Twitter）頁面以獨立視窗並排自動整齊排列，並可批次操作的非官方擴充功能。"
+  },
+  "ext_action_title": {
+    "message": "開啟 Multi-Column for X"
+  },
+  "preset_home": {
+    "message": "首頁"
+  },
+  "preset_notifications": {
+    "message": "通知"
+  },
+  "preset_mentions": {
+    "message": "提及"
+  },
+  "preset_chat": {
+    "message": "聊天"
+  },
+  "preset_explore": {
+    "message": "探索"
+  },
+  "preset_bookmarks": {
+    "message": "書籤"
+  },
+  "preset_likes": {
+    "message": "喜歡"
+  },
+  "preset_grok": {
+    "message": "Grok"
+  },
+  "refresh_every_1m": {
+    "message": "每 1 分鐘"
+  },
+  "refresh_every_3m": {
+    "message": "每 3 分鐘"
+  },
+  "refresh_every_5m": {
+    "message": "每 5 分鐘"
+  },
+  "refresh_every_10m": {
+    "message": "每 10 分鐘"
+  },
+  "refresh_every_15m": {
+    "message": "每 15 分鐘"
+  },
+  "refresh_badge_min": {
+    "message": "$P1$分",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refresh_select_min": {
+    "message": "$P1$ 分鐘",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_page_title": {
+    "message": "控制面板 - Multi-Column for X"
+  },
+  "panel_title": {
+    "message": "控制面板"
+  },
+  "panel_status_idle": {
+    "message": "待機中"
+  },
+  "panel_status_open_count": {
+    "message": "已展開 $P1$ 欄",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_empty_note": {
+    "message": "沒有可顯示的操作按鈕"
+  },
+  "panel_empty_open_settings": {
+    "message": "開啟設定畫面"
+  },
+  "panel_act_scroll_top": {
+    "message": "回到頂部"
+  },
+  "panel_act_scroll_top_desc": {
+    "message": "將所有已開啟的 X 欄位捲動至最上方"
+  },
+  "panel_act_reload": {
+    "message": "全部重新整理"
+  },
+  "panel_act_reload_desc": {
+    "message": "重新載入所有已開啟的 X 欄位"
+  },
+  "panel_act_auto_refresh": {
+    "message": "自動重新整理"
+  },
+  "panel_act_auto_refresh_desc": {
+    "message": "依指定間隔（1 分鐘～15 分鐘）自動重新整理"
+  },
+  "panel_act_initial_placement": {
+    "message": "恢復排列"
+  },
+  "panel_act_initial_placement_desc": {
+    "message": "不重新載入已開啟畫面的情況下，恢復為設定好的位置並顯示於最上層"
+  },
+  "panel_act_settings": {
+    "message": "設定畫面"
+  },
+  "panel_act_settings_desc": {
+    "message": "開啟版面配置編輯器"
+  },
+  "panel_act_close_all": {
+    "message": "全部關閉"
+  },
+  "panel_act_close_all_desc": {
+    "message": "關閉所有展開中的多欄視窗"
+  },
+  "panel_auto_toggle_aria": {
+    "message": "開始或停止自動重新整理"
+  },
+  "panel_auto_interval_aria": {
+    "message": "自動重新整理間隔"
+  },
+  "panel_auto_state_paused": {
+    "message": "已暫停"
+  },
+  "panel_auto_state_next": {
+    "message": "運作中 · 下次 $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_auto_state_refreshing": {
+    "message": "運作中 · 更新中…"
+  },
+  "panel_auto_short_warn": {
+    "message": "間隔過短請留意 X 的使用頻率限制"
+  },
+  "panel_err_no_response": {
+    "message": "沒有回應。"
+  },
+  "panel_err_stop_auto_failed": {
+    "message": "停止自動重新整理失敗。"
+  },
+  "panel_err_no_columns_to_refresh": {
+    "message": "沒有可重新整理的 X 欄位。"
+  },
+  "panel_err_start_auto_failed": {
+    "message": "無法開始自動重新整理。"
+  },
+  "panel_msg_auto_started": {
+    "message": "已開始自動重新整理"
+  },
+  "panel_err_action_failed": {
+    "message": "操作失敗。"
+  },
+  "panel_done_scroll_top": {
+    "message": "已將 $P1$ 個欄位捲動至頂部",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_done_reload": {
+    "message": "已重新整理 $P1$ 個欄位",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_done_initial_placement": {
+    "message": "已恢復初始排列位置"
+  },
+  "panel_done_open_settings": {
+    "message": "已開啟設定畫面"
+  },
+  "panel_done_close_all": {
+    "message": "已關閉所有視窗"
+  },
+  "panel_err_save_interval_failed": {
+    "message": "儲存間隔設定失敗。"
+  },
+  "panel_err_load_settings_failed": {
+    "message": "無法載入設定。"
+  },
+  "editor_page_title": {
+    "message": "Multi-Column for X — 版面配置編輯器"
+  },
+  "editor_tabs_aria": {
+    "message": "切換版面配置（最多 3 組）"
+  },
+  "editor_default_layout_name": {
+    "message": "版面配置 $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_col_count": {
+    "message": "$P1$欄",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_rename_input_aria": {
+    "message": "版面配置 $P1$ 的名稱",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_rename_btn_aria": {
+    "message": "重新命名 $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_rename_btn_title": {
+    "message": "重新命名"
+  },
+  "editor_menu_btn": {
+    "message": "選單"
+  },
+  "editor_menu_aria": {
+    "message": "選單"
+  },
+  "editor_menu_active_layout": {
+    "message": "目前選取的版面"
+  },
+  "editor_menu_copy_launch_url": {
+    "message": "複製書籤啟動網址"
+  },
+  "editor_menu_copy_hint": {
+    "message": "在書籤列按右鍵 → 選擇「新增網頁」，並貼上至網址欄位。"
+  },
+  "editor_menu_reset_layout": {
+    "message": "將此版面恢復為預設狀態"
+  },
+  "editor_menu_backup_heading": {
+    "message": "全部 3 組版面備份"
+  },
+  "editor_menu_export_json": {
+    "message": "匯出 JSON"
+  },
+  "editor_menu_import_json": {
+    "message": "匯入 JSON"
+  },
+  "editor_theme_toggle_aria": {
+    "message": "切換淺色或深色主題"
+  },
+  "editor_theme_toggle_title": {
+    "message": "切換主題"
+  },
+  "editor_btn_launch": {
+    "message": "啟動多欄檢視"
+  },
+  "editor_btn_launching": {
+    "message": "啟動中..."
+  },
+  "editor_btn_closing": {
+    "message": "關閉中..."
+  },
+  "editor_bezel_aria": {
+    "message": "螢幕空間與排列設定"
+  },
+  "editor_monitor_select_aria": {
+    "message": "選擇目標螢幕"
+  },
+  "editor_monitor_current": {
+    "message": "目前的螢幕"
+  },
+  "editor_monitor_disconnected": {
+    "message": "未連接的螢幕（建議切換至目前的螢幕）"
+  },
+  "editor_preview_display_main": {
+    "message": "主螢幕 ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_preview_display_wqhd": {
+    "message": "WQHD ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_preview_display_ultrawide": {
+    "message": "超寬螢幕 ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_preview_display_laptop": {
+    "message": "筆記型電腦 ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_width_mode_aria": {
+    "message": "欄位寬度模式"
+  },
+  "editor_width_equal": {
+    "message": "畫面均分"
+  },
+  "editor_width_fixed": {
+    "message": "固定寬度"
+  },
+  "editor_width_fixed_select_aria": {
+    "message": "選擇固定寬度尺寸"
+  },
+  "editor_width_individual": {
+    "message": "個別調整"
+  },
+  "editor_align_aria": {
+    "message": "對齊位置"
+  },
+  "editor_align_left": {
+    "message": "靠左"
+  },
+  "editor_align_center": {
+    "message": "置中"
+  },
+  "editor_align_right": {
+    "message": "靠右"
+  },
+  "editor_gap_label": {
+    "message": "欄位間距"
+  },
+  "editor_capacity_overflow": {
+    "message": " / $P1$ px（超出 $P2$ px）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "editor_track_aria": {
+    "message": "螢幕內欄位排列"
+  },
+  "editor_drag_move_here": {
+    "message": "移至此處"
+  },
+  "editor_card_drag_tooltip": {
+    "message": "拖曳以調整順序"
+  },
+  "editor_card_delete_aria": {
+    "message": "刪除 $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_card_delete_title": {
+    "message": "刪除"
+  },
+  "editor_card_edit_panel_aria": {
+    "message": "編輯控制面板顯示按鈕"
+  },
+  "editor_card_panel_empty": {
+    "message": "無顯示按鈕（點擊以選取）"
+  },
+  "editor_card_edit_col_aria": {
+    "message": "編輯 $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_card_untitled_col": {
+    "message": "未命名欄位"
+  },
+  "editor_card_default_col": {
+    "message": "X 欄位"
+  },
+  "editor_card_fallback_col": {
+    "message": "欄位"
+  },
+  "editor_card_startup_tab_label": {
+    "message": "啟動分頁"
+  },
+  "editor_home_tab_none": {
+    "message": "不指定"
+  },
+  "editor_home_tab_nth": {
+    "message": "第 $P1$ 個",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_card_resize_tooltip": {
+    "message": "拖曳以調整寬度"
+  },
+  "editor_add_slot_label": {
+    "message": "新增欄位"
+  },
+  "editor_add_slot_limit_label": {
+    "message": "上限 $P1$ 欄",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_add_slot_limit_tooltip": {
+    "message": "最多可新增 $P1$ 個欄位",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_popover_title_col": {
+    "message": "編輯欄位"
+  },
+  "editor_popover_title_panel": {
+    "message": "控制面板顯示按鈕"
+  },
+  "editor_btn_close": {
+    "message": "關閉"
+  },
+  "editor_panel_row_drag_tooltip": {
+    "message": "上下拖曳以調整順序"
+  },
+  "editor_field_display_name": {
+    "message": "顯示名稱"
+  },
+  "editor_field_url": {
+    "message": "URL"
+  },
+  "editor_field_startup_tab": {
+    "message": "啟動時的分頁"
+  },
+  "editor_field_startup_tab_aria": {
+    "message": "啟動時的分頁編號（0～7）"
+  },
+  "editor_home_tab_help_none": {
+    "message": "0：不指定（例 1: 為你推薦 / 2: 跟隨中 / 3~: 釘選清單）"
+  },
+  "editor_home_tab_help_nth": {
+    "message": "開啟第 $P1$ 個分頁（例 1: 為你推薦 / 2: 跟隨中 / 3~: 釘選清單）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_field_col_width": {
+    "message": "此欄位的寬度"
+  },
+  "editor_field_col_width_unit": {
+    "message": "px（200～800）"
+  },
+  "editor_add_modal_title": {
+    "message": "新增欄位"
+  },
+  "editor_add_basic_section": {
+    "message": "基本頁面"
+  },
+  "editor_add_custom_section": {
+    "message": "搜尋・使用者・清單・URL"
+  },
+  "editor_add_custom_tabs_aria": {
+    "message": "指定方式"
+  },
+  "editor_custom_tab_search": {
+    "message": "搜尋"
+  },
+  "editor_custom_tab_user": {
+    "message": "使用者"
+  },
+  "editor_custom_tab_list": {
+    "message": "清單"
+  },
+  "editor_custom_tab_url": {
+    "message": "URL"
+  },
+  "editor_btn_add": {
+    "message": "新增"
+  },
+  "editor_col_title_search": {
+    "message": "搜尋: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_col_title_list_id": {
+    "message": "清單 #$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_col_title_list_slug": {
+    "message": "清單: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_running_badge": {
+    "message": "多欄檢視運作中"
+  },
+  "editor_running_title": {
+    "message": "正在顯示「$P1$」",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_running_desc": {
+    "message": "若要編輯版面配置，請先關閉所有視窗。"
+  },
+  "editor_running_btn_refocus": {
+    "message": "移至最前"
+  },
+  "editor_toast_undo": {
+    "message": "復原"
+  },
+  "form_placeholder_search": {
+    "message": "搜尋關鍵字（例：AI 代理）"
+  },
+  "form_placeholder_user": {
+    "message": "使用者 ID（例：@XDevelopers）"
+  },
+  "form_placeholder_list": {
+    "message": "清單 ID 或網址（例：123456789）"
+  },
+  "form_placeholder_url": {
+    "message": "任意 X 頁面網址（例：https://x.com/explore/tabs/trending）"
+  },
+  "form_err_invalid_x_url_inline": {
+    "message": "請輸入有效的 x.com 網址"
+  },
+  "form_err_invalid_x_url_toast": {
+    "message": "請指定有效的 X（x.com）網址"
+  },
+  "form_err_empty_input": {
+    "message": "請輸入內容。"
+  },
+  "form_err_invalid_search": {
+    "message": "請輸入有效的搜尋關鍵字或 X 搜尋頁面網址。"
+  },
+  "form_err_not_search_url": {
+    "message": "這不是 X 搜尋頁面網址，請切換至「URL」分頁新增。"
+  },
+  "form_err_user_has_slash": {
+    "message": "請僅輸入使用者 ID（例：@XDevelopers）。個別頁面請改由「URL」分頁新增。"
+  },
+  "form_err_user_reserved": {
+    "message": "X 的功能頁面名稱無法作為使用者 ID，請使用「基本頁面」或「URL」分頁。"
+  },
+  "form_err_user_format": {
+    "message": "請輸入有效的使用者 ID（1～15 個英數字或底線 _）。"
+  },
+  "form_err_invalid_list": {
+    "message": "請輸入 5～25 位數的清單 ID，或有效的 X 清單網址（x.com/i/lists/...）。"
+  },
+  "form_err_invalid_custom_url": {
+    "message": "請指定有效的 x.com 網址（不允許外部網站或轉址連結）。"
+  },
+  "form_err_malformed_url": {
+    "message": "請以正確的網址格式輸入。"
+  },
+  "toast_no_bg_response": {
+    "message": "背景服務沒有回應。"
+  },
+  "toast_save_failed": {
+    "message": "儲存設定失敗：$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_locked_cannot_switch": {
+    "message": "多欄檢視運作中無法切換版面配置"
+  },
+  "toast_url_reverted": {
+    "message": "由於網址無效，已還原為修改前的網址"
+  },
+  "toast_col_deleted": {
+    "message": "已刪除「$P1$」",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_launch_url_copied": {
+    "message": "已複製「$P1$」的啟動網址",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_copy_url_failed": {
+    "message": "複製網址失敗：$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_json_exported": {
+    "message": "已匯出全部 3 組版面配置的設定 JSON"
+  },
+  "toast_import_blocked_running": {
+    "message": "多欄檢視運作中無法匯入 JSON，請先關閉所有視窗後再試。"
+  },
+  "toast_import_file_too_large": {
+    "message": "檔案過大（請選擇 1 MB 以下的 JSON 檔案）"
+  },
+  "toast_import_read_error": {
+    "message": "讀取 JSON 檔案失敗"
+  },
+  "toast_import_invalid_json": {
+    "message": "不是有效的版面配置 JSON 檔案"
+  },
+  "toast_import_warn_note": {
+    "message": "（已自動修正 $P1$ 項設定）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_imported_workspace": {
+    "message": "已匯入 3 組版面配置的設定 JSON$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_imported_single": {
+    "message": "已將設定 JSON 匯入至「$P1$」$P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "toast_import_parse_error": {
+    "message": "解析 JSON 失敗"
+  },
+  "toast_layout_reset": {
+    "message": "已將「$P1$」恢復為預設狀態",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_launch_need_col": {
+    "message": "啟動前請至少新增 1 個 X 欄位"
+  },
+  "toast_launch_overflow": {
+    "message": "超出螢幕寬度 $P1$ px，請改用「畫面均分」或減少欄位寬度與數量。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_launched_preview": {
+    "message": "已啟動「$P1$」（控制面板＋$P2$ 欄・共 $P3$ px）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "toast_launch_failed": {
+    "message": "啟動多欄檢視失敗"
+  },
+  "toast_launched_with_warn": {
+    "message": "已啟動「$P1$」（$P2$）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "toast_launched_ok": {
+    "message": "已啟動「$P1$」（$P2$ 欄）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "toast_closed_all": {
+    "message": "已關閉所有多欄視窗"
+  },
+  "toast_close_partial_error": {
+    "message": "部分視窗無法關閉"
+  },
+  "toast_refocused_preview": {
+    "message": "已將展開中的所有視窗依初始排列移至最前（預覽）"
+  },
+  "toast_refocus_failed": {
+    "message": "無法將開啟中的視窗移至最前"
+  },
+  "toast_refocused_with_warn": {
+    "message": "已將開啟中的視窗移至最前（$P1$）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_refocused_ok": {
+    "message": "已將開啟中的視窗移至最前"
+  },
+  "toast_already_running": {
+    "message": "「$P1$」正在運作中，若要切換請先按下「全部關閉」。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_geo_err_overflow": {
+    "message": "超出螢幕工作區域寬度，請調整欄位寬度、數量或間距。"
+  },
+  "bg_geo_err_no_columns": {
+    "message": "請至少設定 1 個要顯示的 X 欄位。"
+  },
+  "bg_set_warn_panel_item_added": {
+    "message": "已自動補齊控制面板缺少的項目「$P1$」。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_legacy_panel_merged": {
+    "message": "已將舊版控制面板項目合併為「恢復排列」。"
+  },
+  "bg_set_warn_refresh_clamped": {
+    "message": "為避免觸發 X 使用限制，已將自動重新整理間隔（$P1$ 秒）自動調整為 1 分鐘（60 秒）。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_err_invalid_format": {
+    "message": "設定資料格式不正確。"
+  },
+  "bg_set_warn_legacy_columns_converted": {
+    "message": "已將舊版版面配置格式轉換為目前格式。"
+  },
+  "bg_set_err_missing_items": {
+    "message": "找不到欄位清單（items）。"
+  },
+  "bg_set_warn_bad_item_skipped": {
+    "message": "已略過無效的欄位項目。"
+  },
+  "bg_set_warn_dup_panel_skipped": {
+    "message": "已移除重複的控制面板項目。"
+  },
+  "bg_set_warn_hidden_col_dropped": {
+    "message": "已排除舊版設為隱藏的欄位「$P1$」。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_max_cols_exceeded": {
+    "message": "已略過超過上限（$P1$ 欄）的項目。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_bad_url_skipped": {
+    "message": "已略過網址無效的欄位「$P1$」。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_err_invalid_ws_format": {
+    "message": "工作區資料格式不正確。"
+  },
+  "bg_set_err_no_valid_layouts": {
+    "message": "未包含有效的版面配置設定。"
+  },
+  "bg_set_warn_max_layouts_exceeded": {
+    "message": "已捨棄超過上限（$P1$ 組版面）的設定。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_slot_corrupted": {
+    "message": "版面配置 $P1$ 設定損毀，已使用預設值還原。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_slot_missing": {
+    "message": "已使用預設值補齊缺少的版面配置 $P1$。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_sw_err_reload_in_progress": {
+    "message": "正在執行重新整理作業。"
+  },
+  "bg_sw_err_invalid_refresh": {
+    "message": "無效的重新整理間隔（請選擇 1 分鐘至 15 分鐘）。"
+  },
+  "bg_sw_err_unknown_action": {
+    "message": "未知的操作。"
+  },
+  "bg_auto_err_alarms_unavailable": {
+    "message": "無法使用自動重新整理排程功能（alarms）。"
+  },
+  "bg_auto_err_stopped": {
+    "message": "自動重新整理已停止。"
+  },
+  "bg_auto_err_no_panel_or_col": {
+    "message": "沒有可進行自動重新整理的控制面板或 X 欄位。"
+  },
+  "bg_auto_fb_reloaded": {
+    "message": "已自動重新整理 $P1$ 個欄位",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_auto_fb_unknown_detail": {
+    "message": "原因不明"
+  },
+  "bg_auto_fb_stopped_failures": {
+    "message": "自動重新整理連續失敗 $P1$ 次，已自動停止（$P2$）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "bg_auto_fb_retry": {
+    "message": "自動重新整理失敗（第 $P1$/$P2$ 次・下次將重試）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "bg_wm_warn_corrupt_settings_reset": {
+    "message": "已儲存的設定格式有誤，已使用預設設定啟動。"
+  },
+  "bg_wm_err_save_settings_invalid": {
+    "message": "設定資料無效，無法儲存。"
+  },
+  "bg_wm_warn_corrupt_ws_reset": {
+    "message": "已儲存的工作區格式有誤，已使用預設版面配置啟動。"
+  },
+  "bg_wm_err_save_ws_invalid": {
+    "message": "工作區資料無效，無法儲存。"
+  },
+  "bg_wm_pos_left": {
+    "message": "・左"
+  },
+  "bg_wm_pos_right": {
+    "message": "・右"
+  },
+  "bg_wm_pos_top": {
+    "message": "・上"
+  },
+  "bg_wm_pos_bottom": {
+    "message": "・下"
+  },
+  "bg_wm_pos_x": {
+    "message": "・X:$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_pos_primary": {
+    "message": "・主螢幕"
+  },
+  "bg_wm_err_display_info": {
+    "message": "無法取得螢幕資訊。"
+  },
+  "bg_wm_display_label": {
+    "message": "螢幕 $P1$ ($P2$×$P3$$P4$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "bg_wm_display_label_coords": {
+    "message": "螢幕 $P1$ ($P2$×$P3$$P4$ [$P5$,$P6$])",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      },
+      "p5": {
+        "content": "$5"
+      },
+      "p6": {
+        "content": "$6"
+      }
+    }
+  },
+  "bg_wm_notice_fallback_display": {
+    "message": "所選螢幕未連接，已改於目前的螢幕顯示"
+  },
+  "bg_wm_err_measure_window": {
+    "message": "無法確認視窗的實際尺寸。"
+  },
+  "bg_wm_notice_os_min_width_overflow": {
+    "message": "因作業系統最小視窗寬度限制而超出工作區域 $P1$px，已盡量減少重疊進行排列。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_adjust_item": {
+    "message": "$P1$：$P2$→$P3$px",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "bg_wm_adjust_joiner": {
+    "message": "、"
+  },
+  "bg_wm_warn_os_width_adjust": {
+    "message": "系統寬度修正：$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_err_invalid_layout": {
+    "message": "無效的版面配置設定。"
+  },
+  "bg_wm_err_launch_aborted": {
+    "message": "已中止啟動。"
+  },
+  "bg_wm_err_create_window": {
+    "message": "無法建立視窗。"
+  },
+  "bg_wm_warn_close_old_partial": {
+    "message": "部分舊視窗無法關閉。"
+  },
+  "bg_wm_err_no_open_windows": {
+    "message": "沒有展開中的視窗。"
+  },
+  "bg_wm_err_apply_layout_first": {
+    "message": "請先從設定畫面啟動版面配置。"
+  },
+  "bg_wm_err_realign_aborted": {
+    "message": "已中止重新排列。"
+  },
+  "bg_wm_err_rollback_note": {
+    "message": "$P1$（已盡可能還原至原本的位置）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_err_close_partial": {
+    "message": "部分視窗無法關閉。"
+  },
+  "bg_wm_warn_windows_moved": {
+    "message": "視窗位置已變更（可按「恢復排列」還原）。"
+  },
+  "bg_wm_tab_selected_ok": {
+    "message": "已確認選取分頁"
+  },
+  "bg_xa_tab_reason_not_found": {
+    "message": "找不到分頁"
+  },
+  "bg_xa_tab_reason_unconfirmed": {
+    "message": "無法確認分頁選取狀態"
+  },
+  "bg_xa_tab_reason_not_home": {
+    "message": "目前未顯示首頁畫面"
+  },
+  "bg_xa_tab_reason_timeout": {
+    "message": "等待頁面載入逾時"
+  },
+  "bg_xa_tab_reason_error": {
+    "message": "發生執行錯誤"
+  },
+  "bg_xa_tab_reason_missing": {
+    "message": "目標視窗已關閉"
+  },
+  "bg_xa_tab_reason_cancelled": {
+    "message": "已中止"
+  },
+  "bg_xa_tab_reason_pending": {
+    "message": "未確認"
+  },
+  "bg_xa_tab_warning_fmt": {
+    "message": "$P1$：分頁 $P2$（$P3$）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "bg_xa_err_no_target_windows": {
+    "message": "沒有目標 X 視窗。"
+  },
+  "bg_xa_warn_scroll_failed": {
+    "message": "$P1$：捲動失敗",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_scroll_timeout": {
+    "message": "$P1$：捲動回應逾時",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_err_no_scrollable_cols": {
+    "message": "沒有可操作的 X 欄位。"
+  },
+  "bg_xa_warn_reload_start_failed": {
+    "message": "$P1$：無法開始重新整理",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_auth_skipped": {
+    "message": "$P1$：目前為登入或驗證畫面，已略過自動重新整理",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_closed_during_reload": {
+    "message": "$P1$：重新整理期間已關閉",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_load_unconfirmed": {
+    "message": "$P1$：未能確認載入完成",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_not_x_page": {
+    "message": "$P1$：無法確認 X 頁面",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_auth_required": {
+    "message": "$P1$：需要登入或進行帳號驗證",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_post_check_failed": {
+    "message": "$P1$：重新整理後的確認失敗",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_reload_cancelled": {
+    "message": "已中止重新整理作業（已開始載入的分頁除外）。"
+  },
+  "bg_xa_err_no_reloadable_cols": {
+    "message": "沒有可重新整理的 X 欄位。"
+  }
+}

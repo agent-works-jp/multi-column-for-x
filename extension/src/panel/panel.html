@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>操作パネル - Multi-Column for X</title>
+  <link rel="stylesheet" href="../styles/tokens.css">
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <main class="panel">
+    <header class="panel-header">
+      <div class="panel-title-row">
+        <span class="status-dot" id="statusDot" aria-hidden="true"></span>
+        <h1 data-i18n="panel_title">操作パネル</h1>
+      </div>
+      <p id="panelStatus" role="status" data-i18n="panel_status_idle">待機中</p>
+    </header>
+
+    <div id="panelContainer" class="panel-container"></div>
+
+    <!-- 全操作ボタンが OFF の場合でも設定画面へ復帰できるようにする案内ブロック -->
+    <div id="empty" class="panel-empty" hidden>
+      <p class="panel-note" data-i18n="panel_empty_note">表示する操作がありません</p>
+      <button type="button" id="emptyOpenSettingsBtn" class="empty-settings-btn" data-i18n="panel_empty_open_settings">設定画面を開く</button>
+    </div>
+
+    <p id="feedback" class="panel-feedback" role="status" aria-live="polite"></p>
+  </main>
+
+  <script type="module" src="panel.js"></script>
+</body>
+</html>

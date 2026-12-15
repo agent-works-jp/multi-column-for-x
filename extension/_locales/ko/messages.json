@@ -1,0 +1,1195 @@
+{
+  "ext_description": {
+    "message": "여러 X(구 Twitter) 페이지를 독립 창으로 나란히 자동 정렬하고 한 번에 제어하는 비공식 확장 프로그램입니다."
+  },
+  "ext_action_title": {
+    "message": "Multi-Column for X 열기"
+  },
+  "preset_home": {
+    "message": "홈"
+  },
+  "preset_notifications": {
+    "message": "알림"
+  },
+  "preset_mentions": {
+    "message": "멘션"
+  },
+  "preset_chat": {
+    "message": "채팅"
+  },
+  "preset_explore": {
+    "message": "탐색하기"
+  },
+  "preset_bookmarks": {
+    "message": "북마크"
+  },
+  "preset_likes": {
+    "message": "마음에 들어요"
+  },
+  "preset_grok": {
+    "message": "Grok"
+  },
+  "refresh_every_1m": {
+    "message": "1분마다"
+  },
+  "refresh_every_3m": {
+    "message": "3분마다"
+  },
+  "refresh_every_5m": {
+    "message": "5분마다"
+  },
+  "refresh_every_10m": {
+    "message": "10분마다"
+  },
+  "refresh_every_15m": {
+    "message": "15분마다"
+  },
+  "refresh_badge_min": {
+    "message": "$P1$분",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refresh_select_min": {
+    "message": "$P1$분",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_page_title": {
+    "message": "컨트롤 패널 - Multi-Column for X"
+  },
+  "panel_title": {
+    "message": "컨트롤 패널"
+  },
+  "panel_status_idle": {
+    "message": "대기 중"
+  },
+  "panel_status_open_count": {
+    "message": "$P1$개 컬럼 열림",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_empty_note": {
+    "message": "표시할 작업이 없습니다"
+  },
+  "panel_empty_open_settings": {
+    "message": "설정 열기"
+  },
+  "panel_act_scroll_top": {
+    "message": "맨 위로"
+  },
+  "panel_act_scroll_top_desc": {
+    "message": "열려 있는 모든 X 컬럼을 맨 위로 이동합니다"
+  },
+  "panel_act_reload": {
+    "message": "모두 새로고침"
+  },
+  "panel_act_reload_desc": {
+    "message": "열려 있는 모든 X 컬럼을 새로고침합니다"
+  },
+  "panel_act_auto_refresh": {
+    "message": "자동 새로고침"
+  },
+  "panel_act_auto_refresh_desc": {
+    "message": "선택한 간격(1분~15분)마다 자동으로 새로고침합니다"
+  },
+  "panel_act_initial_placement": {
+    "message": "초기 배치"
+  },
+  "panel_act_initial_placement_desc": {
+    "message": "열려 있는 화면은 새로고침하지 않고 설정된 구성과 위치로 되돌려 맨 앞에 표시합니다"
+  },
+  "panel_act_settings": {
+    "message": "설정 화면"
+  },
+  "panel_act_settings_desc": {
+    "message": "레이아웃 편집기를 엽니다"
+  },
+  "panel_act_close_all": {
+    "message": "모두 닫기"
+  },
+  "panel_act_close_all_desc": {
+    "message": "열려 있는 모든 멀티 컬럼 창을 닫습니다"
+  },
+  "panel_auto_toggle_aria": {
+    "message": "자동 새로고침 시작 또는 중지"
+  },
+  "panel_auto_interval_aria": {
+    "message": "자동 새로고침 간격"
+  },
+  "panel_auto_state_paused": {
+    "message": "일시 중지됨"
+  },
+  "panel_auto_state_next": {
+    "message": "실행 중 · 다음 $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_auto_state_refreshing": {
+    "message": "실행 중 · 새로고침 중…"
+  },
+  "panel_auto_short_warn": {
+    "message": "짧은 간격은 X 이용 제한에 주의하세요"
+  },
+  "panel_err_no_response": {
+    "message": "응답이 없습니다."
+  },
+  "panel_err_stop_auto_failed": {
+    "message": "자동 새로고침 중지에 실패했습니다."
+  },
+  "panel_err_no_columns_to_refresh": {
+    "message": "새로고침할 X 컬럼이 없습니다."
+  },
+  "panel_err_start_auto_failed": {
+    "message": "자동 새로고침을 시작할 수 없습니다."
+  },
+  "panel_msg_auto_started": {
+    "message": "자동 새로고침을 시작했습니다"
+  },
+  "panel_err_action_failed": {
+    "message": "작업에 실패했습니다."
+  },
+  "panel_done_scroll_top": {
+    "message": "$P1$개 컬럼을 맨 위로 이동했습니다",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_done_reload": {
+    "message": "$P1$개 컬럼을 새로고침했습니다",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_done_initial_placement": {
+    "message": "초기 배치로 되돌렸습니다"
+  },
+  "panel_done_open_settings": {
+    "message": "설정 화면을 열었습니다"
+  },
+  "panel_done_close_all": {
+    "message": "모든 창을 닫았습니다"
+  },
+  "panel_err_save_interval_failed": {
+    "message": "간격 저장에 실패했습니다."
+  },
+  "panel_err_load_settings_failed": {
+    "message": "설정을 불러올 수 없습니다."
+  },
+  "editor_page_title": {
+    "message": "Multi-Column for X — 레이아웃 편집기"
+  },
+  "editor_tabs_aria": {
+    "message": "레이아웃 전환 (최대 3개)"
+  },
+  "editor_default_layout_name": {
+    "message": "레이아웃 $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_col_count": {
+    "message": "$P1$열",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_rename_input_aria": {
+    "message": "레이아웃 $P1$ 이름",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_rename_btn_aria": {
+    "message": "$P1$ 이름 변경",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_rename_btn_title": {
+    "message": "이름 변경"
+  },
+  "editor_menu_btn": {
+    "message": "메뉴"
+  },
+  "editor_menu_aria": {
+    "message": "메뉴"
+  },
+  "editor_menu_active_layout": {
+    "message": "선택된 레이아웃"
+  },
+  "editor_menu_copy_launch_url": {
+    "message": "북마크 실행용 URL 복사"
+  },
+  "editor_menu_copy_hint": {
+    "message": "북마크 바 우클릭 → \"페이지 추가\"의 URL 칸에 붙여넣으세요."
+  },
+  "editor_menu_reset_layout": {
+    "message": "이 레이아웃을 초기 상태로 되돌리기"
+  },
+  "editor_menu_backup_heading": {
+    "message": "전체 3개 레이아웃 백업"
+  },
+  "editor_menu_export_json": {
+    "message": "JSON 내보내기"
+  },
+  "editor_menu_import_json": {
+    "message": "JSON 가져오기"
+  },
+  "editor_theme_toggle_aria": {
+    "message": "라이트/다크 테마 전환"
+  },
+  "editor_theme_toggle_title": {
+    "message": "테마 전환"
+  },
+  "editor_btn_launch": {
+    "message": "멀티 컬럼 실행"
+  },
+  "editor_btn_launching": {
+    "message": "실행 중..."
+  },
+  "editor_btn_closing": {
+    "message": "종료 중..."
+  },
+  "editor_bezel_aria": {
+    "message": "모니터 공간 및 배치 설정"
+  },
+  "editor_monitor_select_aria": {
+    "message": "대상 모니터 선택"
+  },
+  "editor_monitor_current": {
+    "message": "현재 모니터"
+  },
+  "editor_monitor_disconnected": {
+    "message": "연결되지 않은 모니터 (현재 모니터로 전환 권장)"
+  },
+  "editor_preview_display_main": {
+    "message": "기본 ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_preview_display_wqhd": {
+    "message": "WQHD ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_preview_display_ultrawide": {
+    "message": "울트라와이드 ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_preview_display_laptop": {
+    "message": "노트북 ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_width_mode_aria": {
+    "message": "컬럼 너비 모드"
+  },
+  "editor_width_equal": {
+    "message": "화면 균등"
+  },
+  "editor_width_fixed": {
+    "message": "고정 폭"
+  },
+  "editor_width_fixed_select_aria": {
+    "message": "고정 폭 크기 선택"
+  },
+  "editor_width_individual": {
+    "message": "개별 조정"
+  },
+  "editor_align_aria": {
+    "message": "정렬 위치"
+  },
+  "editor_align_left": {
+    "message": "왼쪽"
+  },
+  "editor_align_center": {
+    "message": "가운데"
+  },
+  "editor_align_right": {
+    "message": "오른쪽"
+  },
+  "editor_gap_label": {
+    "message": "컬럼 간격"
+  },
+  "editor_capacity_overflow": {
+    "message": " / $P1$ px ($P2$ px 초과)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "editor_track_aria": {
+    "message": "모니터 내 컬럼 배치"
+  },
+  "editor_drag_move_here": {
+    "message": "여기로 이동"
+  },
+  "editor_card_drag_tooltip": {
+    "message": "드래그하여 순서 변경"
+  },
+  "editor_card_delete_aria": {
+    "message": "$P1$ 삭제",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_card_delete_title": {
+    "message": "삭제"
+  },
+  "editor_card_edit_panel_aria": {
+    "message": "컨트롤 패널 표시 버튼 편집"
+  },
+  "editor_card_panel_empty": {
+    "message": "표시 버튼 없음 (클릭하여 선택)"
+  },
+  "editor_card_edit_col_aria": {
+    "message": "$P1$ 편집",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_card_untitled_col": {
+    "message": "제목 없는 컬럼"
+  },
+  "editor_card_default_col": {
+    "message": "X 컬럼"
+  },
+  "editor_card_fallback_col": {
+    "message": "컬럼"
+  },
+  "editor_card_startup_tab_label": {
+    "message": "시작 탭"
+  },
+  "editor_home_tab_none": {
+    "message": "지정 안 함"
+  },
+  "editor_home_tab_nth": {
+    "message": "$P1$번째",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_card_resize_tooltip": {
+    "message": "드래그하여 너비 조정"
+  },
+  "editor_add_slot_label": {
+    "message": "컬럼 추가"
+  },
+  "editor_add_slot_limit_label": {
+    "message": "최대 $P1$개 컬럼",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_add_slot_limit_tooltip": {
+    "message": "추가할 수 있는 컬럼은 최대 $P1$개까지입니다",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_popover_title_col": {
+    "message": "컬럼 편집"
+  },
+  "editor_popover_title_panel": {
+    "message": "컨트롤 패널 표시 버튼"
+  },
+  "editor_btn_close": {
+    "message": "닫기"
+  },
+  "editor_panel_row_drag_tooltip": {
+    "message": "위아래로 드래그하여 순서 변경"
+  },
+  "editor_field_display_name": {
+    "message": "표시 이름"
+  },
+  "editor_field_url": {
+    "message": "URL"
+  },
+  "editor_field_startup_tab": {
+    "message": "시작 시 탭"
+  },
+  "editor_field_startup_tab_aria": {
+    "message": "시작 시 탭 번호 (0~7)"
+  },
+  "editor_home_tab_help_none": {
+    "message": "0: 지정 안 함 (예 1: 추천 / 2: 팔로우 중 / 3~: 고정 리스트)"
+  },
+  "editor_home_tab_help_nth": {
+    "message": "$P1$번째 탭 열기 (예 1: 추천 / 2: 팔로우 중 / 3~: 고정 리스트)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_field_col_width": {
+    "message": "이 컬럼의 너비"
+  },
+  "editor_field_col_width_unit": {
+    "message": "px (200~800)"
+  },
+  "editor_add_modal_title": {
+    "message": "컬럼 추가"
+  },
+  "editor_add_basic_section": {
+    "message": "기본 페이지"
+  },
+  "editor_add_custom_section": {
+    "message": "검색 · 사용자 · 리스트 · URL"
+  },
+  "editor_add_custom_tabs_aria": {
+    "message": "지정 방법"
+  },
+  "editor_custom_tab_search": {
+    "message": "검색"
+  },
+  "editor_custom_tab_user": {
+    "message": "사용자"
+  },
+  "editor_custom_tab_list": {
+    "message": "리스트"
+  },
+  "editor_custom_tab_url": {
+    "message": "URL"
+  },
+  "editor_btn_add": {
+    "message": "추가"
+  },
+  "editor_col_title_search": {
+    "message": "검색: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_col_title_list_id": {
+    "message": "리스트 #$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_col_title_list_slug": {
+    "message": "리스트: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_running_badge": {
+    "message": "멀티 컬럼 실행 중"
+  },
+  "editor_running_title": {
+    "message": "\"$P1$\" 표시 중",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_running_desc": {
+    "message": "레이아웃을 편집하려면 먼저 모든 창을 닫아 주세요."
+  },
+  "editor_running_btn_refocus": {
+    "message": "다시 표시"
+  },
+  "editor_toast_undo": {
+    "message": "실행 취소"
+  },
+  "form_placeholder_search": {
+    "message": "검색어 (예: AI 에이전트)"
+  },
+  "form_placeholder_user": {
+    "message": "사용자 ID (예: @XDevelopers)"
+  },
+  "form_placeholder_list": {
+    "message": "리스트 ID 또는 URL (예: 123456789)"
+  },
+  "form_placeholder_url": {
+    "message": "원하는 X 페이지 URL (예: https://x.com/explore/tabs/trending)"
+  },
+  "form_err_invalid_x_url_inline": {
+    "message": "유효한 x.com URL을 입력해 주세요"
+  },
+  "form_err_invalid_x_url_toast": {
+    "message": "유효한 X(x.com) URL을 지정해 주세요"
+  },
+  "form_err_empty_input": {
+    "message": "값을 입력해 주세요."
+  },
+  "form_err_invalid_search": {
+    "message": "유효한 검색어 또는 X 검색 페이지 URL을 입력해 주세요."
+  },
+  "form_err_not_search_url": {
+    "message": "검색 페이지가 아닌 X URL입니다. \"URL\" 탭으로 전환하여 추가해 주세요."
+  },
+  "form_err_user_has_slash": {
+    "message": "사용자 ID만 입력해 주세요 (예: @XDevelopers). 개별 페이지는 \"URL\" 탭에서 추가할 수 있습니다."
+  },
+  "form_err_user_reserved": {
+    "message": "X 기능 페이지 이름은 사용자 ID로 지정할 수 없습니다. \"기본 페이지\" 또는 \"URL\" 탭을 사용해 주세요."
+  },
+  "form_err_user_format": {
+    "message": "유효한 사용자 ID(영문, 숫자, 밑줄 _ 조합 1~15자)를 입력해 주세요."
+  },
+  "form_err_invalid_list": {
+    "message": "5~25자리 리스트 ID 또는 유효한 X 리스트 URL(x.com/i/lists/...)을 입력해 주세요."
+  },
+  "form_err_invalid_custom_url": {
+    "message": "유효한 x.com URL을 지정해 주세요 (외부 사이트 및 리다이렉트 불가)."
+  },
+  "form_err_malformed_url": {
+    "message": "올바른 URL 형식으로 입력해 주세요."
+  },
+  "toast_no_bg_response": {
+    "message": "백그라운드 서비스에서 응답이 없습니다."
+  },
+  "toast_save_failed": {
+    "message": "설정 저장에 실패했습니다: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_locked_cannot_switch": {
+    "message": "실행 중에는 레이아웃을 전환할 수 없습니다"
+  },
+  "toast_url_reverted": {
+    "message": "유효하지 않은 URL이므로 변경 전 URL로 되돌렸습니다"
+  },
+  "toast_col_deleted": {
+    "message": "\"$P1$\" 컬럼을 삭제했습니다",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_launch_url_copied": {
+    "message": "\"$P1$\" 실행용 URL을 복사했습니다",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_copy_url_failed": {
+    "message": "URL 복사에 실패했습니다: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_json_exported": {
+    "message": "전체 3개 레이아웃 설정 JSON을 내보냈습니다"
+  },
+  "toast_import_blocked_running": {
+    "message": "멀티 컬럼 실행 중에는 JSON을 가져올 수 없습니다. 먼저 모두 닫아 주세요."
+  },
+  "toast_import_file_too_large": {
+    "message": "파일 크기가 너무 큽니다 (1MB 이하의 JSON 파일을 선택해 주세요)"
+  },
+  "toast_import_read_error": {
+    "message": "JSON 파일 읽기에 실패했습니다"
+  },
+  "toast_import_invalid_json": {
+    "message": "유효한 레이아웃 JSON 파일이 아닙니다"
+  },
+  "toast_import_warn_note": {
+    "message": " (일부 설정 자동 보정: $P1$건)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_imported_workspace": {
+    "message": "3개 레이아웃 설정 JSON을 가져왔습니다$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_imported_single": {
+    "message": "\"$P1$\"에 설정 JSON을 가져왔습니다$P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "toast_import_parse_error": {
+    "message": "JSON 분석에 실패했습니다"
+  },
+  "toast_layout_reset": {
+    "message": "\"$P1$\" 레이아웃을 초기 상태로 되돌렸습니다",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_launch_need_col": {
+    "message": "실행하려면 X 컬럼을 1개 이상 추가해 주세요"
+  },
+  "toast_launch_overflow": {
+    "message": "화면 너비를 $P1$ px 초과했습니다. \"화면 균등\"으로 바꾸거나 너비·컬럼 수를 줄여 주세요.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_launched_preview": {
+    "message": "\"$P1$\" 실행됨 (컨트롤 패널 + $P2$개 컬럼 · 합계 $P3$ px)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "toast_launch_failed": {
+    "message": "멀티 컬럼 실행에 실패했습니다"
+  },
+  "toast_launched_with_warn": {
+    "message": "\"$P1$\" 실행됨 ($P2$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "toast_launched_ok": {
+    "message": "\"$P1$\" 실행됨 ($P2$개 컬럼)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "toast_closed_all": {
+    "message": "모든 멀티 컬럼 창을 닫았습니다"
+  },
+  "toast_close_partial_error": {
+    "message": "일부 창을 닫지 못했습니다"
+  },
+  "toast_refocused_preview": {
+    "message": "열려 있는 모든 창을 초기 배치로 맨 앞에 표시했습니다 (미리보기)"
+  },
+  "toast_refocus_failed": {
+    "message": "열려 있는 창을 다시 표시할 수 없습니다"
+  },
+  "toast_refocused_with_warn": {
+    "message": "열려 있는 창을 맨 앞에 표시했습니다 ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_refocused_ok": {
+    "message": "열려 있는 창을 맨 앞에 표시했습니다"
+  },
+  "toast_already_running": {
+    "message": "\"$P1$\" 레이아웃이 실행 중입니다. 전환하려면 먼저 \"모두 닫기\"를 눌러 주세요.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_geo_err_overflow": {
+    "message": "작업 영역의 가로 너비를 초과했습니다. 컬럼 너비, 개수 또는 간격을 조정해 주세요."
+  },
+  "bg_geo_err_no_columns": {
+    "message": "표시할 X 컬럼을 1개 이상 설정해 주세요."
+  },
+  "bg_set_warn_panel_item_added": {
+    "message": "컨트롤 패널의 누락된 항목 \"$P1$\"을(를) 자동 보완했습니다.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_legacy_panel_merged": {
+    "message": "이전 버전의 컨트롤 패널 항목(맨 앞 표시·재정렬)을 \"초기 배치\"로 통합했습니다."
+  },
+  "bg_set_warn_refresh_clamped": {
+    "message": "자동 새로고침 간격($P1$초)을 X 이용 제한 방지를 위해 1분(60초)으로 자동 조정했습니다.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_err_invalid_format": {
+    "message": "설정 데이터 형식이 올바르지 않습니다."
+  },
+  "bg_set_warn_legacy_columns_converted": {
+    "message": "이전 버전의 레이아웃 형식을 현재 형식으로 변환했습니다."
+  },
+  "bg_set_err_missing_items": {
+    "message": "컬럼 목록(items)을 찾을 수 없습니다."
+  },
+  "bg_set_warn_bad_item_skipped": {
+    "message": "잘못된 컬럼 항목을 건너뛰었습니다."
+  },
+  "bg_set_warn_dup_panel_skipped": {
+    "message": "중복된 컨트롤 패널 항목을 정리했습니다."
+  },
+  "bg_set_warn_hidden_col_dropped": {
+    "message": "숨김 처리되어 있던 이전 컬럼 \"$P1$\"을(를) 제외했습니다.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_max_cols_exceeded": {
+    "message": "최대 한도($P1$개 컬럼)를 초과한 항목을 생략했습니다.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_bad_url_skipped": {
+    "message": "유효하지 않은 URL의 컬럼 \"$P1$\"을(를) 건너뛰었습니다.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_err_invalid_ws_format": {
+    "message": "워크스페이스 데이터 형식이 올바르지 않습니다."
+  },
+  "bg_set_err_no_valid_layouts": {
+    "message": "유효한 레이아웃 설정이 포함되어 있지 않습니다."
+  },
+  "bg_set_warn_max_layouts_exceeded": {
+    "message": "최대 한도($P1$개 레이아웃)를 초과한 설정을 잘라냈습니다.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_slot_corrupted": {
+    "message": "레이아웃 $P1$ 설정이 손상되어 초기 설정으로 보완했습니다.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_slot_missing": {
+    "message": "누락된 레이아웃 $P1$을(를) 초기 설정으로 보완했습니다.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_sw_err_reload_in_progress": {
+    "message": "새로고침 작업을 실행 중입니다."
+  },
+  "bg_sw_err_invalid_refresh": {
+    "message": "유효하지 않은 새로고침 간격입니다 (1분~15분 중에서 선택해 주세요)."
+  },
+  "bg_sw_err_unknown_action": {
+    "message": "알 수 없는 작업입니다."
+  },
+  "bg_auto_err_alarms_unavailable": {
+    "message": "자동 새로고침 예약 기능(alarms)을 사용할 수 없습니다."
+  },
+  "bg_auto_err_stopped": {
+    "message": "자동 새로고침이 중지되었습니다."
+  },
+  "bg_auto_err_no_panel_or_col": {
+    "message": "자동 새로고침할 수 있는 컨트롤 패널 또는 X 컬럼이 없습니다."
+  },
+  "bg_auto_fb_reloaded": {
+    "message": "$P1$개 컬럼을 자동 새로고침했습니다",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_auto_fb_unknown_detail": {
+    "message": "상세 불명"
+  },
+  "bg_auto_fb_stopped_failures": {
+    "message": "자동 새로고침이 $P1$회 연속 실패하여 중지되었습니다 ($P2$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "bg_auto_fb_retry": {
+    "message": "자동 새로고침 실패 ($P1$/$P2$회째 · 다음 주기에 재시도합니다)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "bg_wm_warn_corrupt_settings_reset": {
+    "message": "저장된 설정 형식이 올바르지 않아 초기 설정으로 시작했습니다."
+  },
+  "bg_wm_err_save_settings_invalid": {
+    "message": "유효하지 않은 설정 데이터이므로 저장할 수 없습니다."
+  },
+  "bg_wm_warn_corrupt_ws_reset": {
+    "message": "저장된 워크스페이스 형식이 올바르지 않아 초기 구성으로 시작했습니다."
+  },
+  "bg_wm_err_save_ws_invalid": {
+    "message": "유효하지 않은 워크스페이스 데이터이므로 저장할 수 없습니다."
+  },
+  "bg_wm_pos_left": {
+    "message": " · 왼쪽"
+  },
+  "bg_wm_pos_right": {
+    "message": " · 오른쪽"
+  },
+  "bg_wm_pos_top": {
+    "message": " · 위"
+  },
+  "bg_wm_pos_bottom": {
+    "message": " · 아래"
+  },
+  "bg_wm_pos_x": {
+    "message": " · X:$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_pos_primary": {
+    "message": " · 기본"
+  },
+  "bg_wm_err_display_info": {
+    "message": "디스플레이 정보를 가져올 수 없습니다."
+  },
+  "bg_wm_display_label": {
+    "message": "모니터 $P1$ ($P2$×$P3$$P4$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "bg_wm_display_label_coords": {
+    "message": "모니터 $P1$ ($P2$×$P3$$P4$ [$P5$,$P6$])",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      },
+      "p5": {
+        "content": "$5"
+      },
+      "p6": {
+        "content": "$6"
+      }
+    }
+  },
+  "bg_wm_notice_fallback_display": {
+    "message": "선택한 모니터가 연결되어 있지 않아 현재 모니터에 표시했습니다"
+  },
+  "bg_wm_err_measure_window": {
+    "message": "창의 실제 크기를 확인할 수 없습니다."
+  },
+  "bg_wm_notice_os_min_width_overflow": {
+    "message": "OS 최소 창 너비 보정으로 작업 영역을 $P1$px 초과하여 겹침을 최소화해 배치했습니다.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_adjust_item": {
+    "message": "$P1$: $P2$→$P3$px",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "bg_wm_adjust_joiner": {
+    "message": ", "
+  },
+  "bg_wm_warn_os_width_adjust": {
+    "message": "OS 너비 보정: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_err_invalid_layout": {
+    "message": "유효하지 않은 레이아웃 설정입니다."
+  },
+  "bg_wm_err_launch_aborted": {
+    "message": "실행을 중단했습니다."
+  },
+  "bg_wm_err_create_window": {
+    "message": "창을 생성할 수 없습니다."
+  },
+  "bg_wm_warn_close_old_partial": {
+    "message": "일부 이전 창을 닫지 못했습니다."
+  },
+  "bg_wm_err_no_open_windows": {
+    "message": "열려 있는 창이 없습니다."
+  },
+  "bg_wm_err_apply_layout_first": {
+    "message": "설정 화면에서 먼저 레이아웃을 실행해 주세요."
+  },
+  "bg_wm_err_realign_aborted": {
+    "message": "재배치를 중단했습니다."
+  },
+  "bg_wm_err_rollback_note": {
+    "message": "$P1$ (가능한 범위에서 원래 배치로 되돌렸습니다)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_err_close_partial": {
+    "message": "일부 창을 닫지 못했습니다."
+  },
+  "bg_wm_warn_windows_moved": {
+    "message": "창 배치가 변경되었습니다 (\"초기 배치\"로 되돌릴 수 있습니다)."
+  },
+  "bg_wm_tab_selected_ok": {
+    "message": "선택 확인됨"
+  },
+  "bg_xa_tab_reason_not_found": {
+    "message": "탭을 찾을 수 없습니다"
+  },
+  "bg_xa_tab_reason_unconfirmed": {
+    "message": "선택을 확인할 수 없었습니다"
+  },
+  "bg_xa_tab_reason_not_home": {
+    "message": "홈 화면이 표시되어 있지 않습니다"
+  },
+  "bg_xa_tab_reason_timeout": {
+    "message": "페이지 로딩 대기 시간이 초과되었습니다"
+  },
+  "bg_xa_tab_reason_error": {
+    "message": "실행 오류가 발생했습니다"
+  },
+  "bg_xa_tab_reason_missing": {
+    "message": "대상 창이 닫혔습니다"
+  },
+  "bg_xa_tab_reason_cancelled": {
+    "message": "중단됨"
+  },
+  "bg_xa_tab_reason_pending": {
+    "message": "미확인"
+  },
+  "bg_xa_tab_warning_fmt": {
+    "message": "$P1$: 탭 $P2$ ($P3$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "bg_xa_err_no_target_windows": {
+    "message": "대상 X 창이 없습니다."
+  },
+  "bg_xa_warn_scroll_failed": {
+    "message": "$P1$: 스크롤 실패",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_scroll_timeout": {
+    "message": "$P1$: 스크롤 응답 시간 초과",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_err_no_scrollable_cols": {
+    "message": "조작할 수 있는 X 컬럼이 없습니다."
+  },
+  "bg_xa_warn_reload_start_failed": {
+    "message": "$P1$: 새로고침 시작 실패",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_auth_skipped": {
+    "message": "$P1$: 로그인·인증 화면이므로 자동 새로고침을 건너뛰었습니다",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_closed_during_reload": {
+    "message": "$P1$: 새로고침 중 닫힘",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_load_unconfirmed": {
+    "message": "$P1$: 로딩 미확인",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_not_x_page": {
+    "message": "$P1$: X 페이지를 확인할 수 없습니다",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_auth_required": {
+    "message": "$P1$: 로그인 또는 계정 인증이 필요합니다",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_post_check_failed": {
+    "message": "$P1$: 새로고침 후 확인 실패",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_reload_cancelled": {
+    "message": "새로고침 작업을 중단했습니다 (이미 시작된 로딩 제외)."
+  },
+  "bg_xa_err_no_reloadable_cols": {
+    "message": "새로고침할 수 있는 X 컬럼이 없습니다."
+  }
+}

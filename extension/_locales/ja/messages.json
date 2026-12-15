@@ -1,0 +1,1195 @@
+{
+  "ext_description": {
+    "message": "X（旧Twitter）の複数ページを独立ウィンドウとして自動整列し、一括操作できる非公式拡張機能です（X Corp. とは無関係）。"
+  },
+  "ext_action_title": {
+    "message": "Multi-Column for X を開く"
+  },
+  "preset_home": {
+    "message": "ホーム"
+  },
+  "preset_notifications": {
+    "message": "通知"
+  },
+  "preset_mentions": {
+    "message": "メンション"
+  },
+  "preset_chat": {
+    "message": "チャット"
+  },
+  "preset_explore": {
+    "message": "話題"
+  },
+  "preset_bookmarks": {
+    "message": "ブックマーク"
+  },
+  "preset_likes": {
+    "message": "いいね"
+  },
+  "preset_grok": {
+    "message": "Grok"
+  },
+  "refresh_every_1m": {
+    "message": "1分ごと"
+  },
+  "refresh_every_3m": {
+    "message": "3分ごと"
+  },
+  "refresh_every_5m": {
+    "message": "5分ごと"
+  },
+  "refresh_every_10m": {
+    "message": "10分ごと"
+  },
+  "refresh_every_15m": {
+    "message": "15分ごと"
+  },
+  "refresh_badge_min": {
+    "message": "$P1$分",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refresh_select_min": {
+    "message": "$P1$分",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_page_title": {
+    "message": "操作パネル - Multi-Column for X"
+  },
+  "panel_title": {
+    "message": "操作パネル"
+  },
+  "panel_status_idle": {
+    "message": "待機中"
+  },
+  "panel_status_open_count": {
+    "message": "$P1$ カラム展開中",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_empty_note": {
+    "message": "表示する操作がありません"
+  },
+  "panel_empty_open_settings": {
+    "message": "設定画面を開く"
+  },
+  "panel_act_scroll_top": {
+    "message": "最上部へ"
+  },
+  "panel_act_scroll_top_desc": {
+    "message": "すべての X カラムを最上部へ移動します"
+  },
+  "panel_act_reload": {
+    "message": "すべて更新"
+  },
+  "panel_act_reload_desc": {
+    "message": "すべての X カラムを再読み込みします"
+  },
+  "panel_act_auto_refresh": {
+    "message": "自動更新"
+  },
+  "panel_act_auto_refresh_desc": {
+    "message": "指定した間隔（1分〜15分）で自動更新します"
+  },
+  "panel_act_initial_placement": {
+    "message": "初期配置"
+  },
+  "panel_act_initial_placement_desc": {
+    "message": "設定済みの構成・位置に戻して前面に再表示します（開いている画面は再読み込みなし）"
+  },
+  "panel_act_settings": {
+    "message": "設定画面"
+  },
+  "panel_act_settings_desc": {
+    "message": "レイアウトエディターを開きます"
+  },
+  "panel_act_close_all": {
+    "message": "すべて閉じる"
+  },
+  "panel_act_close_all_desc": {
+    "message": "展開中のウィンドウをすべて終了します"
+  },
+  "panel_auto_toggle_aria": {
+    "message": "自動更新を開始・停止"
+  },
+  "panel_auto_interval_aria": {
+    "message": "自動更新の間隔"
+  },
+  "panel_auto_state_paused": {
+    "message": "一時停止中"
+  },
+  "panel_auto_state_next": {
+    "message": "稼働中 · 次 $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_auto_state_refreshing": {
+    "message": "稼働中 · 更新中…"
+  },
+  "panel_auto_short_warn": {
+    "message": "短い間隔は X の利用制限に注意"
+  },
+  "panel_err_no_response": {
+    "message": "応答がありません。"
+  },
+  "panel_err_stop_auto_failed": {
+    "message": "自動更新の停止に失敗しました。"
+  },
+  "panel_err_no_columns_to_refresh": {
+    "message": "更新する X カラムがありません。"
+  },
+  "panel_err_start_auto_failed": {
+    "message": "自動更新を開始できませんでした。"
+  },
+  "panel_msg_auto_started": {
+    "message": "自動更新を開始しました"
+  },
+  "panel_err_action_failed": {
+    "message": "操作に失敗しました。"
+  },
+  "panel_done_scroll_top": {
+    "message": "$P1$ カラムを最上部へ移動しました",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_done_reload": {
+    "message": "$P1$ カラムを更新しました",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_done_initial_placement": {
+    "message": "初期配置に戻しました"
+  },
+  "panel_done_open_settings": {
+    "message": "設定画面を開きました"
+  },
+  "panel_done_close_all": {
+    "message": "ウィンドウを終了しました"
+  },
+  "panel_err_save_interval_failed": {
+    "message": "間隔の保存に失敗しました。"
+  },
+  "panel_err_load_settings_failed": {
+    "message": "設定を読み込めませんでした。"
+  },
+  "editor_page_title": {
+    "message": "Multi-Column for X — レイアウトエディター"
+  },
+  "editor_tabs_aria": {
+    "message": "レイアウト切り替え（最大3つ）"
+  },
+  "editor_default_layout_name": {
+    "message": "レイアウト $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_col_count": {
+    "message": "$P1$列",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_rename_input_aria": {
+    "message": "レイアウト $P1$ の名前",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_rename_btn_aria": {
+    "message": "$P1$の名前を変更",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_rename_btn_title": {
+    "message": "名前を変更"
+  },
+  "editor_menu_btn": {
+    "message": "メニュー"
+  },
+  "editor_menu_aria": {
+    "message": "メニュー"
+  },
+  "editor_menu_active_layout": {
+    "message": "選択中レイアウト"
+  },
+  "editor_menu_copy_launch_url": {
+    "message": "ブックマーク起動用URLをコピー"
+  },
+  "editor_menu_copy_hint": {
+    "message": "ブックマークバーを右クリック →「ページを追加」のURL欄に貼り付けてください"
+  },
+  "editor_menu_reset_layout": {
+    "message": "このレイアウトを初期状態に戻す"
+  },
+  "editor_menu_backup_heading": {
+    "message": "全3レイアウトのバックアップ"
+  },
+  "editor_menu_export_json": {
+    "message": "JSON書き出し"
+  },
+  "editor_menu_import_json": {
+    "message": "JSON読み込み"
+  },
+  "editor_theme_toggle_aria": {
+    "message": "ライト・ダークテーマ切替"
+  },
+  "editor_theme_toggle_title": {
+    "message": "テーマ切替"
+  },
+  "editor_btn_launch": {
+    "message": "マルチカラムを起動"
+  },
+  "editor_btn_launching": {
+    "message": "起動中..."
+  },
+  "editor_btn_closing": {
+    "message": "終了中..."
+  },
+  "editor_bezel_aria": {
+    "message": "モニター空間と配置設定"
+  },
+  "editor_monitor_select_aria": {
+    "message": "対象モニター選択"
+  },
+  "editor_monitor_current": {
+    "message": "現在のモニター"
+  },
+  "editor_monitor_disconnected": {
+    "message": "未接続のモニター（現在のモニターに切替推奨）"
+  },
+  "editor_preview_display_main": {
+    "message": "メイン ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_preview_display_wqhd": {
+    "message": "WQHD ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_preview_display_ultrawide": {
+    "message": "ウルトラワイド ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_preview_display_laptop": {
+    "message": "ノートPC ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_width_mode_aria": {
+    "message": "カラム幅モード"
+  },
+  "editor_width_equal": {
+    "message": "画面均等"
+  },
+  "editor_width_fixed": {
+    "message": "固定幅"
+  },
+  "editor_width_fixed_select_aria": {
+    "message": "固定幅のサイズを選択"
+  },
+  "editor_width_individual": {
+    "message": "個別に調整"
+  },
+  "editor_align_aria": {
+    "message": "寄せ位置"
+  },
+  "editor_align_left": {
+    "message": "左寄せ"
+  },
+  "editor_align_center": {
+    "message": "中央"
+  },
+  "editor_align_right": {
+    "message": "右寄せ"
+  },
+  "editor_gap_label": {
+    "message": "カラム間隔"
+  },
+  "editor_capacity_overflow": {
+    "message": " / $P1$ px（$P2$ px 超過）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "editor_track_aria": {
+    "message": "モニター内カラム配置"
+  },
+  "editor_drag_move_here": {
+    "message": "ここに移動"
+  },
+  "editor_card_drag_tooltip": {
+    "message": "ドラッグして順番を入れ替え"
+  },
+  "editor_card_delete_aria": {
+    "message": "$P1$ を削除",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_card_delete_title": {
+    "message": "削除"
+  },
+  "editor_card_edit_panel_aria": {
+    "message": "操作パネルの表示ボタンを編集"
+  },
+  "editor_card_panel_empty": {
+    "message": "表示ボタンなし（クリックして選択）"
+  },
+  "editor_card_edit_col_aria": {
+    "message": "$P1$ を編集",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_card_untitled_col": {
+    "message": "無題のカラム"
+  },
+  "editor_card_default_col": {
+    "message": "X カラム"
+  },
+  "editor_card_fallback_col": {
+    "message": "カラム"
+  },
+  "editor_card_startup_tab_label": {
+    "message": "起動時タブ"
+  },
+  "editor_home_tab_none": {
+    "message": "指定なし"
+  },
+  "editor_home_tab_nth": {
+    "message": "$P1$ 番目",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_card_resize_tooltip": {
+    "message": "ドラッグして幅を調整"
+  },
+  "editor_add_slot_label": {
+    "message": "カラムを追加"
+  },
+  "editor_add_slot_limit_label": {
+    "message": "上限 $P1$ カラム",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_add_slot_limit_tooltip": {
+    "message": "追加できるカラムは最大 $P1$ 件までです",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_popover_title_col": {
+    "message": "カラムを編集"
+  },
+  "editor_popover_title_panel": {
+    "message": "操作パネルの表示ボタン"
+  },
+  "editor_btn_close": {
+    "message": "閉じる"
+  },
+  "editor_panel_row_drag_tooltip": {
+    "message": "上下にドラッグして並び替え"
+  },
+  "editor_field_display_name": {
+    "message": "表示名"
+  },
+  "editor_field_url": {
+    "message": "URL"
+  },
+  "editor_field_startup_tab": {
+    "message": "起動時のタブ"
+  },
+  "editor_field_startup_tab_aria": {
+    "message": "起動時のタブ番号（0〜7）"
+  },
+  "editor_home_tab_help_none": {
+    "message": "0：指定なし（例 1:おすすめ / 2:フォロー中 / 3〜:固定リスト）"
+  },
+  "editor_home_tab_help_nth": {
+    "message": "$P1$ 番目のタブを開く（例 1:おすすめ / 2:フォロー中 / 3〜:固定リスト）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_field_col_width": {
+    "message": "このカラムの幅"
+  },
+  "editor_field_col_width_unit": {
+    "message": "px（200〜800）"
+  },
+  "editor_add_modal_title": {
+    "message": "カラムを追加"
+  },
+  "editor_add_basic_section": {
+    "message": "基本ページ"
+  },
+  "editor_add_custom_section": {
+    "message": "検索・ユーザー・リスト・URL"
+  },
+  "editor_add_custom_tabs_aria": {
+    "message": "指定方法"
+  },
+  "editor_custom_tab_search": {
+    "message": "検索"
+  },
+  "editor_custom_tab_user": {
+    "message": "ユーザー"
+  },
+  "editor_custom_tab_list": {
+    "message": "リスト"
+  },
+  "editor_custom_tab_url": {
+    "message": "URL"
+  },
+  "editor_btn_add": {
+    "message": "追加"
+  },
+  "editor_col_title_search": {
+    "message": "検索: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_col_title_list_id": {
+    "message": "リスト #$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_col_title_list_slug": {
+    "message": "リスト: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_running_badge": {
+    "message": "マルチカラム起動中"
+  },
+  "editor_running_title": {
+    "message": "「$P1$」を表示しています",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_running_desc": {
+    "message": "レイアウトを編集するには、一度すべて閉じてください。"
+  },
+  "editor_running_btn_refocus": {
+    "message": "再表示"
+  },
+  "editor_toast_undo": {
+    "message": "元に戻す"
+  },
+  "form_placeholder_search": {
+    "message": "検索キーワード（例: AI エージェント）"
+  },
+  "form_placeholder_user": {
+    "message": "ユーザーID（例: @XDevelopers）"
+  },
+  "form_placeholder_list": {
+    "message": "リストID または URL（例: 123456789）"
+  },
+  "form_placeholder_url": {
+    "message": "任意の X ページ URL（例: https://x.com/explore/tabs/trending）"
+  },
+  "form_err_invalid_x_url_inline": {
+    "message": "有効な x.com の URL を入力してください"
+  },
+  "form_err_invalid_x_url_toast": {
+    "message": "有効な X（x.com）の URL を指定してください"
+  },
+  "form_err_empty_input": {
+    "message": "値を入力してください。"
+  },
+  "form_err_invalid_search": {
+    "message": "有効な検索キーワード、または X の検索ページ URL を入力してください。"
+  },
+  "form_err_not_search_url": {
+    "message": "検索ページ以外の X URL です。「URL」タブに切り替えて追加してください。"
+  },
+  "form_err_user_has_slash": {
+    "message": "ユーザーIDのみ（例: @XDevelopers）を入力してください。個別ページは「URL」タブから追加できます。"
+  },
+  "form_err_user_reserved": {
+    "message": "X の機能ページ名はユーザーIDに指定できません。「基本ページ」または「URL」タブを使ってください。"
+  },
+  "form_err_user_format": {
+    "message": "有効なユーザーID（半角英数字と _ で 1〜15 文字）を入力してください。"
+  },
+  "form_err_invalid_list": {
+    "message": "5〜25桁のリストID、または有効な X リスト URL（x.com/i/lists/...）を入力してください。"
+  },
+  "form_err_invalid_custom_url": {
+    "message": "有効な x.com の URL を指定してください（外部サイトやリダイレクトは不可）。"
+  },
+  "form_err_malformed_url": {
+    "message": "有効な URL 形式で入力してください。"
+  },
+  "toast_no_bg_response": {
+    "message": "バックグラウンドからの応答がありません。"
+  },
+  "toast_save_failed": {
+    "message": "設定の保存に失敗しました：$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_locked_cannot_switch": {
+    "message": "起動中はレイアウトを切り替えられません"
+  },
+  "toast_url_reverted": {
+    "message": "無効な URL のため変更前の URL に戻しました"
+  },
+  "toast_col_deleted": {
+    "message": "「$P1$」を削除しました",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_launch_url_copied": {
+    "message": "「$P1$」の起動用URLをコピーしました",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_copy_url_failed": {
+    "message": "URLコピーに失敗しました：$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_json_exported": {
+    "message": "全3レイアウトの設定JSONを書き出しました"
+  },
+  "toast_import_blocked_running": {
+    "message": "マルチカラム起動中は JSON を読み込めません。一度終了してから読み込んでください"
+  },
+  "toast_import_file_too_large": {
+    "message": "ファイルサイズが大きすぎます（上限 1MB 以下の JSON を選択してください）"
+  },
+  "toast_import_read_error": {
+    "message": "JSONファイルの読み込みに失敗しました"
+  },
+  "toast_import_invalid_json": {
+    "message": "有効なレイアウトJSONではありません"
+  },
+  "toast_import_warn_note": {
+    "message": "（一部設定を自動補正：$P1$件）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_imported_workspace": {
+    "message": "3レイアウトの設定JSONを読み込みました$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_imported_single": {
+    "message": "「$P1$」に設定JSONを読み込みました$P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "toast_import_parse_error": {
+    "message": "JSONの解析に失敗しました"
+  },
+  "toast_layout_reset": {
+    "message": "「$P1$」を初期状態に戻しました",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_launch_need_col": {
+    "message": "起動するには X カラムを 1 件以上追加してください"
+  },
+  "toast_launch_overflow": {
+    "message": "画面幅を $P1$ px 超過しています。「画面均等」にするか、固定幅・カラム数を減らしてください",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_launched_preview": {
+    "message": "「$P1$」を起動しました（操作パネル＋$P2$カラム・合計 $P3$ px）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "toast_launch_failed": {
+    "message": "マルチカラムの起動に失敗しました"
+  },
+  "toast_launched_with_warn": {
+    "message": "「$P1$」を起動しました（$P2$）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "toast_launched_ok": {
+    "message": "「$P1$」を起動しました（$P2$カラム）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "toast_closed_all": {
+    "message": "マルチカラムのウィンドウをすべて閉じました"
+  },
+  "toast_close_partial_error": {
+    "message": "一部のウィンドウを閉じられませんでした"
+  },
+  "toast_refocused_preview": {
+    "message": "展開中の全ウィンドウを初期配置で前面に表示しました（プレビュー）"
+  },
+  "toast_refocus_failed": {
+    "message": "展開中のウィンドウを再表示できませんでした"
+  },
+  "toast_refocused_with_warn": {
+    "message": "展開中のウィンドウを前面に表示しました（$P1$）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_refocused_ok": {
+    "message": "展開中のウィンドウを前面に表示しました"
+  },
+  "toast_already_running": {
+    "message": "「$P1$」が起動中です。切り替えるには「すべて閉じる」を押してください",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_geo_err_overflow": {
+    "message": "作業領域の横幅を超えています。カラム幅・台数・間隔を調整してください。"
+  },
+  "bg_geo_err_no_columns": {
+    "message": "表示する X カラムを 1 件以上設定してください。"
+  },
+  "bg_set_warn_panel_item_added": {
+    "message": "操作パネルの不足項目「$P1$」を自動補完しました。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_legacy_panel_merged": {
+    "message": "旧バージョンの操作パネル項目（前面表示・再整列）を「初期配置」に統合しました。"
+  },
+  "bg_set_warn_refresh_clamped": {
+    "message": "自動更新間隔（$P1$秒）は X の利用制限回避のため 1分（60秒）へ自動調整しました。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_err_invalid_format": {
+    "message": "設定データの形式が正しくありません。"
+  },
+  "bg_set_warn_legacy_columns_converted": {
+    "message": "旧バージョンのレイアウト形式を現行形式へ変換しました。"
+  },
+  "bg_set_err_missing_items": {
+    "message": "カラム一覧（items）が見つかりません。"
+  },
+  "bg_set_warn_bad_item_skipped": {
+    "message": "不正なカラム要素をスキップしました。"
+  },
+  "bg_set_warn_dup_panel_skipped": {
+    "message": "重複していた操作パネル項目を整理しました。"
+  },
+  "bg_set_warn_hidden_col_dropped": {
+    "message": "非表示設定だった旧カラム「$P1$」を除外しました。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_max_cols_exceeded": {
+    "message": "上限（$P1$カラム）を超えた項目を省略しました。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_bad_url_skipped": {
+    "message": "無効な URL のカラム「$P1$」をスキップしました。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_err_invalid_ws_format": {
+    "message": "ワークスペースデータの形式が正しくありません。"
+  },
+  "bg_set_err_no_valid_layouts": {
+    "message": "有効なレイアウト設定が含まれていません。"
+  },
+  "bg_set_warn_max_layouts_exceeded": {
+    "message": "上限（$P1$レイアウト）を超えたレイアウト設定を切り捨てました。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_slot_corrupted": {
+    "message": "レイアウト $P1$ の設定が破損していたため初期設定で補完しました。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_slot_missing": {
+    "message": "不足していたレイアウト $P1$ を初期設定で補完しました。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_sw_err_reload_in_progress": {
+    "message": "更新処理を実行中です。"
+  },
+  "bg_sw_err_invalid_refresh": {
+    "message": "無効な更新間隔です（1分〜15分から選択してください）。"
+  },
+  "bg_sw_err_unknown_action": {
+    "message": "不明な操作です。"
+  },
+  "bg_auto_err_alarms_unavailable": {
+    "message": "自動更新のスケジュール機能（alarms）を利用できません。"
+  },
+  "bg_auto_err_stopped": {
+    "message": "自動更新は停止されました。"
+  },
+  "bg_auto_err_no_panel_or_col": {
+    "message": "自動更新できる操作パネルまたは X カラムがありません。"
+  },
+  "bg_auto_fb_reloaded": {
+    "message": "$P1$ カラムを自動更新しました",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_auto_fb_unknown_detail": {
+    "message": "詳細不明"
+  },
+  "bg_auto_fb_stopped_failures": {
+    "message": "自動更新が $P1$ 回連続で失敗したため停止しました（$P2$）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "bg_auto_fb_retry": {
+    "message": "自動更新に失敗しました（$P1$/$P2$回目・次回再試行します）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "bg_wm_warn_corrupt_settings_reset": {
+    "message": "保存済み設定の形式が不正だったため、初期設定で起動しました。"
+  },
+  "bg_wm_err_save_settings_invalid": {
+    "message": "無効な設定データのため保存できませんでした。"
+  },
+  "bg_wm_warn_corrupt_ws_reset": {
+    "message": "保存済みワークスペースの形式が不正だったため、初期構成で起動しました。"
+  },
+  "bg_wm_err_save_ws_invalid": {
+    "message": "無効なワークスペースデータのため保存できませんでした。"
+  },
+  "bg_wm_pos_left": {
+    "message": "・左"
+  },
+  "bg_wm_pos_right": {
+    "message": "・右"
+  },
+  "bg_wm_pos_top": {
+    "message": "・上"
+  },
+  "bg_wm_pos_bottom": {
+    "message": "・下"
+  },
+  "bg_wm_pos_x": {
+    "message": "・X:$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_pos_primary": {
+    "message": "・メイン"
+  },
+  "bg_wm_err_display_info": {
+    "message": "ディスプレイ情報を取得できませんでした。"
+  },
+  "bg_wm_display_label": {
+    "message": "モニター $P1$ ($P2$×$P3$$P4$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "bg_wm_display_label_coords": {
+    "message": "モニター $P1$ ($P2$×$P3$$P4$ [$P5$,$P6$])",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      },
+      "p5": {
+        "content": "$5"
+      },
+      "p6": {
+        "content": "$6"
+      }
+    }
+  },
+  "bg_wm_notice_fallback_display": {
+    "message": "選択モニターが未接続のため現在のモニターに表示しました"
+  },
+  "bg_wm_err_measure_window": {
+    "message": "ウィンドウの実測寸法を確認できませんでした。"
+  },
+  "bg_wm_notice_os_min_width_overflow": {
+    "message": "OS の最小ウィンドウ幅補正により作業領域を $P1$px 超過したため、重なりを抑えて配置しました。",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_adjust_item": {
+    "message": "$P1$：$P2$→$P3$px",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "bg_wm_adjust_joiner": {
+    "message": "、"
+  },
+  "bg_wm_warn_os_width_adjust": {
+    "message": "OS幅補正：$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_err_invalid_layout": {
+    "message": "無効なレイアウト設定です。"
+  },
+  "bg_wm_err_launch_aborted": {
+    "message": "起動を中断しました。"
+  },
+  "bg_wm_err_create_window": {
+    "message": "ウィンドウを作成できませんでした。"
+  },
+  "bg_wm_warn_close_old_partial": {
+    "message": "一部の旧ウィンドウを閉じられませんでした。"
+  },
+  "bg_wm_err_no_open_windows": {
+    "message": "展開中のウィンドウがありません。"
+  },
+  "bg_wm_err_apply_layout_first": {
+    "message": "設定画面でレイアウトを適用してください。"
+  },
+  "bg_wm_err_realign_aborted": {
+    "message": "再配置を中断しました。"
+  },
+  "bg_wm_err_rollback_note": {
+    "message": "$P1$（可能な範囲で元の配置に戻しました）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_err_close_partial": {
+    "message": "一部のウィンドウを閉じられませんでした。"
+  },
+  "bg_wm_warn_windows_moved": {
+    "message": "ウィンドウの配置が変更されています（「初期配置」で戻せます）。"
+  },
+  "bg_wm_tab_selected_ok": {
+    "message": "選択確認済み"
+  },
+  "bg_xa_tab_reason_not_found": {
+    "message": "タブが見つかりません"
+  },
+  "bg_xa_tab_reason_unconfirmed": {
+    "message": "選択を確認できませんでした"
+  },
+  "bg_xa_tab_reason_not_home": {
+    "message": "ホーム画面が表示されていません"
+  },
+  "bg_xa_tab_reason_timeout": {
+    "message": "読み込み待ち時間が超過しました"
+  },
+  "bg_xa_tab_reason_error": {
+    "message": "実行エラーが発生しました"
+  },
+  "bg_xa_tab_reason_missing": {
+    "message": "対象ウィンドウが閉じられました"
+  },
+  "bg_xa_tab_reason_cancelled": {
+    "message": "中断されました"
+  },
+  "bg_xa_tab_reason_pending": {
+    "message": "未確認"
+  },
+  "bg_xa_tab_warning_fmt": {
+    "message": "$P1$：タブ$P2$（$P3$）",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "bg_xa_err_no_target_windows": {
+    "message": "対象の X ウィンドウがありません。"
+  },
+  "bg_xa_warn_scroll_failed": {
+    "message": "$P1$：スクロール失敗",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_scroll_timeout": {
+    "message": "$P1$：スクロール応答タイムアウト",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_err_no_scrollable_cols": {
+    "message": "操作できる X カラムがありません。"
+  },
+  "bg_xa_warn_reload_start_failed": {
+    "message": "$P1$：更新開始に失敗しました",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_auth_skipped": {
+    "message": "$P1$：ログイン・認証画面のため自動更新をスキップしました",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_closed_during_reload": {
+    "message": "$P1$：更新中に閉じられました",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_load_unconfirmed": {
+    "message": "$P1$：読み込み未確認",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_not_x_page": {
+    "message": "$P1$：X ページを確認できません",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_auth_required": {
+    "message": "$P1$：ログインまたはアカウント認証が必要です",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_post_check_failed": {
+    "message": "$P1$：更新後の確認に失敗しました",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_reload_cancelled": {
+    "message": "更新処理を中断しました（開始済みの読み込みを除く）。"
+  },
+  "bg_xa_err_no_reloadable_cols": {
+    "message": "更新できる X カラムがありません。"
+  }
+}

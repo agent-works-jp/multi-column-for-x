@@ -1,0 +1,1195 @@
+{
+  "ext_description": {
+    "message": "Organize várias páginas do X (Twitter) lado a lado em janelas independentes e controle tudo de uma vez. Não oficial."
+  },
+  "ext_action_title": {
+    "message": "Abrir Multi-Column for X"
+  },
+  "preset_home": {
+    "message": "Página Inicial"
+  },
+  "preset_notifications": {
+    "message": "Notificações"
+  },
+  "preset_mentions": {
+    "message": "Menções"
+  },
+  "preset_chat": {
+    "message": "Chat"
+  },
+  "preset_explore": {
+    "message": "Explorar"
+  },
+  "preset_bookmarks": {
+    "message": "Itens salvos"
+  },
+  "preset_likes": {
+    "message": "Curtidas"
+  },
+  "preset_grok": {
+    "message": "Grok"
+  },
+  "refresh_every_1m": {
+    "message": "A cada 1 min"
+  },
+  "refresh_every_3m": {
+    "message": "A cada 3 min"
+  },
+  "refresh_every_5m": {
+    "message": "A cada 5 min"
+  },
+  "refresh_every_10m": {
+    "message": "A cada 10 min"
+  },
+  "refresh_every_15m": {
+    "message": "A cada 15 min"
+  },
+  "refresh_badge_min": {
+    "message": "$P1$m",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refresh_select_min": {
+    "message": "$P1$ min",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_page_title": {
+    "message": "Painel de controle - Multi-Column for X"
+  },
+  "panel_title": {
+    "message": "Painel de controle"
+  },
+  "panel_status_idle": {
+    "message": "Em espera"
+  },
+  "panel_status_open_count": {
+    "message": "$P1$ colunas abertas",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_empty_note": {
+    "message": "Nenhuma ação visível"
+  },
+  "panel_empty_open_settings": {
+    "message": "Abrir configurações"
+  },
+  "panel_act_scroll_top": {
+    "message": "Ir ao topo"
+  },
+  "panel_act_scroll_top_desc": {
+    "message": "Rola todas as colunas do X de volta para o topo"
+  },
+  "panel_act_reload": {
+    "message": "Recarregar tudo"
+  },
+  "panel_act_reload_desc": {
+    "message": "Recarrega todas as colunas abertas do X"
+  },
+  "panel_act_auto_refresh": {
+    "message": "Autorrecarga"
+  },
+  "panel_act_auto_refresh_desc": {
+    "message": "Recarrega automaticamente no intervalo escolhido (1–15 min)"
+  },
+  "panel_act_initial_placement": {
+    "message": "Restaurar posição"
+  },
+  "panel_act_initial_placement_desc": {
+    "message": "Restaura a posição configurada e traz as janelas para a frente sem recarregar as abertas"
+  },
+  "panel_act_settings": {
+    "message": "Configurações"
+  },
+  "panel_act_settings_desc": {
+    "message": "Abre o editor de layout"
+  },
+  "panel_act_close_all": {
+    "message": "Fechar tudo"
+  },
+  "panel_act_close_all_desc": {
+    "message": "Fecha todas as janelas multicolunas abertas"
+  },
+  "panel_auto_toggle_aria": {
+    "message": "Iniciar ou parar autorrecarga"
+  },
+  "panel_auto_interval_aria": {
+    "message": "Intervalo de autorrecarga"
+  },
+  "panel_auto_state_paused": {
+    "message": "Pausado"
+  },
+  "panel_auto_state_next": {
+    "message": "Ativo · Próx. $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_auto_state_refreshing": {
+    "message": "Ativo · Atualizando…"
+  },
+  "panel_auto_short_warn": {
+    "message": "Intervalos curtos podem acionar limites do X"
+  },
+  "panel_err_no_response": {
+    "message": "Sem resposta do serviço."
+  },
+  "panel_err_stop_auto_failed": {
+    "message": "Falha ao parar a autorrecarga."
+  },
+  "panel_err_no_columns_to_refresh": {
+    "message": "Não há colunas do X para recarregar."
+  },
+  "panel_err_start_auto_failed": {
+    "message": "Não foi possível iniciar a autorrecarga."
+  },
+  "panel_msg_auto_started": {
+    "message": "Autorrecarga iniciada"
+  },
+  "panel_err_action_failed": {
+    "message": "Falha na operação."
+  },
+  "panel_done_scroll_top": {
+    "message": "$P1$ colunas roladas para o topo",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_done_reload": {
+    "message": "$P1$ colunas recarregadas",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_done_initial_placement": {
+    "message": "Posição inicial restaurada"
+  },
+  "panel_done_open_settings": {
+    "message": "Configurações abertas"
+  },
+  "panel_done_close_all": {
+    "message": "Janelas fechadas"
+  },
+  "panel_err_save_interval_failed": {
+    "message": "Falha ao salvar o intervalo."
+  },
+  "panel_err_load_settings_failed": {
+    "message": "Não foi possível carregar as configurações."
+  },
+  "editor_page_title": {
+    "message": "Multi-Column for X — Editor de layout"
+  },
+  "editor_tabs_aria": {
+    "message": "Alternar layout (máximo 3)"
+  },
+  "editor_default_layout_name": {
+    "message": "Layout $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_col_count": {
+    "message": "$P1$ col",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_rename_input_aria": {
+    "message": "Nome do Layout $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_rename_btn_aria": {
+    "message": "Renomear $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_rename_btn_title": {
+    "message": "Renomear"
+  },
+  "editor_menu_btn": {
+    "message": "Menu"
+  },
+  "editor_menu_aria": {
+    "message": "Menu"
+  },
+  "editor_menu_active_layout": {
+    "message": "Layout selecionado"
+  },
+  "editor_menu_copy_launch_url": {
+    "message": "Copiar URL de início rápido"
+  },
+  "editor_menu_copy_hint": {
+    "message": "Clique com o botão direito na barra de favoritos → \"Adicionar página\" e cole no campo URL."
+  },
+  "editor_menu_reset_layout": {
+    "message": "Redefinir este layout para o padrão"
+  },
+  "editor_menu_backup_heading": {
+    "message": "Backup dos 3 layouts"
+  },
+  "editor_menu_export_json": {
+    "message": "Exportar JSON"
+  },
+  "editor_menu_import_json": {
+    "message": "Importar JSON"
+  },
+  "editor_theme_toggle_aria": {
+    "message": "Alternar tema claro ou escuro"
+  },
+  "editor_theme_toggle_title": {
+    "message": "Alternar tema"
+  },
+  "editor_btn_launch": {
+    "message": "Iniciar multicolunas"
+  },
+  "editor_btn_launching": {
+    "message": "Iniciando..."
+  },
+  "editor_btn_closing": {
+    "message": "Fechando..."
+  },
+  "editor_bezel_aria": {
+    "message": "Configurações de tela e alinhamento"
+  },
+  "editor_monitor_select_aria": {
+    "message": "Selecionar monitor de destino"
+  },
+  "editor_monitor_current": {
+    "message": "Monitor atual"
+  },
+  "editor_monitor_disconnected": {
+    "message": "Monitor desconectado (recomendado mudar para o atual)"
+  },
+  "editor_preview_display_main": {
+    "message": "Principal ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_preview_display_wqhd": {
+    "message": "WQHD ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_preview_display_ultrawide": {
+    "message": "Ultrawide ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_preview_display_laptop": {
+    "message": "Notebook ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_width_mode_aria": {
+    "message": "Modo de largura das colunas"
+  },
+  "editor_width_equal": {
+    "message": "Ajustar"
+  },
+  "editor_width_fixed": {
+    "message": "Fixa"
+  },
+  "editor_width_fixed_select_aria": {
+    "message": "Selecionar largura fixa"
+  },
+  "editor_width_individual": {
+    "message": "Personalizada"
+  },
+  "editor_align_aria": {
+    "message": "Alinhamento"
+  },
+  "editor_align_left": {
+    "message": "Esquerda"
+  },
+  "editor_align_center": {
+    "message": "Centro"
+  },
+  "editor_align_right": {
+    "message": "Direita"
+  },
+  "editor_gap_label": {
+    "message": "Espaço"
+  },
+  "editor_capacity_overflow": {
+    "message": " / $P1$ px (excede $P2$ px)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "editor_track_aria": {
+    "message": "Disposição das colunas no monitor"
+  },
+  "editor_drag_move_here": {
+    "message": "Mover aqui"
+  },
+  "editor_card_drag_tooltip": {
+    "message": "Arraste para reordenar"
+  },
+  "editor_card_delete_aria": {
+    "message": "Remover $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_card_delete_title": {
+    "message": "Remover"
+  },
+  "editor_card_edit_panel_aria": {
+    "message": "Editar botões visíveis do painel de controle"
+  },
+  "editor_card_panel_empty": {
+    "message": "Sem botões visíveis (clique para escolher)"
+  },
+  "editor_card_edit_col_aria": {
+    "message": "Editar $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_card_untitled_col": {
+    "message": "Coluna sem título"
+  },
+  "editor_card_default_col": {
+    "message": "Coluna X"
+  },
+  "editor_card_fallback_col": {
+    "message": "Coluna"
+  },
+  "editor_card_startup_tab_label": {
+    "message": "Aba inicial"
+  },
+  "editor_home_tab_none": {
+    "message": "Padrão"
+  },
+  "editor_home_tab_nth": {
+    "message": "Aba $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_card_resize_tooltip": {
+    "message": "Arraste para ajustar a largura"
+  },
+  "editor_add_slot_label": {
+    "message": "Adicionar coluna"
+  },
+  "editor_add_slot_limit_label": {
+    "message": "Máx. $P1$ colunas",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_add_slot_limit_tooltip": {
+    "message": "É possível adicionar no máximo $P1$ colunas",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_popover_title_col": {
+    "message": "Editar coluna"
+  },
+  "editor_popover_title_panel": {
+    "message": "Botões do painel de controle"
+  },
+  "editor_btn_close": {
+    "message": "Fechar"
+  },
+  "editor_panel_row_drag_tooltip": {
+    "message": "Arraste para cima ou para baixo para reordenar"
+  },
+  "editor_field_display_name": {
+    "message": "Nome de exibição"
+  },
+  "editor_field_url": {
+    "message": "URL"
+  },
+  "editor_field_startup_tab": {
+    "message": "Aba ao iniciar"
+  },
+  "editor_field_startup_tab_aria": {
+    "message": "Número da aba inicial (0–7)"
+  },
+  "editor_home_tab_help_none": {
+    "message": "0: Padrão (ex. 1: Para você / 2: Seguindo / 3+: Listas fixadas)"
+  },
+  "editor_home_tab_help_nth": {
+    "message": "Abrir aba $P1$ (ex. 1: Para você / 2: Seguindo / 3+: Listas fixadas)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_field_col_width": {
+    "message": "Largura desta coluna"
+  },
+  "editor_field_col_width_unit": {
+    "message": "px (200–800)"
+  },
+  "editor_add_modal_title": {
+    "message": "Adicionar coluna"
+  },
+  "editor_add_basic_section": {
+    "message": "Páginas básicas"
+  },
+  "editor_add_custom_section": {
+    "message": "Busca, Usuário, Lista ou URL"
+  },
+  "editor_add_custom_tabs_aria": {
+    "message": "Tipo de origem"
+  },
+  "editor_custom_tab_search": {
+    "message": "Busca"
+  },
+  "editor_custom_tab_user": {
+    "message": "Usuário"
+  },
+  "editor_custom_tab_list": {
+    "message": "Lista"
+  },
+  "editor_custom_tab_url": {
+    "message": "URL"
+  },
+  "editor_btn_add": {
+    "message": "Adicionar"
+  },
+  "editor_col_title_search": {
+    "message": "Busca: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_col_title_list_id": {
+    "message": "Lista #$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_col_title_list_slug": {
+    "message": "Lista: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_running_badge": {
+    "message": "Multicolunas ativo"
+  },
+  "editor_running_title": {
+    "message": "Exibindo \"$P1$\"",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_running_desc": {
+    "message": "Feche todas as janelas antes de editar o layout."
+  },
+  "editor_running_btn_refocus": {
+    "message": "Trazer à frente"
+  },
+  "editor_toast_undo": {
+    "message": "Desfazer"
+  },
+  "form_placeholder_search": {
+    "message": "Palavras-chave de busca (ex. agentes de IA)"
+  },
+  "form_placeholder_user": {
+    "message": "Nome de usuário (ex. @XDevelopers)"
+  },
+  "form_placeholder_list": {
+    "message": "ID da lista ou URL (ex. 123456789)"
+  },
+  "form_placeholder_url": {
+    "message": "Qualquer URL do X (ex. https://x.com/explore/tabs/trending)"
+  },
+  "form_err_invalid_x_url_inline": {
+    "message": "Insira uma URL válida de x.com"
+  },
+  "form_err_invalid_x_url_toast": {
+    "message": "Especifique uma URL válida do X (x.com)"
+  },
+  "form_err_empty_input": {
+    "message": "Insira um valor."
+  },
+  "form_err_invalid_search": {
+    "message": "Insira palavras-chave válidas ou uma URL de busca do X."
+  },
+  "form_err_not_search_url": {
+    "message": "Esta não é uma URL de busca do X. Mude para a aba \"URL\" para adicioná-la."
+  },
+  "form_err_user_has_slash": {
+    "message": "Insira apenas o usuário (ex. @XDevelopers). Use a aba \"URL\" para páginas específicas."
+  },
+  "form_err_user_reserved": {
+    "message": "Nomes reservados do X não podem ser usados como usuário. Use \"Páginas básicas\" ou a aba \"URL\"."
+  },
+  "form_err_user_format": {
+    "message": "Insira um usuário válido (1–15 letras, números ou sublinhados _)."
+  },
+  "form_err_invalid_list": {
+    "message": "Insira um ID de lista de 5–25 dígitos ou uma URL de lista válida do X (x.com/i/lists/...)."
+  },
+  "form_err_invalid_custom_url": {
+    "message": "Insira uma URL válida de x.com (sites externos e redirecionamentos não são permitidos)."
+  },
+  "form_err_malformed_url": {
+    "message": "Insira um formato de URL válido."
+  },
+  "toast_no_bg_response": {
+    "message": "Sem resposta do serviço em segundo plano."
+  },
+  "toast_save_failed": {
+    "message": "Falha ao salvar as configurações: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_locked_cannot_switch": {
+    "message": "Não é possível alternar layouts enquanto estiver ativo"
+  },
+  "toast_url_reverted": {
+    "message": "URL anterior restaurada porque a URL informada é inválida"
+  },
+  "toast_col_deleted": {
+    "message": "\"$P1$\" removida",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_launch_url_copied": {
+    "message": "URL de início rápido de \"$P1$\" copiada",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_copy_url_failed": {
+    "message": "Falha ao copiar a URL: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_json_exported": {
+    "message": "JSON dos 3 layouts exportado"
+  },
+  "toast_import_blocked_running": {
+    "message": "Não é possível importar JSON com multicolunas ativo. Feche todas as janelas primeiro."
+  },
+  "toast_import_file_too_large": {
+    "message": "O arquivo é muito grande (selecione um JSON com até 1 MB)"
+  },
+  "toast_import_read_error": {
+    "message": "Falha ao ler o arquivo JSON"
+  },
+  "toast_import_invalid_json": {
+    "message": "Não é um arquivo JSON de layout válido"
+  },
+  "toast_import_warn_note": {
+    "message": " ($P1$ ajustes corrigidos automaticamente)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_imported_workspace": {
+    "message": "JSON dos 3 layouts importado$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_imported_single": {
+    "message": "JSON importado em \"$P1$\"$P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "toast_import_parse_error": {
+    "message": "Falha ao analisar o JSON"
+  },
+  "toast_layout_reset": {
+    "message": "\"$P1$\" redefinido para o padrão",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_launch_need_col": {
+    "message": "Adicione pelo menos 1 coluna do X antes de iniciar"
+  },
+  "toast_launch_overflow": {
+    "message": "Excede a largura da tela em $P1$ px. Use \"Ajustar\" ou reduza a largura/quantidade de colunas.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_launched_preview": {
+    "message": "\"$P1$\" iniciado (Painel de controle + $P2$ colunas, total $P3$ px)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "toast_launch_failed": {
+    "message": "Falha ao iniciar multicolunas"
+  },
+  "toast_launched_with_warn": {
+    "message": "\"$P1$\" iniciado ($P2$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "toast_launched_ok": {
+    "message": "\"$P1$\" iniciado ($P2$ colunas)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "toast_closed_all": {
+    "message": "Todas as janelas multicolunas foram fechadas"
+  },
+  "toast_close_partial_error": {
+    "message": "Algumas janelas não puderam ser fechadas"
+  },
+  "toast_refocused_preview": {
+    "message": "Todas as janelas foram restauradas à frente (prévia)"
+  },
+  "toast_refocus_failed": {
+    "message": "Não foi possível trazer as janelas abertas para a frente"
+  },
+  "toast_refocused_with_warn": {
+    "message": "Janelas abertas trazidas para a frente ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_refocused_ok": {
+    "message": "Janelas abertas trazidas para a frente"
+  },
+  "toast_already_running": {
+    "message": "\"$P1$\" já está ativo. Clique em \"Fechar tudo\" antes de trocar de layout.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_geo_err_overflow": {
+    "message": "Excede a largura da área de trabalho. Ajuste a largura, quantidade ou espaço das colunas."
+  },
+  "bg_geo_err_no_columns": {
+    "message": "Configure pelo menos 1 coluna do X para exibir."
+  },
+  "bg_set_warn_panel_item_added": {
+    "message": "Item ausente \"$P1$\" do painel de controle foi restaurado.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_legacy_panel_merged": {
+    "message": "As ações antigas do painel foram unificadas em \"Restaurar posição\"."
+  },
+  "bg_set_warn_refresh_clamped": {
+    "message": "O intervalo de autorrecarga ($P1$ s) foi ajustado para 1 min (60 s) para evitar limites do X.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_err_invalid_format": {
+    "message": "Formato de dados de configuração inválido."
+  },
+  "bg_set_warn_legacy_columns_converted": {
+    "message": "Formato de layout antigo convertido para o formato atual."
+  },
+  "bg_set_err_missing_items": {
+    "message": "Lista de colunas (items) não encontrada."
+  },
+  "bg_set_warn_bad_item_skipped": {
+    "message": "Um item de coluna inválido foi ignorado."
+  },
+  "bg_set_warn_dup_panel_skipped": {
+    "message": "Entrada duplicada do painel de controle removida."
+  },
+  "bg_set_warn_hidden_col_dropped": {
+    "message": "Coluna antiga oculta \"$P1$\" foi removida.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_max_cols_exceeded": {
+    "message": "Colunas acima do limite máximo ($P1$) foram omitidas.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_bad_url_skipped": {
+    "message": "Coluna \"$P1$\" ignorada devido a URL inválida.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_err_invalid_ws_format": {
+    "message": "Formato de dados do espaço de trabalho inválido."
+  },
+  "bg_set_err_no_valid_layouts": {
+    "message": "Nenhuma configuração de layout válida encontrada."
+  },
+  "bg_set_warn_max_layouts_exceeded": {
+    "message": "Layouts acima do limite máximo ($P1$) foram descartados.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_slot_corrupted": {
+    "message": "O Layout $P1$ estava corrompido e foi restaurado para o padrão.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_slot_missing": {
+    "message": "O Layout $P1$ ausente foi preenchido com as configurações padrão.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_sw_err_reload_in_progress": {
+    "message": "Uma atualização já está em andamento."
+  },
+  "bg_sw_err_invalid_refresh": {
+    "message": "Intervalo inválido (escolha entre 1 e 15 minutos)."
+  },
+  "bg_sw_err_unknown_action": {
+    "message": "Operação desconhecida."
+  },
+  "bg_auto_err_alarms_unavailable": {
+    "message": "O recurso de agendamento (alarms) não está disponível."
+  },
+  "bg_auto_err_stopped": {
+    "message": "A autorrecarga foi interrompida."
+  },
+  "bg_auto_err_no_panel_or_col": {
+    "message": "Não há painel de controle ou colunas do X ativos para autorrecarregar."
+  },
+  "bg_auto_fb_reloaded": {
+    "message": "$P1$ colunas atualizadas automaticamente",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_auto_fb_unknown_detail": {
+    "message": "erro desconhecido"
+  },
+  "bg_auto_fb_stopped_failures": {
+    "message": "Autorrecarga interrompida após $P1$ falhas consecutivas ($P2$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "bg_auto_fb_retry": {
+    "message": "Falha na autorrecarga (tentativa $P1$/$P2$; tentará novamente)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "bg_wm_warn_corrupt_settings_reset": {
+    "message": "As configurações salvas eram inválidas; iniciado com o padrão."
+  },
+  "bg_wm_err_save_settings_invalid": {
+    "message": "Não foi possível salvar dados de configuração inválidos."
+  },
+  "bg_wm_warn_corrupt_ws_reset": {
+    "message": "O espaço de trabalho salvo era inválido; iniciado com os layouts padrão."
+  },
+  "bg_wm_err_save_ws_invalid": {
+    "message": "Não foi possível salvar dados inválidos do espaço de trabalho."
+  },
+  "bg_wm_pos_left": {
+    "message": " · Esq."
+  },
+  "bg_wm_pos_right": {
+    "message": " · Dir."
+  },
+  "bg_wm_pos_top": {
+    "message": " · Topo"
+  },
+  "bg_wm_pos_bottom": {
+    "message": " · Baixo"
+  },
+  "bg_wm_pos_x": {
+    "message": " · X:$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_pos_primary": {
+    "message": " · Principal"
+  },
+  "bg_wm_err_display_info": {
+    "message": "Não foi possível obter informações do monitor."
+  },
+  "bg_wm_display_label": {
+    "message": "Monitor $P1$ ($P2$×$P3$$P4$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "bg_wm_display_label_coords": {
+    "message": "Monitor $P1$ ($P2$×$P3$$P4$ [$P5$,$P6$])",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      },
+      "p5": {
+        "content": "$5"
+      },
+      "p6": {
+        "content": "$6"
+      }
+    }
+  },
+  "bg_wm_notice_fallback_display": {
+    "message": "O monitor selecionado está desconectado; exibido no monitor atual"
+  },
+  "bg_wm_err_measure_window": {
+    "message": "Não foi possível verificar as dimensões reais da janela."
+  },
+  "bg_wm_notice_os_min_width_overflow": {
+    "message": "A área de trabalho foi excedida em $P1$px devido à largura mínima do sistema; organizado com sobreposição mínima.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_adjust_item": {
+    "message": "$P1$: $P2$→$P3$px",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "bg_wm_adjust_joiner": {
+    "message": ", "
+  },
+  "bg_wm_warn_os_width_adjust": {
+    "message": "Ajuste de largura do SO: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_err_invalid_layout": {
+    "message": "Configuração de layout inválida."
+  },
+  "bg_wm_err_launch_aborted": {
+    "message": "Inicialização cancelada."
+  },
+  "bg_wm_err_create_window": {
+    "message": "Não foi possível criar a janela."
+  },
+  "bg_wm_warn_close_old_partial": {
+    "message": "Algumas janelas anteriores não puderam ser fechadas."
+  },
+  "bg_wm_err_no_open_windows": {
+    "message": "Não há janelas abertas."
+  },
+  "bg_wm_err_apply_layout_first": {
+    "message": "Inicie primeiro um layout pelo editor."
+  },
+  "bg_wm_err_realign_aborted": {
+    "message": "Reposicionamento cancelado."
+  },
+  "bg_wm_err_rollback_note": {
+    "message": "$P1$ (posição anterior restaurada na medida do possível)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_err_close_partial": {
+    "message": "Algumas janelas não puderam ser fechadas."
+  },
+  "bg_wm_warn_windows_moved": {
+    "message": "A posição das janelas mudou (use \"Restaurar posição\" para restaurar)."
+  },
+  "bg_wm_tab_selected_ok": {
+    "message": "Aba confirmada"
+  },
+  "bg_xa_tab_reason_not_found": {
+    "message": "Aba não encontrada"
+  },
+  "bg_xa_tab_reason_unconfirmed": {
+    "message": "Seleção não confirmada"
+  },
+  "bg_xa_tab_reason_not_home": {
+    "message": "A Página Inicial não está sendo exibida"
+  },
+  "bg_xa_tab_reason_timeout": {
+    "message": "Tempo limite de carregamento esgotado"
+  },
+  "bg_xa_tab_reason_error": {
+    "message": "Erro de execução"
+  },
+  "bg_xa_tab_reason_missing": {
+    "message": "A janela de destino foi fechada"
+  },
+  "bg_xa_tab_reason_cancelled": {
+    "message": "Cancelado"
+  },
+  "bg_xa_tab_reason_pending": {
+    "message": "Pendente"
+  },
+  "bg_xa_tab_warning_fmt": {
+    "message": "$P1$: Aba $P2$ ($P3$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "bg_xa_err_no_target_windows": {
+    "message": "Não há janelas do X abertas."
+  },
+  "bg_xa_warn_scroll_failed": {
+    "message": "$P1$: Falha ao rolar",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_scroll_timeout": {
+    "message": "$P1$: Tempo limite de rolagem esgotado",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_err_no_scrollable_cols": {
+    "message": "Não há colunas do X operáveis."
+  },
+  "bg_xa_warn_reload_start_failed": {
+    "message": "$P1$: Falha ao iniciar recarga",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_auth_skipped": {
+    "message": "$P1$: Autorrecarga ignorada na tela de login/verificação",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_closed_during_reload": {
+    "message": "$P1$: Fechada durante a recarga",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_load_unconfirmed": {
+    "message": "$P1$: Carregamento não confirmado",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_not_x_page": {
+    "message": "$P1$: Não foi possível verificar a página do X",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_auth_required": {
+    "message": "$P1$: Login ou verificação de conta necessária",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_post_check_failed": {
+    "message": "$P1$: Falha na verificação pós-recarga",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_reload_cancelled": {
+    "message": "Recarga cancelada (exceto abas já iniciadas)."
+  },
+  "bg_xa_err_no_reloadable_cols": {
+    "message": "Não há colunas do X disponíveis para recarregar."
+  }
+}

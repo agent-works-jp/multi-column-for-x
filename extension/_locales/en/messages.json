@@ -1,0 +1,1195 @@
+{
+  "ext_description": {
+    "message": "Tile multiple X (formerly Twitter) pages side-by-side as independent windows and control them in bulk. Unofficial tool."
+  },
+  "ext_action_title": {
+    "message": "Open Multi-Column for X"
+  },
+  "preset_home": {
+    "message": "Home"
+  },
+  "preset_notifications": {
+    "message": "Notifications"
+  },
+  "preset_mentions": {
+    "message": "Mentions"
+  },
+  "preset_chat": {
+    "message": "Chat"
+  },
+  "preset_explore": {
+    "message": "Explore"
+  },
+  "preset_bookmarks": {
+    "message": "Bookmarks"
+  },
+  "preset_likes": {
+    "message": "Likes"
+  },
+  "preset_grok": {
+    "message": "Grok"
+  },
+  "refresh_every_1m": {
+    "message": "Every 1 min"
+  },
+  "refresh_every_3m": {
+    "message": "Every 3 min"
+  },
+  "refresh_every_5m": {
+    "message": "Every 5 min"
+  },
+  "refresh_every_10m": {
+    "message": "Every 10 min"
+  },
+  "refresh_every_15m": {
+    "message": "Every 15 min"
+  },
+  "refresh_badge_min": {
+    "message": "$P1$m",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "refresh_select_min": {
+    "message": "$P1$ min",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_page_title": {
+    "message": "Control Panel - Multi-Column for X"
+  },
+  "panel_title": {
+    "message": "Control Panel"
+  },
+  "panel_status_idle": {
+    "message": "Idle"
+  },
+  "panel_status_open_count": {
+    "message": "$P1$ columns open",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_empty_note": {
+    "message": "No actions visible"
+  },
+  "panel_empty_open_settings": {
+    "message": "Open Settings"
+  },
+  "panel_act_scroll_top": {
+    "message": "Scroll to Top"
+  },
+  "panel_act_scroll_top_desc": {
+    "message": "Scroll all open X columns back to the top"
+  },
+  "panel_act_reload": {
+    "message": "Reload All"
+  },
+  "panel_act_reload_desc": {
+    "message": "Reload all open X columns"
+  },
+  "panel_act_auto_refresh": {
+    "message": "Auto Refresh"
+  },
+  "panel_act_auto_refresh_desc": {
+    "message": "Automatically reload columns at the selected interval (1–15 min)"
+  },
+  "panel_act_initial_placement": {
+    "message": "Reset Layout"
+  },
+  "panel_act_initial_placement_desc": {
+    "message": "Restore configured window positions and bring them to the front without reloading open pages"
+  },
+  "panel_act_settings": {
+    "message": "Settings"
+  },
+  "panel_act_settings_desc": {
+    "message": "Open the layout editor"
+  },
+  "panel_act_close_all": {
+    "message": "Close All"
+  },
+  "panel_act_close_all_desc": {
+    "message": "Close all open multi-column windows"
+  },
+  "panel_auto_toggle_aria": {
+    "message": "Start or stop auto refresh"
+  },
+  "panel_auto_interval_aria": {
+    "message": "Auto refresh interval"
+  },
+  "panel_auto_state_paused": {
+    "message": "Paused"
+  },
+  "panel_auto_state_next": {
+    "message": "Active · Next $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_auto_state_refreshing": {
+    "message": "Active · Refreshing…"
+  },
+  "panel_auto_short_warn": {
+    "message": "Short intervals may trigger X rate limits"
+  },
+  "panel_err_no_response": {
+    "message": "No response from background."
+  },
+  "panel_err_stop_auto_failed": {
+    "message": "Failed to stop auto refresh."
+  },
+  "panel_err_no_columns_to_refresh": {
+    "message": "No open X columns to reload."
+  },
+  "panel_err_start_auto_failed": {
+    "message": "Could not start auto refresh."
+  },
+  "panel_msg_auto_started": {
+    "message": "Auto refresh started"
+  },
+  "panel_err_action_failed": {
+    "message": "Action failed."
+  },
+  "panel_done_scroll_top": {
+    "message": "Scrolled $P1$ columns to top",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_done_reload": {
+    "message": "Reloaded $P1$ columns",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "panel_done_initial_placement": {
+    "message": "Layout positions restored"
+  },
+  "panel_done_open_settings": {
+    "message": "Opened settings"
+  },
+  "panel_done_close_all": {
+    "message": "Closed all windows"
+  },
+  "panel_err_save_interval_failed": {
+    "message": "Failed to save refresh interval."
+  },
+  "panel_err_load_settings_failed": {
+    "message": "Failed to load settings."
+  },
+  "editor_page_title": {
+    "message": "Multi-Column for X — Layout Editor"
+  },
+  "editor_tabs_aria": {
+    "message": "Switch layout (up to 3)"
+  },
+  "editor_default_layout_name": {
+    "message": "Layout $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_col_count": {
+    "message": "$P1$ cols",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_rename_input_aria": {
+    "message": "Name for Layout $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_rename_btn_aria": {
+    "message": "Rename $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_tab_rename_btn_title": {
+    "message": "Rename"
+  },
+  "editor_menu_btn": {
+    "message": "Menu"
+  },
+  "editor_menu_aria": {
+    "message": "Menu"
+  },
+  "editor_menu_active_layout": {
+    "message": "Selected layout"
+  },
+  "editor_menu_copy_launch_url": {
+    "message": "Copy Bookmark Launch URL"
+  },
+  "editor_menu_copy_hint": {
+    "message": "Right-click your bookmarks bar → choose \"Add page\" and paste into the URL field."
+  },
+  "editor_menu_reset_layout": {
+    "message": "Reset this layout to default"
+  },
+  "editor_menu_backup_heading": {
+    "message": "Backup all 3 layouts"
+  },
+  "editor_menu_export_json": {
+    "message": "Export JSON"
+  },
+  "editor_menu_import_json": {
+    "message": "Import JSON"
+  },
+  "editor_theme_toggle_aria": {
+    "message": "Toggle light or dark theme"
+  },
+  "editor_theme_toggle_title": {
+    "message": "Switch theme"
+  },
+  "editor_btn_launch": {
+    "message": "Launch Multi-Column"
+  },
+  "editor_btn_launching": {
+    "message": "Launching..."
+  },
+  "editor_btn_closing": {
+    "message": "Closing..."
+  },
+  "editor_bezel_aria": {
+    "message": "Monitor workspace and alignment settings"
+  },
+  "editor_monitor_select_aria": {
+    "message": "Select target monitor"
+  },
+  "editor_monitor_current": {
+    "message": "Current monitor"
+  },
+  "editor_monitor_disconnected": {
+    "message": "Disconnected monitor (switch to Current recommended)"
+  },
+  "editor_preview_display_main": {
+    "message": "Primary ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_preview_display_wqhd": {
+    "message": "WQHD ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_preview_display_ultrawide": {
+    "message": "Ultrawide ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_preview_display_laptop": {
+    "message": "Laptop ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_width_mode_aria": {
+    "message": "Column width mode"
+  },
+  "editor_width_equal": {
+    "message": "Fit Screen"
+  },
+  "editor_width_fixed": {
+    "message": "Fixed"
+  },
+  "editor_width_fixed_select_aria": {
+    "message": "Select fixed column width"
+  },
+  "editor_width_individual": {
+    "message": "Custom"
+  },
+  "editor_align_aria": {
+    "message": "Alignment"
+  },
+  "editor_align_left": {
+    "message": "Left"
+  },
+  "editor_align_center": {
+    "message": "Center"
+  },
+  "editor_align_right": {
+    "message": "Right"
+  },
+  "editor_gap_label": {
+    "message": "Gap"
+  },
+  "editor_capacity_overflow": {
+    "message": " / $P1$ px ($P2$ px over)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "editor_track_aria": {
+    "message": "Column arrangement in monitor"
+  },
+  "editor_drag_move_here": {
+    "message": "Move here"
+  },
+  "editor_card_drag_tooltip": {
+    "message": "Drag to reorder"
+  },
+  "editor_card_delete_aria": {
+    "message": "Remove $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_card_delete_title": {
+    "message": "Remove"
+  },
+  "editor_card_edit_panel_aria": {
+    "message": "Edit visible control panel buttons"
+  },
+  "editor_card_panel_empty": {
+    "message": "No buttons shown (click to select)"
+  },
+  "editor_card_edit_col_aria": {
+    "message": "Edit $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_card_untitled_col": {
+    "message": "Untitled column"
+  },
+  "editor_card_default_col": {
+    "message": "X Column"
+  },
+  "editor_card_fallback_col": {
+    "message": "Column"
+  },
+  "editor_card_startup_tab_label": {
+    "message": "Startup tab"
+  },
+  "editor_home_tab_none": {
+    "message": "Default"
+  },
+  "editor_home_tab_nth": {
+    "message": "Tab $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_card_resize_tooltip": {
+    "message": "Drag to resize width"
+  },
+  "editor_add_slot_label": {
+    "message": "Add Column"
+  },
+  "editor_add_slot_limit_label": {
+    "message": "Max $P1$ columns",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_add_slot_limit_tooltip": {
+    "message": "You can add up to $P1$ columns",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_popover_title_col": {
+    "message": "Edit Column"
+  },
+  "editor_popover_title_panel": {
+    "message": "Control Panel Buttons"
+  },
+  "editor_btn_close": {
+    "message": "Close"
+  },
+  "editor_panel_row_drag_tooltip": {
+    "message": "Drag up or down to reorder"
+  },
+  "editor_field_display_name": {
+    "message": "Display name"
+  },
+  "editor_field_url": {
+    "message": "URL"
+  },
+  "editor_field_startup_tab": {
+    "message": "Startup tab"
+  },
+  "editor_field_startup_tab_aria": {
+    "message": "Startup tab number (0–7)"
+  },
+  "editor_home_tab_help_none": {
+    "message": "0: Default (e.g. 1: For you / 2: Following / 3+: Pinned lists)"
+  },
+  "editor_home_tab_help_nth": {
+    "message": "Open tab $P1$ (e.g. 1: For you / 2: Following / 3+: Pinned lists)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_field_col_width": {
+    "message": "Column width"
+  },
+  "editor_field_col_width_unit": {
+    "message": "px (200–800)"
+  },
+  "editor_add_modal_title": {
+    "message": "Add Column"
+  },
+  "editor_add_basic_section": {
+    "message": "Basic Pages"
+  },
+  "editor_add_custom_section": {
+    "message": "Search, User, List, or URL"
+  },
+  "editor_add_custom_tabs_aria": {
+    "message": "Column source type"
+  },
+  "editor_custom_tab_search": {
+    "message": "Search"
+  },
+  "editor_custom_tab_user": {
+    "message": "User"
+  },
+  "editor_custom_tab_list": {
+    "message": "List"
+  },
+  "editor_custom_tab_url": {
+    "message": "URL"
+  },
+  "editor_btn_add": {
+    "message": "Add"
+  },
+  "editor_col_title_search": {
+    "message": "Search: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_col_title_list_id": {
+    "message": "List #$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_col_title_list_slug": {
+    "message": "List: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_running_badge": {
+    "message": "Multi-Column Active"
+  },
+  "editor_running_title": {
+    "message": "Showing \"$P1$\"",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_running_desc": {
+    "message": "Close all open windows before editing the layout."
+  },
+  "editor_running_btn_refocus": {
+    "message": "Bring to Front"
+  },
+  "editor_toast_undo": {
+    "message": "Undo"
+  },
+  "form_placeholder_search": {
+    "message": "Search keywords (e.g. AI agents)"
+  },
+  "form_placeholder_user": {
+    "message": "Username (e.g. @XDevelopers)"
+  },
+  "form_placeholder_list": {
+    "message": "List ID or URL (e.g. 123456789)"
+  },
+  "form_placeholder_url": {
+    "message": "Any X page URL (e.g. https://x.com/explore/tabs/trending)"
+  },
+  "form_err_invalid_x_url_inline": {
+    "message": "Enter a valid x.com URL"
+  },
+  "form_err_invalid_x_url_toast": {
+    "message": "Please specify a valid X (x.com) URL"
+  },
+  "form_err_empty_input": {
+    "message": "Please enter a value."
+  },
+  "form_err_invalid_search": {
+    "message": "Enter valid search keywords or an X search URL."
+  },
+  "form_err_not_search_url": {
+    "message": "This is not an X search URL. Switch to the \"URL\" tab to add it."
+  },
+  "form_err_user_has_slash": {
+    "message": "Enter only a username (e.g. @XDevelopers). Use the \"URL\" tab for specific pages."
+  },
+  "form_err_user_reserved": {
+    "message": "Reserved X page names cannot be used as usernames. Use \"Basic Pages\" or the \"URL\" tab."
+  },
+  "form_err_user_format": {
+    "message": "Enter a valid username (1–15 letters, numbers, or underscores)."
+  },
+  "form_err_invalid_list": {
+    "message": "Enter a 5–25 digit List ID or a valid X List URL (x.com/i/lists/...)."
+  },
+  "form_err_invalid_custom_url": {
+    "message": "Enter a valid x.com URL (external sites and redirects are not allowed)."
+  },
+  "form_err_malformed_url": {
+    "message": "Please enter a valid URL format."
+  },
+  "toast_no_bg_response": {
+    "message": "No response from background service."
+  },
+  "toast_save_failed": {
+    "message": "Failed to save settings: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_locked_cannot_switch": {
+    "message": "Cannot switch layouts while Multi-Column is active"
+  },
+  "toast_url_reverted": {
+    "message": "Reverted to previous URL because the entered URL was invalid"
+  },
+  "toast_col_deleted": {
+    "message": "Removed \"$P1$\"",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_launch_url_copied": {
+    "message": "Copied launch URL for \"$P1$\"",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_copy_url_failed": {
+    "message": "Failed to copy URL: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_json_exported": {
+    "message": "Exported settings JSON for all 3 layouts"
+  },
+  "toast_import_blocked_running": {
+    "message": "Cannot import JSON while Multi-Column is active. Close all windows first."
+  },
+  "toast_import_file_too_large": {
+    "message": "File is too large (please select a JSON file under 1 MB)"
+  },
+  "toast_import_read_error": {
+    "message": "Failed to read JSON file"
+  },
+  "toast_import_invalid_json": {
+    "message": "Not a valid layout JSON file"
+  },
+  "toast_import_warn_note": {
+    "message": " ($P1$ setting(s) auto-adjusted)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_imported_workspace": {
+    "message": "Imported settings JSON for all 3 layouts$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_imported_single": {
+    "message": "Imported settings JSON into \"$P1$\"$P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "toast_import_parse_error": {
+    "message": "Failed to parse JSON"
+  },
+  "toast_layout_reset": {
+    "message": "Reset \"$P1$\" to default",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_launch_need_col": {
+    "message": "Add at least 1 X column before launching"
+  },
+  "toast_launch_overflow": {
+    "message": "Exceeds screen width by $P1$ px. Use \"Fit Screen\" or reduce column width/count.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_launched_preview": {
+    "message": "Launched \"$P1$\" (Control Panel + $P2$ columns, total $P3$ px)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "toast_launch_failed": {
+    "message": "Failed to launch Multi-Column"
+  },
+  "toast_launched_with_warn": {
+    "message": "Launched \"$P1$\" ($P2$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "toast_launched_ok": {
+    "message": "Launched \"$P1$\" ($P2$ columns)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "toast_closed_all": {
+    "message": "Closed all Multi-Column windows"
+  },
+  "toast_close_partial_error": {
+    "message": "Some windows could not be closed"
+  },
+  "toast_refocused_preview": {
+    "message": "Restored and brought all windows to front (preview)"
+  },
+  "toast_refocus_failed": {
+    "message": "Could not bring open windows to front"
+  },
+  "toast_refocused_with_warn": {
+    "message": "Brought open windows to front ($P1$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "toast_refocused_ok": {
+    "message": "Brought open windows to front"
+  },
+  "toast_already_running": {
+    "message": "\"$P1$\" is already active. Click \"Close All\" before switching layouts.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_geo_err_overflow": {
+    "message": "Exceeds display work area width. Adjust column widths, count, or gap."
+  },
+  "bg_geo_err_no_columns": {
+    "message": "Configure at least 1 X column to display."
+  },
+  "bg_set_warn_panel_item_added": {
+    "message": "Restored missing control panel item \"$P1$\".",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_legacy_panel_merged": {
+    "message": "Merged legacy control panel actions into \"Reset Layout\"."
+  },
+  "bg_set_warn_refresh_clamped": {
+    "message": "Adjusted auto-refresh interval ($P1$s) to 1 min (60s) to avoid X rate limits.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_err_invalid_format": {
+    "message": "Invalid settings data format."
+  },
+  "bg_set_warn_legacy_columns_converted": {
+    "message": "Converted legacy layout format to the current format."
+  },
+  "bg_set_err_missing_items": {
+    "message": "Column list (items) not found."
+  },
+  "bg_set_warn_bad_item_skipped": {
+    "message": "Skipped an invalid column entry."
+  },
+  "bg_set_warn_dup_panel_skipped": {
+    "message": "Removed duplicate control panel entry."
+  },
+  "bg_set_warn_hidden_col_dropped": {
+    "message": "Removed legacy hidden column \"$P1$\".",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_max_cols_exceeded": {
+    "message": "Omitted columns exceeding the maximum limit ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_bad_url_skipped": {
+    "message": "Skipped column \"$P1$\" due to an invalid URL.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_err_invalid_ws_format": {
+    "message": "Invalid workspace data format."
+  },
+  "bg_set_err_no_valid_layouts": {
+    "message": "No valid layout settings found."
+  },
+  "bg_set_warn_max_layouts_exceeded": {
+    "message": "Trimmed layouts exceeding the maximum limit ($P1$).",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_slot_corrupted": {
+    "message": "Layout $P1$ was corrupted and restored to default.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_set_warn_slot_missing": {
+    "message": "Filled missing Layout $P1$ with default settings.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_sw_err_reload_in_progress": {
+    "message": "A reload is already in progress."
+  },
+  "bg_sw_err_invalid_refresh": {
+    "message": "Invalid refresh interval (choose between 1 and 15 minutes)."
+  },
+  "bg_sw_err_unknown_action": {
+    "message": "Unknown action."
+  },
+  "bg_auto_err_alarms_unavailable": {
+    "message": "Auto-refresh scheduling (alarms API) is unavailable."
+  },
+  "bg_auto_err_stopped": {
+    "message": "Auto refresh was stopped."
+  },
+  "bg_auto_err_no_panel_or_col": {
+    "message": "No active control panel or X columns available for auto refresh."
+  },
+  "bg_auto_fb_reloaded": {
+    "message": "Auto-reloaded $P1$ columns",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_auto_fb_unknown_detail": {
+    "message": "unknown error"
+  },
+  "bg_auto_fb_stopped_failures": {
+    "message": "Auto refresh stopped after $P1$ consecutive failures ($P2$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "bg_auto_fb_retry": {
+    "message": "Auto refresh failed ($P1$/$P2$; will retry next cycle)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "bg_wm_warn_corrupt_settings_reset": {
+    "message": "Saved settings were invalid; started with default settings."
+  },
+  "bg_wm_err_save_settings_invalid": {
+    "message": "Could not save invalid settings data."
+  },
+  "bg_wm_warn_corrupt_ws_reset": {
+    "message": "Saved workspace was invalid; started with default layouts."
+  },
+  "bg_wm_err_save_ws_invalid": {
+    "message": "Could not save invalid workspace data."
+  },
+  "bg_wm_pos_left": {
+    "message": " · Left"
+  },
+  "bg_wm_pos_right": {
+    "message": " · Right"
+  },
+  "bg_wm_pos_top": {
+    "message": " · Top"
+  },
+  "bg_wm_pos_bottom": {
+    "message": " · Bottom"
+  },
+  "bg_wm_pos_x": {
+    "message": " · X:$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_pos_primary": {
+    "message": " · Primary"
+  },
+  "bg_wm_err_display_info": {
+    "message": "Could not retrieve display information."
+  },
+  "bg_wm_display_label": {
+    "message": "Monitor $P1$ ($P2$×$P3$$P4$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      }
+    }
+  },
+  "bg_wm_display_label_coords": {
+    "message": "Monitor $P1$ ($P2$×$P3$$P4$ [$P5$,$P6$])",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      },
+      "p4": {
+        "content": "$4"
+      },
+      "p5": {
+        "content": "$5"
+      },
+      "p6": {
+        "content": "$6"
+      }
+    }
+  },
+  "bg_wm_notice_fallback_display": {
+    "message": "Selected monitor is disconnected; opened on current monitor"
+  },
+  "bg_wm_err_measure_window": {
+    "message": "Could not verify actual window dimensions."
+  },
+  "bg_wm_notice_os_min_width_overflow": {
+    "message": "Exceeded work area by $P1$px due to OS minimum window width; arranged with minimal overlap.",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_adjust_item": {
+    "message": "$P1$: $P2$→$P3$px",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "bg_wm_adjust_joiner": {
+    "message": ", "
+  },
+  "bg_wm_warn_os_width_adjust": {
+    "message": "OS width adjustment: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_err_invalid_layout": {
+    "message": "Invalid layout settings."
+  },
+  "bg_wm_err_launch_aborted": {
+    "message": "Launch cancelled."
+  },
+  "bg_wm_err_create_window": {
+    "message": "Could not create window."
+  },
+  "bg_wm_warn_close_old_partial": {
+    "message": "Some previous windows could not be closed."
+  },
+  "bg_wm_err_no_open_windows": {
+    "message": "No open multi-column windows."
+  },
+  "bg_wm_err_apply_layout_first": {
+    "message": "Please launch a layout from the editor first."
+  },
+  "bg_wm_err_realign_aborted": {
+    "message": "Layout reset cancelled."
+  },
+  "bg_wm_err_rollback_note": {
+    "message": "$P1$ (restored previous window positions where possible)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_wm_err_close_partial": {
+    "message": "Some windows could not be closed."
+  },
+  "bg_wm_warn_windows_moved": {
+    "message": "Window positions changed (use \"Reset Layout\" to restore)."
+  },
+  "bg_wm_tab_selected_ok": {
+    "message": "Tab confirmed"
+  },
+  "bg_xa_tab_reason_not_found": {
+    "message": "Tab not found"
+  },
+  "bg_xa_tab_reason_unconfirmed": {
+    "message": "Selection unconfirmed"
+  },
+  "bg_xa_tab_reason_not_home": {
+    "message": "Home timeline not shown"
+  },
+  "bg_xa_tab_reason_timeout": {
+    "message": "Timed out waiting for page load"
+  },
+  "bg_xa_tab_reason_error": {
+    "message": "Execution error"
+  },
+  "bg_xa_tab_reason_missing": {
+    "message": "Target window was closed"
+  },
+  "bg_xa_tab_reason_cancelled": {
+    "message": "Cancelled"
+  },
+  "bg_xa_tab_reason_pending": {
+    "message": "Pending"
+  },
+  "bg_xa_tab_warning_fmt": {
+    "message": "$P1$: Tab $P2$ ($P3$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "bg_xa_err_no_target_windows": {
+    "message": "No target X windows open."
+  },
+  "bg_xa_warn_scroll_failed": {
+    "message": "$P1$: Scroll failed",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_scroll_timeout": {
+    "message": "$P1$: Scroll timed out",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_err_no_scrollable_cols": {
+    "message": "No operable X columns available."
+  },
+  "bg_xa_warn_reload_start_failed": {
+    "message": "$P1$: Failed to start reload",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_auth_skipped": {
+    "message": "$P1$: Skipped auto refresh on login/verification screen",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_closed_during_reload": {
+    "message": "$P1$: Closed during reload",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_load_unconfirmed": {
+    "message": "$P1$: Load unconfirmed",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_not_x_page": {
+    "message": "$P1$: Could not verify X page",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_auth_required": {
+    "message": "$P1$: Login or account verification required",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_post_check_failed": {
+    "message": "$P1$: Post-reload check failed",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "bg_xa_warn_reload_cancelled": {
+    "message": "Reload cancelled (excluding already started tabs)."
+  },
+  "bg_xa_err_no_reloadable_cols": {
+    "message": "No X columns available to reload."
+  }
+}
