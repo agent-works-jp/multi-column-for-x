@@ -17,6 +17,7 @@ import {
   getPanelActionDesc,
   getPanelActionLabel,
   getRefreshOptionLabel,
+  isRequiredPanelAction,
 } from '../shared/constants.js';
 import { applyDocumentI18n, t } from '../shared/i18n.js';
 import { escapeHtml, renderIcon } from '../shared/icons.js';
@@ -61,6 +62,7 @@ let intervalReqSeq = 0;
 let intervalUpdating = false;
 let initializing = true;
 let inFlight = false;
+let isLaunching = false;
 let lastOpenCount = 0;
 let autoRequestSeq = 0;
 let autoPending = false;
@@ -70,6 +72,7 @@ let lastRenderedAutoText = t('panel_auto_state_paused');
 let statusRefreshPromise = null;
 let pendingStatusRefresh = false;
 let statusDebounceTimer = null;
+let openingPollTimer = null;
 
 const actionNodes = new Map();
 
@@ -145,6 +148,16 @@ function setControlsDisabled(disabled) {
   }
 }
 
+/** 初期化中・コマンド実行中・マルチカラム起動中のいずれかで操作不可か判定する */
+function isPanelBusy() {
+  return initializing || inFlight || isLaunching;
+}
+
+/** 現在の状態に応じて操作コントロール全体の有効・無効を同期する */
+function syncControlsDisabled() {
+  setControlsDisabled(isPanelBusy());
+}
+
 // 初期化（GET_SETTINGS + refreshStatus）が完了するまで誤操作を防止する
 setControlsDisabled(true);
 
@@ -215,7 +228,7 @@ function showCountdownUi(nextAt) {
 
 /** 自動更新を開始する */
 async function startAutoRefresh() {
-  if (inFlight || initializing) return;
+  if (isPanelBusy()) return;
   if (!lastOpenCount) {
     stopCountdownUi(false);
     setFeedback(t('panel_err_no_columns_to_refresh'), true);
@@ -241,9 +254,9 @@ async function startAutoRefresh() {
 
 /** 単発コマンドを実行する（実行中は全コントロールをロックして競合を防止） */
 async function runCommand(messageType) {
-  if (inFlight || initializing) return;
+  if (isPanelBusy()) return;
   inFlight = true;
-  setControlsDisabled(true);
+  syncControlsDisabled();
 
   try {
     const res = await sendMessage(messageType);
@@ -268,9 +281,7 @@ async function runCommand(messageType) {
   } finally {
     inFlight = false;
     await refreshStatus();
-    if (!initializing) {
-      setControlsDisabled(false);
-    }
+    syncControlsDisabled();
   }
 }
 
@@ -285,7 +296,7 @@ const COMMAND_BINDINGS = [
 
 for (const [id, msgType] of COMMAND_BINDINGS) {
   actionNodes.get(id)?.addEventListener('click', () => {
-    if (inFlight || initializing) return;
+    if (isPanelBusy()) return;
     // CLOSE_ALL_COLUMNS 側でアラーム停止・世代更新されるため二重 STOP_AUTO_REFRESH 送信を防止
     if (id === 'closeAll') stopCountdownUi(false);
     runCommand(msgType);
@@ -298,7 +309,7 @@ emptyOpenSettingsBtn?.addEventListener('click', () => {
 });
 
 autoToggle.addEventListener('change', () => {
-  if (initializing || inFlight) {
+  if (isPanelBusy()) {
     autoToggle.checked = Boolean(countdownTimer !== null || deadline > 0);
     return;
   }
@@ -307,7 +318,7 @@ autoToggle.addEventListener('change', () => {
 });
 
 intervalSelect.addEventListener('change', async () => {
-  if (initializing || inFlight) {
+  if (isPanelBusy()) {
     intervalSelect.value = String(currentInterval);
     return;
   }
@@ -366,7 +377,7 @@ function applySettings(settings) {
   for (const item of settings.panelItems) {
     const node = actionNodes.get(item.id);
     if (!node) continue;
-    const nextHidden = !item.enabled;
+    const nextHidden = isRequiredPanelAction(item.id) ? false : !item.enabled;
     if (node.hidden !== nextHidden) {
       node.hidden = nextHidden;
     }
@@ -428,21 +439,48 @@ function scheduleRefreshStatus(delayMs = 80) {
   }, delayMs);
 }
 
+/** 起動中完了待ちポーリングタイマーを解除する */
+function clearOpeningPollTimer() {
+  if (openingPollTimer !== null) {
+    clearTimeout(openingPollTimer);
+    openingPollTimer = null;
+  }
+}
+
 /** バックグラウンドから展開状態・自動更新状態を1回取得して UI へ反映する内部処理 */
 async function fetchAndApplyStatus() {
   const res = await sendMessage('GET_STATUS');
-  if (!res.ok) return;
+  if (!res.ok) {
+    // 起動中ポーリング時の通信失敗で操作ロックが永久固着しないようフェイルセーフ解除する
+    if (isLaunching) {
+      isLaunching = false;
+      clearOpeningPollTimer();
+      syncControlsDisabled();
+    }
+    return;
+  }
+
+  isLaunching = Boolean(res.isOpening);
+  syncControlsDisabled();
+  clearOpeningPollTimer();
+  if (isLaunching) {
+    openingPollTimer = setTimeout(() => {
+      openingPollTimer = null;
+      refreshStatus();
+    }, 250);
+  }
 
   const openCount = res.openCount || 0;
   lastOpenCount = openCount;
   // パネル自身を除いた X カラム数を基準に表示（「N カラムを更新しました」等の件数と統一）
   if (panelStatusEl) {
-    panelStatusEl.textContent =
-      openCount > 0
+    panelStatusEl.textContent = isLaunching
+      ? t('editor_btn_launching')
+      : openCount > 0
         ? t('panel_status_open_count', [openCount])
         : t('panel_status_idle');
   }
-  statusDotEl?.classList.toggle('running', openCount > 0);
+  statusDotEl?.classList.toggle('running', !isLaunching && openCount > 0);
 
   if (!lastOpenCount) {
     stopCountdownUi(false);
@@ -530,6 +568,7 @@ window.addEventListener('pagehide', () => {
     countdownTimer = null;
   }
   clearScheduledRefreshStatus();
+  clearOpeningPollTimer();
 });
 
 document.addEventListener('visibilitychange', () => {
@@ -560,8 +599,6 @@ document.addEventListener('visibilitychange', () => {
     await refreshStatus();
   } finally {
     initializing = false;
-    if (!inFlight) {
-      setControlsDisabled(false);
-    }
+    syncControlsDisabled();
   }
 })();

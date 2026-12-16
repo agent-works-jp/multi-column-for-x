@@ -108,10 +108,10 @@
     "message": "Restaura a posição configurada e traz as janelas para a frente sem recarregar as abertas"
   },
   "panel_act_settings": {
-    "message": "Configurações"
+    "message": "Ver Chrome"
   },
   "panel_act_settings_desc": {
-    "message": "Abre o editor de layout"
+    "message": "Traz a janela normal do Chrome para a frente e abre o editor de layout"
   },
   "panel_act_close_all": {
     "message": "Fechar tudo"
@@ -180,7 +180,7 @@
     "message": "Posição inicial restaurada"
   },
   "panel_done_open_settings": {
-    "message": "Configurações abertas"
+    "message": "Janela do Chrome exibida"
   },
   "panel_done_close_all": {
     "message": "Janelas fechadas"
@@ -405,9 +405,6 @@
   "editor_card_startup_tab_label": {
     "message": "Aba inicial"
   },
-  "editor_home_tab_none": {
-    "message": "Padrão"
-  },
   "editor_home_tab_nth": {
     "message": "Aba $P1$",
     "placeholders": {
@@ -450,6 +447,9 @@
   "editor_panel_row_drag_tooltip": {
     "message": "Arraste para cima ou para baixo para reordenar"
   },
+  "editor_panel_row_required": {
+    "message": "Obrigatório"
+  },
   "editor_field_display_name": {
     "message": "Nome de exibição"
   },
@@ -460,10 +460,7 @@
     "message": "Aba ao iniciar"
   },
   "editor_field_startup_tab_aria": {
-    "message": "Número da aba inicial (0–7)"
-  },
-  "editor_home_tab_help_none": {
-    "message": "0: Padrão (ex. 1: Para você / 2: Seguindo / 3+: Listas fixadas)"
+    "message": "Número da aba inicial (1–12)"
   },
   "editor_home_tab_help_nth": {
     "message": "Abrir aba $P1$ (ex. 1: Para você / 2: Seguindo / 3+: Listas fixadas)",
@@ -543,6 +540,17 @@
   },
   "editor_running_desc": {
     "message": "Feche todas as janelas antes de editar o layout."
+  },
+  "editor_launching_title": {
+    "message": "Iniciando \"$P1$\"",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_launching_desc": {
+    "message": "Preparando as janelas. Aguarde até a abertura ser concluída."
   },
   "editor_running_btn_refocus": {
     "message": "Trazer à frente"

@@ -108,10 +108,10 @@
     "message": "Kembalikan posisi jendela ke tata letak awal dan tampilkan di depan tanpa memuat ulang jendela yang terbuka"
   },
   "panel_act_settings": {
-    "message": "Pengaturan"
+    "message": "Buka Chrome"
   },
   "panel_act_settings_desc": {
-    "message": "Buka editor tata letak"
+    "message": "Tampilkan jendela Chrome biasa ke depan dan buka editor tata letak"
   },
   "panel_act_close_all": {
     "message": "Tutup Semua"
@@ -180,7 +180,7 @@
     "message": "Posisi awal dipulihkan"
   },
   "panel_done_open_settings": {
-    "message": "Pengaturan dibuka"
+    "message": "Jendela Chrome ditampilkan"
   },
   "panel_done_close_all": {
     "message": "Semua jendela ditutup"
@@ -405,9 +405,6 @@
   "editor_card_startup_tab_label": {
     "message": "Tab awal"
   },
-  "editor_home_tab_none": {
-    "message": "Bawaan"
-  },
   "editor_home_tab_nth": {
     "message": "Tab $P1$",
     "placeholders": {
@@ -450,6 +447,9 @@
   "editor_panel_row_drag_tooltip": {
     "message": "Seret ke atas atau bawah untuk mengurutkan"
   },
+  "editor_panel_row_required": {
+    "message": "Wajib"
+  },
   "editor_field_display_name": {
     "message": "Nama tampilan"
   },
@@ -460,10 +460,7 @@
     "message": "Tab saat dibuka"
   },
   "editor_field_startup_tab_aria": {
-    "message": "Nomor tab saat dibuka (0–7)"
-  },
-  "editor_home_tab_help_none": {
-    "message": "0: Bawaan (mis. 1: Untuk Anda / 2: Mengikuti / 3+: Daftar disematkan)"
+    "message": "Nomor tab saat dibuka (1–12)"
   },
   "editor_home_tab_help_nth": {
     "message": "Buka tab ke-$P1$ (mis. 1: Untuk Anda / 2: Mengikuti / 3+: Daftar disematkan)",
@@ -543,6 +540,17 @@
   },
   "editor_running_desc": {
     "message": "Tutup semua jendela terlebih dahulu untuk mengedit tata letak."
+  },
+  "editor_launching_title": {
+    "message": "Membuka \"$P1$\"",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_launching_desc": {
+    "message": "Menyiapkan jendela. Harap tunggu hingga proses selesai."
   },
   "editor_running_btn_refocus": {
     "message": "Tampilkan"

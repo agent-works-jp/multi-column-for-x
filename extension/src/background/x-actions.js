@@ -45,7 +45,7 @@ export async function runWithConcurrency(items, limit, workerFn, { isCancelled =
  *   リトライ付きクリックと一定時間の定着確認（連続選択状態の監視）を行います。
  */
 async function injectedClickHomeTab(tabNumber) {
-  if (!Number.isInteger(tabNumber) || tabNumber < 1 || tabNumber > 7) return 'skipped';
+  if (!Number.isInteger(tabNumber) || tabNumber < 1 || tabNumber > 12) return 'skipped';
 
   const delay = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
   const isAuthFlowPath = () =>
@@ -256,14 +256,28 @@ async function injectedClickHomeTab(tabNumber) {
   const waitOutcome = await waitForTargetTab(15000, defaultPostListWaitMs);
   if (waitOutcome !== 'ready') return waitOutcome;
 
-  // DOM 出現直後の React イベント接続・初期ステート反映を少し待つ
-  await delay(180);
+  // 初回タイムライン（投稿要素）の描画完了を待ってからクリックする
+  // （「おすすめ」初期フェッチ完了前にクリックしてタブ表示と中身が食い違う競合を防ぐ）
+  const hasInitialTimeline = () => {
+    const primary = getPrimaryRoot();
+    if (!primary || typeof primary.querySelector !== 'function') return false;
+    return Boolean(primary.querySelector('article[data-testid="tweet"], [data-testid="cellInnerDiv"]'));
+  };
+  const TIMELINE_WAIT_MAX_MS = 2500;
+  const timelineWaitStart = performance.now();
+  while (!hasInitialTimeline() && performance.now() - timelineWaitStart < TIMELINE_WAIT_MAX_MS) {
+    if (isAuthFlowPath() || !onHome()) return 'not-home';
+    await delay(120);
+  }
+
+  // 投稿描画直後の React ステート安定を少し待つ
+  await delay(150);
 
   const TICK_MS = 150;
-  const SETTLE_MS = 750;
+  const SETTLE_MS = 1000;
   const RETRY_INTERVAL_MS = 650;
   const MAX_CLICKS = 8;
-  const MAX_LOOP_MS = 9000;
+  const MAX_LOOP_MS = 10000;
 
   const loopStartedAt = performance.now();
   let lastClickAt = -Infinity;
@@ -859,7 +873,7 @@ export async function reloadAllColumns(
   }
 
   const CONCURRENCY = 4;
-  const STAGGER_MS = 200;
+  const STAGGER_MS = 500;
   let nextSlotAt = 0;
 
   // ワーカー間でリロード開始時刻を軽くずらし、同時一斉リクエストのバーストを緩和する

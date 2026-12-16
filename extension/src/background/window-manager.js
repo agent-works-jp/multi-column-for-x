@@ -945,102 +945,126 @@ export async function applyLayout(
 
   const created = [];
   const nextRecords = [];
-  const startupPromises = [];
+  const startupTasks = [];
+  const staggeredNavTasks = [];
   const rollbackRects = [];
   const entries = [];
   let committed = false;
   let aborted = false;
   const shouldAbort = () => aborted || isCancelled();
+  const LAUNCH_URL_STAGGER_MS = 500;
 
   try {
-    for (const planItem of plan) {
-      if (shouldAbort()) {
-        throw new Error(t('bg_wm_err_launch_aborted'));
-      }
+    if (shouldAbort()) {
+      throw new Error(t('bg_wm_err_launch_aborted'));
+    }
 
+    // 1. 既存再利用と新規生成に振り分け、新規ウィンドウは全件一斉に並列オープンする
+    //    （操作パネルは即パネル URL、新規 X カラムは空白 about:blank で先に枠を整列し、後から 500ms ずつ X URL を流し込む）
+    const slotItems = plan.map((planItem) => {
       const kind = planItem.type === 'panel' ? 'panel' : 'x';
       const url = kind === 'panel' ? getPanelUrl() : safeXUrl(planItem.url);
       const tabNum = getStartupTab(planItem);
-
-      let record = oldRecords.find(
+      const reused = oldRecords.find(
         (r) => r.id === planItem.id && r.kind === kind && r.url === url
       );
-      let startupNavigate = null;
+      return { planItem, kind, url, tabNum, reused };
+    });
 
-      if (record) {
-        const cachedWin = existingWindowMap.get(record.windowId);
+    const createTargets = slotItems.filter((s) => !s.reused);
+    const createResults = await Promise.allSettled(
+      createTargets.map((s) =>
+        chrome.windows.create({
+          url: s.kind === 'panel' ? s.url : 'about:blank',
+          type: 'popup',
+          ...s.planItem.rect,
+          focused: true,
+        })
+      )
+    );
+
+    const createdWinByPlanId = new Map();
+    let createFailure = null;
+    for (let i = 0; i < createTargets.length; i++) {
+      const s = createTargets[i];
+      const res = createResults[i];
+      if (res.status === 'fulfilled') {
+        const win = res.value;
+        if (Number.isInteger(win?.id) && Number.isInteger(win.tabs?.[0]?.id)) {
+          createdWinByPlanId.set(s.planItem.id, win);
+          created.push({
+            id: s.planItem.id,
+            title: s.planItem.title,
+            kind: s.kind,
+            url: s.url,
+            windowId: win.id,
+            tabId: win.tabs[0].id,
+            startupTab: s.tabNum,
+            startupResult: s.tabNum ? 'pending' : 'skipped',
+            rect: s.planItem.rect,
+          });
+        } else {
+          if (win?.id != null) await chrome.windows.remove(win.id).catch(() => {});
+          createFailure = createFailure || new Error(t('bg_wm_err_create_window'));
+        }
+      } else {
+        createFailure = createFailure || res.reason || new Error(t('bg_wm_err_create_window'));
+      }
+    }
+
+    if (createFailure) {
+      throw createFailure;
+    }
+    if (shouldAbort()) {
+      throw new Error(t('bg_wm_err_launch_aborted'));
+    }
+
+    if (created.length > 0) {
+      await writeManagedRecords([...oldRecords, ...created]);
+    }
+
+    const placeJobs = [];
+    for (const s of slotItems) {
+      if (s.reused) {
+        const cachedWin = existingWindowMap.get(s.reused.windowId);
         const win = hasWindowStateAndBounds(cachedWin)
           ? cachedWin
-          : await chrome.windows.get(record.windowId);
+          : await chrome.windows.get(s.reused.windowId);
         rollbackRects.push({
-          record,
+          record: s.reused,
           state: win.state,
           rect: { left: win.left, top: win.top, width: win.width, height: win.height },
         });
-        const tabChanged = record.startupTab !== tabNum;
-        record = {
-          ...record,
-          title: planItem.title,
-          startupTab: tabNum,
-          startupResult: tabNum && !tabChanged ? record.startupResult : 'pending',
-          rect: planItem.rect,
+        const tabChanged = s.reused.startupTab !== s.tabNum;
+        const record = {
+          ...s.reused,
+          title: s.planItem.title,
+          startupTab: s.tabNum,
+          startupResult: s.tabNum && !tabChanged ? s.reused.startupResult : 'pending',
+          rect: s.planItem.rect,
         };
-        if (tabNum && (tabChanged || record.startupResult !== 'selected')) {
-          startupNavigate = true;
+        if (s.tabNum && (tabChanged || record.startupResult !== 'selected')) {
+          startupTasks.push({ record, navigate: true });
         }
-        await placeWindow(record, planItem.rect, true, displays, win);
+        nextRecords.push(record);
+        entries.push({ record, planItem: s.planItem });
+        placeJobs.push(placeWindow(record, s.planItem.rect, true, displays, win));
       } else {
-        if (created.length > 0) {
-          await sleep(300);
-          if (shouldAbort()) {
-            throw new Error(t('bg_wm_err_launch_aborted'));
-          }
+        const win = createdWinByPlanId.get(s.planItem.id);
+        const record = created.find((r) => r.id === s.planItem.id && r.windowId === win.id);
+        if (s.kind === 'x') {
+          staggeredNavTasks.push(record);
         }
-        const win = await chrome.windows.create({
-          url,
-          type: 'popup',
-          ...planItem.rect,
-          focused: true,
-        });
-        if (!Number.isInteger(win?.id) || !Number.isInteger(win.tabs?.[0]?.id)) {
-          if (win?.id != null) await chrome.windows.remove(win.id).catch(() => {});
-          throw new Error(t('bg_wm_err_create_window'));
+        if (s.tabNum) {
+          startupTasks.push({ record, navigate: false });
         }
-        record = {
-          id: planItem.id,
-          title: planItem.title,
-          kind,
-          url,
-          windowId: win.id,
-          tabId: win.tabs[0].id,
-          startupTab: tabNum,
-          startupResult: tabNum ? 'pending' : 'skipped',
-          rect: planItem.rect,
-        };
-        created.push(record);
-        await writeManagedRecords([...oldRecords, ...created]);
-        if (tabNum) {
-          startupNavigate = false;
-        }
-        await placeWindow(record, planItem.rect, true, displays, win);
-      }
-
-      nextRecords.push(record);
-      entries.push({ record, planItem });
-
-      // 他カラムの生成完了を待たず、ホームウィンドウ配置直後から並行してタブ待機を開始（背面スロットリング軽減）
-      if (startupNavigate !== null) {
-        startupPromises.push(
-          selectHomeStartupTab(record, {
-            navigate: startupNavigate,
-            isCancelled: shouldAbort,
-          }).then((res) => {
-            record.startupResult = res;
-            return res;
-          })
-        );
+        nextRecords.push(record);
+        entries.push({ record, planItem: s.planItem });
+        placeJobs.push(placeWindow(record, s.planItem.rect, true, displays, win));
       }
     }
+
+    await Promise.all(placeJobs);
 
     if (shouldAbort()) {
       throw new Error(t('bg_wm_err_launch_aborted'));
@@ -1084,7 +1108,57 @@ export async function applyLayout(
     });
     committed = true;
 
-    // 起動時タブ選択の完了を待機し、確定した startupResult を session に反映（失敗しても展開状態は維持）
+    // 2. 起動完了後のフォーカスを「一番左の X カラム」へ固定し、毎回同じ選択状態にする
+    const focusTarget = nextRecords.find((r) => r.kind === 'x') || nextRecords[0];
+    if (focusTarget && !shouldAbort()) {
+      await chrome.windows.update(focusTarget.windowId, { focused: true }).catch(() => {});
+    }
+
+    // 3. 再利用ホームカラムは即座に、新規 X カラムは 500ms 間隔で URL 流し込み直後から
+    //    並行してタブ待機を開始（complete 待ちを避け、投稿描画直後に素早く切り替える）
+    const startupPromises = [];
+    const navFailureWarnings = [];
+    const startTabSelection = (record, navigate) => {
+      startupPromises.push(
+        selectHomeStartupTab(record, {
+          navigate,
+          isCancelled: shouldAbort,
+          tryWhileLoading: !navigate,
+        }).then((res) => {
+          record.startupResult = res;
+          return res;
+        })
+      );
+    };
+
+    const newStartupSet = new Set(staggeredNavTasks);
+    for (const task of startupTasks) {
+      if (!newStartupSet.has(task.record)) {
+        startTabSelection(task.record, task.navigate);
+      }
+    }
+
+    for (let i = 0; i < staggeredNavTasks.length; i++) {
+      if (shouldAbort()) break;
+      if (i > 0) {
+        await sleep(LAUNCH_URL_STAGGER_MS);
+        if (shouldAbort()) break;
+      }
+      const rec = staggeredNavTasks[i];
+      let navOk = true;
+      try {
+        await chrome.tabs.update(rec.tabId, { url: rec.url });
+      } catch {
+        navOk = false;
+        navFailureWarnings.push(t('bg_xa_warn_reload_start_failed', [rec.title || rec.id]));
+        if (rec.startupTab > 0) rec.startupResult = 'error';
+      }
+      if (navOk && rec.startupTab > 0) {
+        startTabSelection(rec, false);
+      }
+    }
+
+    // 4. 起動時タブ選択の完了を待機し、確定した startupResult を session に反映（失敗しても展開状態は維持）
     if (startupPromises.length > 0) {
       await Promise.all(startupPromises);
       if (!shouldAbort()) {
@@ -1092,7 +1166,7 @@ export async function applyLayout(
       }
     }
 
-    const warnings = [...notices];
+    const warnings = [...notices, ...navFailureWarnings];
     if (adjustments.length) {
       warnings.push(
         t('bg_wm_warn_os_width_adjust', [adjustments.join(t('bg_wm_adjust_joiner'))])

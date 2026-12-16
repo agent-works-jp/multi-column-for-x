@@ -108,10 +108,10 @@
     "message": "不重新載入已開啟畫面的情況下，恢復為設定好的位置並顯示於最上層"
   },
   "panel_act_settings": {
-    "message": "設定畫面"
+    "message": "顯示 Chrome"
   },
   "panel_act_settings_desc": {
-    "message": "開啟版面配置編輯器"
+    "message": "將一般 Chrome 視窗移至最前方並開啟版面配置編輯器"
   },
   "panel_act_close_all": {
     "message": "全部關閉"
@@ -180,7 +180,7 @@
     "message": "已恢復初始排列位置"
   },
   "panel_done_open_settings": {
-    "message": "已開啟設定畫面"
+    "message": "已顯示 Chrome 視窗"
   },
   "panel_done_close_all": {
     "message": "已關閉所有視窗"
@@ -405,9 +405,6 @@
   "editor_card_startup_tab_label": {
     "message": "啟動分頁"
   },
-  "editor_home_tab_none": {
-    "message": "不指定"
-  },
   "editor_home_tab_nth": {
     "message": "第 $P1$ 個",
     "placeholders": {
@@ -450,6 +447,9 @@
   "editor_panel_row_drag_tooltip": {
     "message": "上下拖曳以調整順序"
   },
+  "editor_panel_row_required": {
+    "message": "必選"
+  },
   "editor_field_display_name": {
     "message": "顯示名稱"
   },
@@ -460,10 +460,7 @@
     "message": "啟動時的分頁"
   },
   "editor_field_startup_tab_aria": {
-    "message": "啟動時的分頁編號（0～7）"
-  },
-  "editor_home_tab_help_none": {
-    "message": "0：不指定（例 1: 為你推薦 / 2: 跟隨中 / 3~: 釘選清單）"
+    "message": "啟動時的分頁編號（1～12）"
   },
   "editor_home_tab_help_nth": {
     "message": "開啟第 $P1$ 個分頁（例 1: 為你推薦 / 2: 跟隨中 / 3~: 釘選清單）",
@@ -543,6 +540,17 @@
   },
   "editor_running_desc": {
     "message": "若要編輯版面配置，請先關閉所有視窗。"
+  },
+  "editor_launching_title": {
+    "message": "正在啟動「$P1$」",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_launching_desc": {
+    "message": "正在準備視窗，請稍候直到啟動完成。"
   },
   "editor_running_btn_refocus": {
     "message": "移至最前"

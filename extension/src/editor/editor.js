@@ -390,11 +390,11 @@ function flushPendingExternalWorkspaceIfIdle() {
   applyExternalWorkspace(nextWs);
 }
 
-/** 背面シェル（appShell）の inert 状態を起動中ロック＆追加モーダルと連動させる */
+/** 背面シェル（appShell）の inert 状態を起動中・処理中ロック＆追加モーダルと連動させる */
 function syncAppShellInert() {
   if (!appShell) return;
   const isAddModalOpen = Boolean(addModalBackdrop?.classList.contains('is-open'));
-  appShell.inert = Boolean(isMultiColumnRunning || isAddModalOpen);
+  appShell.inert = Boolean(isMultiColumnRunning || isAddModalOpen || isBusy);
 }
 
 // =========================================================
@@ -797,8 +797,10 @@ function syncLaunchButtonState() {
     }
   }
 
-  // 起動中ロックモーダルと背景ロックの同期
-  if (isMultiColumnRunning) {
+  // 起動中・展開中ロックモーダルと背景ロックの同期
+  const isLaunching = isBusy && !isMultiColumnRunning;
+  const isOverlayOpen = isMultiColumnRunning || isLaunching;
+  if (isOverlayOpen) {
     cardDragController.cancel();
     if (typeof activePanelRowCleanup === 'function') {
       activePanelRowCleanup(false);
@@ -813,17 +815,32 @@ function syncLaunchButtonState() {
     closeHeaderPopovers();
     closeAddModal();
   }
-  document.body.classList.toggle('is-running-locked', isMultiColumnRunning);
+  document.body.classList.toggle('is-running-locked', isOverlayOpen);
   syncAppShellInert();
   if (runningModalBackdrop) {
-    runningModalBackdrop.classList.toggle('is-open', isMultiColumnRunning);
+    runningModalBackdrop.classList.toggle('is-open', isOverlayOpen);
+    runningModalBackdrop.classList.toggle('is-launching', isLaunching);
+    const badgeEl = runningModalBackdrop.querySelector('[data-i18n="editor_running_badge"]');
+    if (badgeEl) {
+      badgeEl.textContent = isLaunching ? t('editor_btn_launching') : t('editor_running_badge');
+    }
+    const descEl = runningModalBackdrop.querySelector('[data-i18n="editor_running_desc"]');
+    if (descEl) {
+      descEl.textContent = isLaunching ? t('editor_launching_desc') : t('editor_running_desc');
+    }
   }
-  if (runningModalTitle && isMultiColumnRunning) {
-    const slotIdx = Number.isInteger(runningLayoutIndex) ? runningLayoutIndex : workspace.activeIndex;
-    const runningLayout = workspace.layouts[slotIdx] || state;
-    const runningName =
-      runningLayout.name || t('editor_default_layout_name', [slotIdx + 1]);
-    runningModalTitle.textContent = t('editor_running_title', [runningName]);
+  if (runningModalTitle && isOverlayOpen) {
+    const slotIdx = isLaunching
+      ? workspace.activeIndex
+      : Number.isInteger(runningLayoutIndex)
+        ? runningLayoutIndex
+        : workspace.activeIndex;
+    const targetLayout = workspace.layouts[slotIdx] || state;
+    const targetName =
+      targetLayout.name || t('editor_default_layout_name', [slotIdx + 1]);
+    runningModalTitle.textContent = isLaunching
+      ? t('editor_launching_title', [targetName])
+      : t('editor_running_title', [targetName]);
   }
   if (runningRefocusBtn) {
     runningRefocusBtn.disabled = isBusy;
@@ -1041,8 +1058,10 @@ function buildPanelPopoverFields() {
       grip.innerHTML = ICONS.grip;
       row.appendChild(grip);
 
+      const isRequired = Boolean(def.required);
+
       const label = document.createElement('label');
-      label.className = 'panel-check-label';
+      label.className = `panel-check-label${isRequired ? ' is-required' : ''}`;
       label.addEventListener('click', (e) => {
         if (performance.now() < panelRowSuppressClickUntil) {
           e.preventDefault();
@@ -1051,8 +1070,13 @@ function buildPanelPopoverFields() {
 
       const checkbox = document.createElement('input');
       checkbox.type = 'checkbox';
-      checkbox.checked = enabled;
+      checkbox.checked = isRequired ? true : enabled;
+      checkbox.disabled = isRequired;
       checkbox.addEventListener('change', () => {
+        if (isRequired) {
+          checkbox.checked = true;
+          return;
+        }
         const target = state.panelItems.find((x) => x.id === id);
         if (target) target.enabled = checkbox.checked;
         scheduleSave(true);
@@ -1065,6 +1089,13 @@ function buildPanelPopoverFields() {
       label.appendChild(checkbox);
       label.appendChild(text);
       row.appendChild(label);
+
+      if (isRequired) {
+        const reqNote = document.createElement('span');
+        reqNote.className = 'panel-row-required';
+        reqNote.textContent = t('editor_panel_row_required');
+        row.appendChild(reqNote);
+      }
 
       if (id === 'autoRefresh') {
         const select = document.createElement('select');
@@ -1152,7 +1183,7 @@ function buildColumnPopoverFields(item) {
   urlField.appendChild(urlErrorEl);
   wrap.appendChild(urlField);
 
-  // ホームカラム時のみ「起動時のタブ（0〜7）」
+  // ホームカラム時のみ「起動時のタブ（1〜12）」
   const homeTabField = document.createElement('div');
   homeTabField.className = 'popover-field';
   homeTabField.innerHTML = `<span class="field-label">${escapeHtml(t('editor_field_startup_tab'))}</span>`;
@@ -1169,15 +1200,12 @@ function buildColumnPopoverFields(item) {
   const tabBtns = [];
   const updateTabUi = (selectedNum) => {
     tabBtns.forEach((btn, idx) => {
-      btn.setAttribute('aria-pressed', idx === selectedNum ? 'true' : 'false');
+      btn.setAttribute('aria-pressed', idx + 1 === selectedNum ? 'true' : 'false');
     });
-    tabHelp.textContent =
-      selectedNum === 0
-        ? t('editor_home_tab_help_none')
-        : t('editor_home_tab_help_nth', [selectedNum]);
+    tabHelp.textContent = t('editor_home_tab_help_nth', [selectedNum]);
   };
 
-  for (let i = 0; i <= LIMITS.MAX_STARTUP_TAB; i++) {
+  for (let i = 1; i <= LIMITS.MAX_STARTUP_TAB; i++) {
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'home-tab-btn';
@@ -1534,7 +1562,7 @@ function appendNewColumn(title, url, type = 'custom', icon = null) {
     enabled: true,
   };
   if (isHomeColumn(newCol)) {
-    newCol.startupTab = 0;
+    newCol.startupTab = 1;
   }
   state.items.push(newCol);
   scheduleSave(true);

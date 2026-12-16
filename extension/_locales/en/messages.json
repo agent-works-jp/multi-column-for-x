@@ -108,10 +108,10 @@
     "message": "Restore configured window positions and bring them to the front without reloading open pages"
   },
   "panel_act_settings": {
-    "message": "Settings"
+    "message": "Show Chrome"
   },
   "panel_act_settings_desc": {
-    "message": "Open the layout editor"
+    "message": "Bring the regular Chrome window to the front and open the layout editor"
   },
   "panel_act_close_all": {
     "message": "Close All"
@@ -180,7 +180,7 @@
     "message": "Layout positions restored"
   },
   "panel_done_open_settings": {
-    "message": "Opened settings"
+    "message": "Chrome window shown"
   },
   "panel_done_close_all": {
     "message": "Closed all windows"
@@ -405,9 +405,6 @@
   "editor_card_startup_tab_label": {
     "message": "Startup tab"
   },
-  "editor_home_tab_none": {
-    "message": "Default"
-  },
   "editor_home_tab_nth": {
     "message": "Tab $P1$",
     "placeholders": {
@@ -450,6 +447,9 @@
   "editor_panel_row_drag_tooltip": {
     "message": "Drag up or down to reorder"
   },
+  "editor_panel_row_required": {
+    "message": "Required"
+  },
   "editor_field_display_name": {
     "message": "Display name"
   },
@@ -460,10 +460,7 @@
     "message": "Startup tab"
   },
   "editor_field_startup_tab_aria": {
-    "message": "Startup tab number (0–7)"
-  },
-  "editor_home_tab_help_none": {
-    "message": "0: Default (e.g. 1: For you / 2: Following / 3+: Pinned lists)"
+    "message": "Startup tab number (1–12)"
   },
   "editor_home_tab_help_nth": {
     "message": "Open tab $P1$ (e.g. 1: For you / 2: Following / 3+: Pinned lists)",
@@ -543,6 +540,17 @@
   },
   "editor_running_desc": {
     "message": "Close all open windows before editing the layout."
+  },
+  "editor_launching_title": {
+    "message": "Launching \"$P1$\"",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_launching_desc": {
+    "message": "Preparing windows. Please wait until launch completes."
   },
   "editor_running_btn_refocus": {
     "message": "Bring to Front"

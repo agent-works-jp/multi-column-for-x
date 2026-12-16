@@ -44,7 +44,7 @@ export const LIMITS = Object.freeze({
   MIN_MARGIN: 0,
   MAX_MARGIN: 160,
   MAX_TITLE_LENGTH: 80,
-  MAX_STARTUP_TAB: 7,
+  MAX_STARTUP_TAB: 12,
   MAX_UNDO_HISTORY: 80,
 });
 
@@ -82,16 +82,8 @@ export const PRESETS = Object.freeze([
  */
 export const MY_PAGES = Object.freeze([]);
 
-/** 独立操作パネルに配置できる 6 つの機能定義 */
+/** 独立操作パネルに配置できる 6 つの機能定義（デフォルトの並び順を兼ねる） */
 export const PANEL_ACTIONS = Object.freeze([
-  {
-    id: 'scrollTop',
-    label: '最上部へ',
-    labelKey: 'panel_act_scroll_top',
-    icon: 'top',
-    description: 'すべての X カラムを最上部へ移動します',
-    descKey: 'panel_act_scroll_top_desc',
-  },
   {
     id: 'reload',
     label: 'すべて更新',
@@ -101,12 +93,12 @@ export const PANEL_ACTIONS = Object.freeze([
     descKey: 'panel_act_reload_desc',
   },
   {
-    id: 'autoRefresh',
-    label: '自動更新',
-    labelKey: 'panel_act_auto_refresh',
-    icon: 'clock',
-    description: '指定した間隔（1分〜15分）で自動更新します',
-    descKey: 'panel_act_auto_refresh_desc',
+    id: 'scrollTop',
+    label: '最上部へ',
+    labelKey: 'panel_act_scroll_top',
+    icon: 'top',
+    description: 'すべての X カラムを最上部へ移動します',
+    descKey: 'panel_act_scroll_top_desc',
   },
   {
     id: 'initialPlacement',
@@ -117,12 +109,21 @@ export const PANEL_ACTIONS = Object.freeze([
     descKey: 'panel_act_initial_placement_desc',
   },
   {
+    id: 'autoRefresh',
+    label: '自動更新',
+    labelKey: 'panel_act_auto_refresh',
+    icon: 'clock',
+    description: '指定した間隔（1分〜15分）で自動更新します',
+    descKey: 'panel_act_auto_refresh_desc',
+  },
+  {
     id: 'settings',
-    label: '設定画面',
+    label: 'Chrome表示',
     labelKey: 'panel_act_settings',
-    icon: 'settings',
-    description: 'レイアウトエディターを開きます',
+    icon: 'browser',
+    description: '通常の Chrome ウィンドウを前面に表示し、設定画面を開きます',
     descKey: 'panel_act_settings_desc',
+    required: true,
   },
   {
     id: 'closeAll',
@@ -131,8 +132,19 @@ export const PANEL_ACTIONS = Object.freeze([
     icon: 'close',
     description: '展開中のウィンドウをすべて終了します',
     descKey: 'panel_act_close_all_desc',
+    required: true,
   },
 ]);
+
+/** 操作パネルで常に ON 固定（非表示不可）とする必須アクション ID 集合 */
+export const REQUIRED_PANEL_ACTION_IDS = Object.freeze(
+  new Set(PANEL_ACTIONS.filter((a) => a.required).map((a) => a.id))
+);
+
+/** 指定 ID が操作パネルの必須（常時 ON）アクションか判定する */
+export function isRequiredPanelAction(id) {
+  return REQUIRED_PANEL_ACTION_IDS.has(id);
+}
 
 /** 自動更新間隔の選択肢ラベルを現在の表示言語で取得する */
 export function getRefreshOptionLabel(option) {

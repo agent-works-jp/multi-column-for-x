@@ -108,10 +108,10 @@
     "message": "열려 있는 화면은 새로고침하지 않고 설정된 구성과 위치로 되돌려 맨 앞에 표시합니다"
   },
   "panel_act_settings": {
-    "message": "설정 화면"
+    "message": "Chrome 표시"
   },
   "panel_act_settings_desc": {
-    "message": "레이아웃 편집기를 엽니다"
+    "message": "일반 Chrome 창을 앞으로 가져오고 레이아웃 편집기를 엽니다"
   },
   "panel_act_close_all": {
     "message": "모두 닫기"
@@ -180,7 +180,7 @@
     "message": "초기 배치로 되돌렸습니다"
   },
   "panel_done_open_settings": {
-    "message": "설정 화면을 열었습니다"
+    "message": "Chrome 창을 표시했습니다"
   },
   "panel_done_close_all": {
     "message": "모든 창을 닫았습니다"
@@ -405,9 +405,6 @@
   "editor_card_startup_tab_label": {
     "message": "시작 탭"
   },
-  "editor_home_tab_none": {
-    "message": "지정 안 함"
-  },
   "editor_home_tab_nth": {
     "message": "$P1$번째",
     "placeholders": {
@@ -450,6 +447,9 @@
   "editor_panel_row_drag_tooltip": {
     "message": "위아래로 드래그하여 순서 변경"
   },
+  "editor_panel_row_required": {
+    "message": "필수"
+  },
   "editor_field_display_name": {
     "message": "표시 이름"
   },
@@ -460,10 +460,7 @@
     "message": "시작 시 탭"
   },
   "editor_field_startup_tab_aria": {
-    "message": "시작 시 탭 번호 (0~7)"
-  },
-  "editor_home_tab_help_none": {
-    "message": "0: 지정 안 함 (예 1: 추천 / 2: 팔로우 중 / 3~: 고정 리스트)"
+    "message": "시작 시 탭 번호 (1~12)"
   },
   "editor_home_tab_help_nth": {
     "message": "$P1$번째 탭 열기 (예 1: 추천 / 2: 팔로우 중 / 3~: 고정 리스트)",
@@ -543,6 +540,17 @@
   },
   "editor_running_desc": {
     "message": "레이아웃을 편집하려면 먼저 모든 창을 닫아 주세요."
+  },
+  "editor_launching_title": {
+    "message": "\"$P1$\" 시작 중",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_launching_desc": {
+    "message": "창을 준비하고 있습니다. 완료될 때까지 잠시 기다려 주세요."
   },
   "editor_running_btn_refocus": {
     "message": "다시 표시"

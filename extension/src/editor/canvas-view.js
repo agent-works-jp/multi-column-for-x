@@ -90,13 +90,13 @@ export function formatShortUrl(url) {
 }
 
 /**
- * ホームカラムの起動時タブ番号（0〜7）を表示文字列へ整形する
+ * ホームカラムの起動時タブ番号（1〜12）を表示文字列へ整形する
  * @param {number} tabNum
  * @returns {string}
  */
 export function formatHomeTabStatus(tabNum) {
-  const n = clampInt(tabNum, 0, LIMITS.MAX_STARTUP_TAB, 0);
-  return n === 0 ? t('editor_home_tab_none') : t('editor_home_tab_nth', [n]);
+  const n = clampInt(tabNum, 1, LIMITS.MAX_STARTUP_TAB, 1);
+  return t('editor_home_tab_nth', [n]);
 }
 
 /**
@@ -112,7 +112,8 @@ export function getOrderedPanelEntries(state) {
     state.panelItems.forEach((entry) => {
       if (entry && map.has(entry.id) && !seen.has(entry.id)) {
         seen.add(entry.id);
-        ordered.push({ id: entry.id, enabled: Boolean(entry.enabled), def: map.get(entry.id) });
+        const def = map.get(entry.id);
+        ordered.push({ id: entry.id, enabled: def.required ? true : Boolean(entry.enabled), def });
       }
     });
   }

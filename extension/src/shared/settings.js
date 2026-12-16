@@ -13,6 +13,7 @@ import {
   VALID_ICON_NAMES,
   X_HOSTNAMES,
   getPresetTitle,
+  isRequiredPanelAction,
 } from './constants.js';
 import { t } from './i18n.js';
 
@@ -100,14 +101,14 @@ export function isHomeColumn(item) {
   }
 }
 
-/** ホームカラムの起動時タブ番号（0〜7、0=指定なし）を安全に取得する */
+/** ホームカラムの起動時タブ番号（1〜12、既定=1。非ホームは 0）を安全に取得する */
 export function getStartupTab(item) {
   if (!isHomeColumn(item)) return 0;
   const n = Number(item.startupTab);
-  if (Number.isSafeInteger(n) && n >= 0 && n <= LIMITS.MAX_STARTUP_TAB) {
+  if (Number.isSafeInteger(n) && n >= 1 && n <= LIMITS.MAX_STARTUP_TAB) {
     return n;
   }
-  return 0;
+  return 1;
 }
 
 /** カラム配列全体の startupTab 属性を整合させる */
@@ -188,7 +189,7 @@ export function createDefaultLayoutForSlot(slotIndex = 0) {
         url: `https://x.com${p.path}`,
         width: LIMITS.DEFAULT_WIDTH,
         enabled: true,
-        ...(p.path === '/home' ? { startupTab: 0 } : {}),
+        ...(p.path === '/home' ? { startupTab: 1 } : {}),
       })),
     ],
     mode: 'fixed',
@@ -251,6 +252,9 @@ export function migratePanelItems(rawItems, warnings = []) {
 
     if (!CURRENT_PANEL_IDS.includes(id) || seen.has(id)) continue;
     seen.add(id);
+    if (isRequiredPanelAction(id)) {
+      enabled = true;
+    }
     result.push({ id, enabled });
   }
 

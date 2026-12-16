@@ -108,10 +108,10 @@
     "message": "設定済みの構成・位置に戻して前面に再表示します（開いている画面は再読み込みなし）"
   },
   "panel_act_settings": {
-    "message": "設定画面"
+    "message": "Chrome表示"
   },
   "panel_act_settings_desc": {
-    "message": "レイアウトエディターを開きます"
+    "message": "通常の Chrome ウィンドウを前面に表示し、設定画面を開きます"
   },
   "panel_act_close_all": {
     "message": "すべて閉じる"
@@ -180,7 +180,7 @@
     "message": "初期配置に戻しました"
   },
   "panel_done_open_settings": {
-    "message": "設定画面を開きました"
+    "message": "Chrome を表示しました"
   },
   "panel_done_close_all": {
     "message": "ウィンドウを終了しました"
@@ -405,9 +405,6 @@
   "editor_card_startup_tab_label": {
     "message": "起動時タブ"
   },
-  "editor_home_tab_none": {
-    "message": "指定なし"
-  },
   "editor_home_tab_nth": {
     "message": "$P1$ 番目",
     "placeholders": {
@@ -450,6 +447,9 @@
   "editor_panel_row_drag_tooltip": {
     "message": "上下にドラッグして並び替え"
   },
+  "editor_panel_row_required": {
+    "message": "必須"
+  },
   "editor_field_display_name": {
     "message": "表示名"
   },
@@ -460,10 +460,7 @@
     "message": "起動時のタブ"
   },
   "editor_field_startup_tab_aria": {
-    "message": "起動時のタブ番号（0〜7）"
-  },
-  "editor_home_tab_help_none": {
-    "message": "0：指定なし（例 1:おすすめ / 2:フォロー中 / 3〜:固定リスト）"
+    "message": "起動時のタブ番号（1〜12）"
   },
   "editor_home_tab_help_nth": {
     "message": "$P1$ 番目のタブを開く（例 1:おすすめ / 2:フォロー中 / 3〜:固定リスト）",
@@ -543,6 +540,17 @@
   },
   "editor_running_desc": {
     "message": "レイアウトを編集するには、一度すべて閉じてください。"
+  },
+  "editor_launching_title": {
+    "message": "「$P1$」を起動しています",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_launching_desc": {
+    "message": "ウィンドウを準備しています。完了までそのままお待ちください。"
   },
   "editor_running_btn_refocus": {
     "message": "再表示"

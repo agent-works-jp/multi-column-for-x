@@ -1509,10 +1509,10 @@ body.is-card-dragging {
   color: var(--muted);
 }
 
-/* ホーム起動時タブ 0〜7 1列8ボタン選択 */
+/* ホーム起動時タブ 1〜12（2段・6列グリッド選択） */
 .home-tab-selector {
   display: grid;
-  grid-template-columns: repeat(8, 1fr);
+  grid-template-columns: repeat(6, 1fr);
   gap: 4px;
 }
 
@@ -1631,6 +1631,23 @@ body.is-card-dragging {
   height: 15px;
   accent-color: var(--ink);
   cursor: pointer;
+}
+
+.panel-check-label.is-required,
+.panel-check-label input[type="checkbox"]:disabled {
+  cursor: default;
+}
+
+.panel-check-label input[type="checkbox"]:disabled {
+  opacity: 0.6;
+}
+
+.panel-row-required {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--muted);
+  flex-shrink: 0;
+  user-select: none;
 }
 
 .panel-inline-note {
@@ -1897,6 +1914,14 @@ body.is-running-locked .app-shell {
   grid-template-columns: 1fr 1fr;
   gap: 10px;
   margin-top: 4px;
+}
+
+.running-modal-backdrop.is-launching .running-modal-actions {
+  display: none;
+}
+
+.running-modal-backdrop.is-launching .running-modal-desc {
+  margin-bottom: 4px;
 }
 
 .running-modal-btn {

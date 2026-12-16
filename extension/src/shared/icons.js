@@ -59,6 +59,7 @@ export const ICON_PATHS = Object.freeze({
   copy: '<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/>',
   trash: '<path d="M3 6h18M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7"/>',
   settings: '<line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/>',
+  browser: '<rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="7" y1="6.5" x2="7.01" y2="6.5"/><line x1="10" y1="6.5" x2="10.01" y2="6.5"/>',
   top: '<line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/>',
   reload: '<polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>',
   focus: '<rect x="3" y="3" width="12" height="12" rx="2"/><path d="M9 15v6h12V9h-6"/>',
@@ -88,7 +89,7 @@ function buildEditorStrokeSvg(name, size, strokeWidth, ariaHidden = true) {
 }
 
 /**
- * レイアウトエディター（editor.js）で使用する全23種の完成済み SVG 文字列マップ
+ * レイアウトエディター（editor.js）で使用する全24種の完成済み SVG 文字列マップ
  * `import { EDITOR_ICONS as ICONS } from '../shared/icons.js';` でそのまま利用できます。
  */
 export const EDITOR_ICONS = Object.freeze({
@@ -115,6 +116,7 @@ export const EDITOR_ICONS = Object.freeze({
   clock: buildEditorStrokeSvg('clock', 13, 2.2),
   columns: buildEditorStrokeSvg('columns', 13, 2.2),
   settings: buildEditorStrokeSvg('settings', 13, 2.2),
+  browser: buildEditorStrokeSvg('browser', 13, 2.2),
 });
 
 /** SVG アイコンの HTML 文字列を生成する（`svg.icon` クラス付き） */

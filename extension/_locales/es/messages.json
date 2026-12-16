@@ -108,10 +108,10 @@
     "message": "Restaura la posición configurada y trae las ventanas al frente sin recargar las abiertas"
   },
   "panel_act_settings": {
-    "message": "Ajustes"
+    "message": "Ver Chrome"
   },
   "panel_act_settings_desc": {
-    "message": "Abre el editor de diseño"
+    "message": "Trae al frente la ventana normal de Chrome y abre el editor de diseño"
   },
   "panel_act_close_all": {
     "message": "Cerrar todo"
@@ -180,7 +180,7 @@
     "message": "Posición inicial restaurada"
   },
   "panel_done_open_settings": {
-    "message": "Ajustes abiertos"
+    "message": "Ventana de Chrome mostrada"
   },
   "panel_done_close_all": {
     "message": "Ventanas cerradas"
@@ -405,9 +405,6 @@
   "editor_card_startup_tab_label": {
     "message": "Pestaña"
   },
-  "editor_home_tab_none": {
-    "message": "Por defecto"
-  },
   "editor_home_tab_nth": {
     "message": "Pestaña $P1$",
     "placeholders": {
@@ -450,6 +447,9 @@
   "editor_panel_row_drag_tooltip": {
     "message": "Arrastra arriba o abajo para reordenar"
   },
+  "editor_panel_row_required": {
+    "message": "Obligatorio"
+  },
   "editor_field_display_name": {
     "message": "Nombre visible"
   },
@@ -460,10 +460,7 @@
     "message": "Pestaña inicial"
   },
   "editor_field_startup_tab_aria": {
-    "message": "Número de pestaña inicial (0–7)"
-  },
-  "editor_home_tab_help_none": {
-    "message": "0: Por defecto (ej. 1: Para ti / 2: Siguiendo / 3+: Listas fijadas)"
+    "message": "Número de pestaña inicial (1–12)"
   },
   "editor_home_tab_help_nth": {
     "message": "Abrir pestaña $P1$ (ej. 1: Para ti / 2: Siguiendo / 3+: Listas fijadas)",
@@ -543,6 +540,17 @@
   },
   "editor_running_desc": {
     "message": "Cierra todas las ventanas antes de editar el diseño."
+  },
+  "editor_launching_title": {
+    "message": "Iniciando \"$P1$\"",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "editor_launching_desc": {
+    "message": "Preparando las ventanas. Espera hasta que termine el inicio."
   },
   "editor_running_btn_refocus": {
     "message": "Traer al frente"

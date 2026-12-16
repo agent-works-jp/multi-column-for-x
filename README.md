@@ -21,14 +21,14 @@ X（旧 Twitter）の複数ページを独立したブラウザウィンドウ�
   - 用途に合わせて最大 3 パターンのレイアウトを切り替え・名前変更できます。
   - 右上の「メニュー → ブックマーク起動用URLをコピー」から Chrome のブックマークに登録すると、1 クリックで指定レイアウトを直接起動できます。
 - **アカウント ID 設定不要のプリセット 8 種 ＋ カスタム追加**
-  - **基本ページ**：ホーム（起動時のタブ `0〜7` 指定に対応）、通知、メンション、チャット、話題、ブックマーク、いいね、Grok
+  - **基本ページ**：ホーム（起動時のタブ `1〜12` 指定に対応）、通知、メンション、チャット、話題、ブックマーク、いいね、Grok
   - **カスタム追加**：検索キーワード、ユーザー（`@ID`）、リスト（ID または URL）、任意の `x.com` ページ URL
 - **独立操作パネル**
-  - **最上部へ**：開いている全カラムを一括で一番上へスクロール
   - **すべて更新**：開いている全カラムを再読み込み（通信負荷を抑える並列制御付き）
-  - **自動更新**：`1分 / 3分 / 5分 / 10分 / 15分`（初期値 `3分`）の間隔で自動更新
+  - **最上部へ**：開いている全カラムを一括で一番上へスクロール
   - **初期配置**：閉じてしまったカラムや位置がずれたウィンドウを、開いている画面は再読み込みせずに元の配置へ整列・前面表示
-  - **設定画面** ／ **すべて閉じる**
+  - **自動更新**：`1分 / 3分 / 5分 / 10分 / 15分`（初期値 `3分`）の間隔で自動更新
+  - **Chrome表示** ／ **すべて閉じる**
 - **バックアップ機能**
   - 全 3 レイアウトの設定を JSON ファイルとして書き出し・読み込みできます。
 
@@ -92,14 +92,14 @@ A Chrome Extension (Manifest V3) that arranges multiple X (formerly Twitter) pag
   - Save, switch, and rename up to 3 distinct multi-column layouts.
   - Copy a layout launch URL via "Menu → Copy bookmark launch URL" to launch your workspace in one click from Chrome's bookmarks bar.
 - **8 Built-in Presets (No Account ID Required) + Custom Pages**
-  - **Built-in presets**: Home (supports selecting startup tab `0–7`), Notifications, Mentions, Chat, Explore, Bookmarks, Likes, and Grok.
+  - **Built-in presets**: Home (supports selecting startup tab `1–12`), Notifications, Mentions, Chat, Explore, Bookmarks, Likes, and Grok.
   - **Custom additions**: Search keywords, user profiles (`@username`), Lists (ID or URL), or any `x.com` URL.
 - **Dedicated Control Panel**
-  - **Scroll to Top**: Scroll all open columns back to the top at once.
   - **Reload All**: Refresh all open columns with concurrency control to keep network load light.
-  - **Auto Refresh**: Periodically reload columns at `1 / 3 / 5 / 10 / 15 min` intervals (default `3 min`).
+  - **Scroll to Top**: Scroll all open columns back to the top at once.
   - **Reset Layout**: Restore moved or closed columns to their saved positions and bring them to the front without reloading existing windows.
-  - **Settings** / **Close All**
+  - **Auto Refresh**: Periodically reload columns at `1 / 3 / 5 / 10 / 15 min` intervals (default `3 min`).
+  - **Show Chrome** / **Close All**
 - **Backup & Restore**
   - Export and import all 3 layouts as a local JSON file.
 
